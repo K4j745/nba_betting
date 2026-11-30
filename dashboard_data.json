@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T02:52:58.224493",
-  "game_date": "2026-11-29",
+  "generated_at": "2026-11-30T19:49:25.863718",
+  "game_date": "2026-11-30",
   "today_coupon": null,
   "no_games_reason": "no_props_today",
   "status_message": "Brak meczów / propsów na dziś (API nie zwróciło zakładów na punkty zawodników).",
@@ -1384,60 +1384,7 @@
           }
         ]
       },
-      "coupon": {
-        "date": "2026-11-29",
-        "model_version": "reb-2026-11-29",
-        "stat": "REB",
-        "paper_trading": true,
-        "injury_report": true,
-        "n_out": 82,
-        "n_predictions": 28,
-        "picks": [
-          {
-            "game": "Los Angeles Clippers @ Golden State Warriors",
-            "player": "Draymond Green",
-            "bet": "under",
-            "stat": "REB",
-            "line": 5.5,
-            "odds": 2.381,
-            "bookmaker": "kalshi",
-            "pts_predicted": 4.4,
-            "p_over": 0.288,
-            "confidence": 71,
-            "ev": 0.6943,
-            "p_market": 0.63,
-            "top_features": [
-              "reb_ewm",
-              "min_avg_10",
-              "opp_reb_allowed"
-            ],
-            "reasoning": "model 4.4 zb. vs linia 5.5 (kalshi), ewm 4.7, min 25.3, opp_reb_allowed 44.7, EV +69.4%"
-          },
-          {
-            "game": "Minnesota Timberwolves @ Sacramento Kings",
-            "player": "Ayo Dosunmu",
-            "bet": "under",
-            "stat": "REB",
-            "line": 5.5,
-            "odds": 2.083,
-            "bookmaker": "kalshi",
-            "pts_predicted": 3.8,
-            "p_over": 0.205,
-            "confidence": 80,
-            "ev": 0.6566,
-            "p_market": 0.5700000000000001,
-            "top_features": [
-              "reb_ewm",
-              "min_avg_10",
-              "opp_reb_allowed"
-            ],
-            "reasoning": "model 3.8 zb. vs linia 5.5 (kalshi), ewm 3.8, min 32.7, opp_reb_allowed 41.7, EV +65.7%"
-          }
-        ],
-        "total_picks": 2,
-        "simulated_stake_per_pick": 10.0,
-        "simulated_total_stake": 20.0
-      },
+      "coupon": null,
       "history": [
         {
           "game": "Minnesota Timberwolves @ Sacramento Kings",
@@ -3578,60 +3525,7 @@
           }
         ]
       },
-      "coupon": {
-        "date": "2026-11-29",
-        "model_version": "ast-2026-11-29",
-        "stat": "AST",
-        "paper_trading": true,
-        "injury_report": true,
-        "n_out": 82,
-        "n_predictions": 19,
-        "picks": [
-          {
-            "game": "Minnesota Timberwolves @ Sacramento Kings",
-            "player": "Rudy Gobert",
-            "bet": "under",
-            "stat": "AST",
-            "line": 3.5,
-            "odds": 1.429,
-            "bookmaker": "kalshi",
-            "pts_predicted": 1.9,
-            "p_over": 0.142,
-            "confidence": 86,
-            "ev": 0.2262,
-            "p_market": 0.325,
-            "top_features": [
-              "ast_ewm",
-              "min_avg_10",
-              "opp_ast_allowed"
-            ],
-            "reasoning": "model 1.9 as. vs linia 3.5 (kalshi), ewm 2.2, min 29.6, opp_ast_allowed 26.9, EV +22.6%"
-          },
-          {
-            "game": "Los Angeles Clippers @ Golden State Warriors",
-            "player": "Draymond Green",
-            "bet": "over",
-            "stat": "AST",
-            "line": 3.5,
-            "odds": 1.562,
-            "bookmaker": "kalshi",
-            "pts_predicted": 5.4,
-            "p_over": 0.746,
-            "confidence": 75,
-            "ev": 0.1652,
-            "p_market": 0.5900000000000001,
-            "top_features": [
-              "ast_ewm",
-              "min_avg_10",
-              "opp_ast_allowed"
-            ],
-            "reasoning": "model 5.4 as. vs linia 3.5 (kalshi), ewm 5.8, min 25.3, opp_ast_allowed 28.1, EV +16.5%"
-          }
-        ],
-        "total_picks": 2,
-        "simulated_stake_per_pick": 10.0,
-        "simulated_total_stake": 20.0
-      },
+      "coupon": null,
       "history": [
         {
           "game": "Los Angeles Clippers @ Golden State Warriors",
@@ -5700,60 +5594,7 @@
           }
         ]
       },
-      "coupon": {
-        "date": "2026-11-29",
-        "model_version": "fg3m-2026-11-29",
-        "stat": "FG3M",
-        "paper_trading": true,
-        "injury_report": true,
-        "n_out": 82,
-        "n_predictions": 24,
-        "picks": [
-          {
-            "game": "Los Angeles Clippers @ Golden State Warriors",
-            "player": "Max Strus",
-            "bet": "under",
-            "stat": "FG3M",
-            "line": 4.5,
-            "odds": 2.5,
-            "bookmaker": "kalshi",
-            "pts_predicted": 2.1,
-            "p_over": 0.073,
-            "confidence": 93,
-            "ev": 1.3182,
-            "p_market": 0.63,
-            "top_features": [
-              "fg3m_ewm",
-              "min_avg_10",
-              "opp_fg3a_allowed"
-            ],
-            "reasoning": "model 2.1 3pt vs linia 4.5 (kalshi), ewm 1.9, min 24.1, opp_fg3a_allowed 40.2, EV +131.8%"
-          },
-          {
-            "game": "Minnesota Timberwolves @ Sacramento Kings",
-            "player": "Emanuel Sharp",
-            "bet": "over",
-            "stat": "FG3M",
-            "line": 0.5,
-            "odds": 1.587,
-            "bookmaker": "kalshi",
-            "pts_predicted": 1.4,
-            "p_over": 0.747,
-            "confidence": 75,
-            "ev": 0.1848,
-            "p_market": 0.56,
-            "top_features": [
-              "fg3m_ewm",
-              "min_avg_10",
-              "opp_fg3a_allowed"
-            ],
-            "reasoning": "model 1.4 3pt vs linia 0.5 (kalshi), ewm 1.2, min 16.8, opp_fg3a_allowed 34.3, EV +18.5%"
-          }
-        ],
-        "total_picks": 2,
-        "simulated_stake_per_pick": 10.0,
-        "simulated_total_stake": 20.0
-      },
+      "coupon": null,
       "history": [
         {
           "game": "Minnesota Timberwolves @ Sacramento Kings",
@@ -7756,22 +7597,11 @@
     ]
   },
   "daily": {
-    "date": "2026-11-29",
-    "picks": [
-      {
-        "game": "Los Angeles Clippers @ Golden State Warriors",
-        "player": "Max Strus",
-        "player_id": 1629622,
-        "stat": "FG3M",
-        "bet": "under",
-        "line": 4.5,
-        "odds": 2.5,
-        "bookmaker": "kalshi",
-        "mu": 2.1,
-        "confidence": 0.927,
-        "ev": 1.3182,
-        "reasoning": "model 2.1 3pt vs linia 4.5 (kalshi), pewność 93%, EV +131.8%"
-      },
+    "date": "2026-11-30",
+    "picks": [],
+    "n_candidates": 0,
+    "rule": "jeden typ na mecz: spośród linii z EV ≥ 0% i kursem 1.4–3.0 największa pewność modelu",
+    "history": [
       {
         "game": "Minnesota Timberwolves @ Sacramento Kings",
         "player": "Rudy Gobert",
@@ -7784,14 +7614,30 @@
         "mu": 1.9,
         "confidence": 0.858,
         "ev": 0.2262,
-        "reasoning": "model 1.9 as. vs linia 3.5 (kalshi), pewność 86%, EV +22.6%"
-      }
-    ],
-    "n_candidates": 142,
-    "n_games": 2,
-    "rule": "jeden typ na mecz: spośród linii z EV ≥ 0% i kursem 1.4–3.0 największa pewność modelu",
-    "paper_trading": true,
-    "history": [
+        "reasoning": "model 1.9 as. vs linia 3.5 (kalshi), pewność 86%, EV +22.6%",
+        "date": "2026-11-29",
+        "actual": null,
+        "result": null,
+        "profit": null
+      },
+      {
+        "game": "Los Angeles Clippers @ Golden State Warriors",
+        "player": "Max Strus",
+        "player_id": 1629622,
+        "stat": "FG3M",
+        "bet": "under",
+        "line": 4.5,
+        "odds": 2.5,
+        "bookmaker": "kalshi",
+        "mu": 2.1,
+        "confidence": 0.927,
+        "ev": 1.3182,
+        "reasoning": "model 2.1 3pt vs linia 4.5 (kalshi), pewność 93%, EV +131.8%",
+        "date": "2026-11-29",
+        "actual": null,
+        "result": null,
+        "profit": null
+      },
       {
         "game": "Golden State Warriors @ Portland Trail Blazers",
         "player": "Yaxel Lendeborg",
@@ -9555,42 +9401,6 @@
         "actual": 22.0,
         "result": "WIN",
         "profit": 0.88
-      },
-      {
-        "game": "Philadelphia 76ers @ Detroit Pistons",
-        "player": "LeBron James",
-        "player_id": 2544,
-        "stat": "PTS",
-        "bet": "over",
-        "line": 14.5,
-        "odds": 1.63,
-        "bookmaker": "pinnacle",
-        "mu": 18.7,
-        "confidence": 0.711,
-        "ev": 0.1581,
-        "reasoning": "model 18.7 pkt vs linia 14.5 (pinnacle), pewność 71%, EV +15.8%",
-        "date": "2026-11-04",
-        "actual": 13.0,
-        "result": "LOSS",
-        "profit": -1.0
-      },
-      {
-        "game": "Atlanta Hawks @ Washington Wizards",
-        "player": "Bilal Coulibaly",
-        "player_id": 1641731,
-        "stat": "PTS",
-        "bet": "over",
-        "line": 7.5,
-        "odds": 1.91,
-        "bookmaker": "unibet",
-        "mu": 11.3,
-        "confidence": 0.736,
-        "ev": 0.4052,
-        "reasoning": "model 11.3 pkt vs linia 7.5 (unibet), pewność 74%, EV +40.5%",
-        "date": "2026-11-04",
-        "actual": 6.0,
-        "result": "LOSS",
-        "profit": -1.0
       }
     ],
     "backtest": {
@@ -9679,8 +9489,8 @@
     "Grayson Allen": 1628960,
     "Ivica Zubac": 1627826,
     "Derrick White": 1628401,
-    "Draymond Green": 203110,
     "Ayo Dosunmu": 1630245,
+    "Draymond Green": 203110,
     "Jonathan Kuminga": 1630228,
     "Derik Queen": 1642852,
     "Svi Mykhailiuk": 1629004,
@@ -9801,8 +9611,6 @@
     "Keegan Murray": 1631099,
     "Caleb Martin": 1628997,
     "Jaylin Williams": 1631119,
-    "LeBron James": 2544,
-    "Bilal Coulibaly": 1641731,
     "Danny Wolf": 1642874,
     "Ben Saraf": 1642879
   }
