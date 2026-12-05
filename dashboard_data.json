@@ -1,88 +1,15 @@
 {
-  "generated_at": "2026-12-05T03:02:30.898838",
-  "game_date": "2026-12-04",
-  "today_coupon": {
-    "date": "2026-12-04",
-    "model_version": "pts-2026-12-04",
-    "stat": "PTS",
-    "paper_trading": true,
-    "injury_report": true,
-    "n_out": 15,
-    "n_predictions": 53,
-    "picks": [
-      {
-        "game": "Boston Celtics @ Detroit Pistons",
-        "player": "Isaiah Joe",
-        "bet": "under",
-        "stat": "PTS",
-        "line": 15.5,
-        "odds": 1.83,
-        "bookmaker": "unibet",
-        "pts_predicted": 11.7,
-        "p_over": 0.26,
-        "confidence": 74,
-        "ev": 0.3542,
-        "p_market": null,
-        "top_features": [
-          "pts_ewm",
-          "min_avg_10",
-          "opp_def_rtg"
-        ],
-        "reasoning": "model 11.7 pkt vs linia 15.5 (unibet), ewm 13.9, min 23.9, opp_def_rtg 102.2, EV +35.4%"
-      },
-      {
-        "game": "Memphis Grizzlies @ Portland Trail Blazers",
-        "player": "Deni Avdija",
-        "bet": "under",
-        "stat": "PTS",
-        "line": 25.5,
-        "odds": 1.85,
-        "bookmaker": "unibet",
-        "pts_predicted": 22.0,
-        "p_over": 0.335,
-        "confidence": 67,
-        "ev": 0.2303,
-        "p_market": null,
-        "top_features": [
-          "pts_ewm",
-          "min_avg_10",
-          "opp_def_rtg"
-        ],
-        "reasoning": "model 22.0 pkt vs linia 25.5 (unibet), ewm 23.2, min 32.3, opp_def_rtg 110.1, EV +23.1%"
-      },
-      {
-        "game": "San Antonio Spurs @ Dallas Mavericks",
-        "player": "Kyrie Irving",
-        "bet": "under",
-        "stat": "PTS",
-        "line": 22.5,
-        "odds": 1.75,
-        "bookmaker": "pinnacle",
-        "pts_predicted": 19.2,
-        "p_over": 0.331,
-        "confidence": 67,
-        "ev": 0.1707,
-        "p_market": null,
-        "top_features": [
-          "pts_ewm",
-          "min_avg_10",
-          "opp_def_rtg"
-        ],
-        "reasoning": "model 19.2 pkt vs linia 22.5 (pinnacle), ewm 19.5, min 32.2, opp_def_rtg 105.8, EV +17.1%"
-      }
-    ],
-    "total_picks": 3,
-    "simulated_stake_per_pick": 10.0,
-    "simulated_total_stake": 30.0
-  },
-  "no_games_reason": null,
-  "status_message": "",
+  "generated_at": "2026-12-05T15:59:57.130407",
+  "game_date": "2026-12-05",
+  "today_coupon": null,
+  "no_games_reason": "no_props_today",
+  "status_message": "Brak meczów / propsów na dziś (API nie zwróciło zakładów na punkty zawodników).",
   "kpi": {
-    "win_rate": 0.2885,
-    "roi_30d": -0.4735,
-    "pnl_total": -246.2,
-    "total_picks": 52,
-    "total_wins": 15
+    "win_rate": 0.3273,
+    "roi_30d": -0.472,
+    "pnl_total": -223.3,
+    "total_picks": 55,
+    "total_wins": 18
   },
   "bankroll_curve": [
     {
@@ -292,27 +219,78 @@
     {
       "date": "2026-11-20",
       "cumulative_pnl": -246.2
+    },
+    {
+      "date": "2026-12-04",
+      "cumulative_pnl": -239.2
+    },
+    {
+      "date": "2026-12-04",
+      "cumulative_pnl": -230.8
+    },
+    {
+      "date": "2026-12-04",
+      "cumulative_pnl": -223.3
     }
   ],
   "win_rate_by_team": [],
   "calibration": {
     "prob_pred": [
-      0.244,
-      0.344,
-      0.399,
-      0.638,
+      0.235,
+      0.336,
+      0.371,
+      0.633,
       0.701
     ],
     "prob_true": [
-      0.818,
       0.727,
-      0.667,
-      0.182,
+      0.636,
+      0.636,
+      0.25,
       0.4
     ],
-    "n_samples": 52
+    "n_samples": 55
   },
   "bet_history": [
+    {
+      "date": "2026-12-04",
+      "player": "Kyrie Irving",
+      "game": "San Antonio Spurs @ Dallas Mavericks",
+      "bet": "under",
+      "line": 22.5,
+      "odds": 1.75,
+      "p_over": 0.331,
+      "confidence": 67,
+      "actual_pts": 16.0,
+      "result": "WIN",
+      "profit": 7.5
+    },
+    {
+      "date": "2026-12-04",
+      "player": "Kyrie Irving",
+      "game": "San Antonio Spurs @ Dallas Mavericks",
+      "bet": "under",
+      "line": 22.5,
+      "odds": 1.84,
+      "p_over": 0.331,
+      "confidence": 67,
+      "actual_pts": 16.0,
+      "result": "WIN",
+      "profit": 8.4
+    },
+    {
+      "date": "2026-12-04",
+      "player": "Dominick Barlow",
+      "game": "Philadelphia 76ers @ Atlanta Hawks",
+      "bet": "under",
+      "line": 10.5,
+      "odds": 1.7,
+      "p_over": 0.229,
+      "confidence": 77,
+      "actual_pts": 8.0,
+      "result": "WIN",
+      "profit": 7.0
+    },
     {
       "date": "2026-11-20",
       "player": "Brice Sensabaugh",
@@ -1457,40 +1435,7 @@
           }
         ]
       },
-      "coupon": {
-        "date": "2026-12-04",
-        "model_version": "reb-2026-12-04",
-        "stat": "REB",
-        "paper_trading": true,
-        "injury_report": true,
-        "n_out": 15,
-        "n_predictions": 12,
-        "picks": [
-          {
-            "game": "San Antonio Spurs @ Dallas Mavericks",
-            "player": "De'Aaron Fox",
-            "bet": "under",
-            "stat": "REB",
-            "line": 5.5,
-            "odds": 1.538,
-            "bookmaker": "kalshi",
-            "pts_predicted": 3.5,
-            "p_over": 0.167,
-            "confidence": 83,
-            "ev": 0.2814,
-            "p_market": 0.405,
-            "top_features": [
-              "reb_ewm",
-              "min_avg_10",
-              "opp_reb_allowed"
-            ],
-            "reasoning": "model 3.5 zb. vs linia 5.5 (kalshi), ewm 3.3, min 29.2, opp_reb_allowed 44.3, EV +28.1%"
-          }
-        ],
-        "total_picks": 1,
-        "simulated_stake_per_pick": 10.0,
-        "simulated_total_stake": 10.0
-      },
+      "coupon": null,
       "history": [
         {
           "game": "San Antonio Spurs @ Dallas Mavericks",
@@ -1512,9 +1457,9 @@
           ],
           "reasoning": "model 3.5 zb. vs linia 5.5 (kalshi), ewm 3.3, min 29.2, opp_reb_allowed 44.3, EV +28.1%",
           "date": "2026-12-04",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 10.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Washington Wizards @ Miami Heat",
@@ -1536,9 +1481,9 @@
           ],
           "reasoning": "model 8.7 zb. vs linia 9.5 (kalshi), ewm 8.8, min 34.0, opp_reb_allowed 45.9, EV +12.3%",
           "date": "2026-12-03",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 13.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Utah Jazz @ Portland Trail Blazers",
@@ -1560,9 +1505,9 @@
           ],
           "reasoning": "model 10.8 zb. vs linia 11.5 (kalshi), ewm 12.0, min 29.0, opp_reb_allowed 42.8, EV +22.3%",
           "date": "2026-12-03",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 14.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Cleveland Cavaliers @ Chicago Bulls",
@@ -1584,9 +1529,9 @@
           ],
           "reasoning": "model 8.3 zb. vs linia 9.5 (kalshi), ewm 8.6, min 30.0, opp_reb_allowed 43.0, EV +26.1%",
           "date": "2026-12-03",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 12.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Charlotte Hornets @ Boston Celtics",
@@ -3870,10 +3815,10 @@
         }
       ],
       "kpi": {
-        "picks": 95,
+        "picks": 99,
         "wins": 41,
-        "pnl": -13.34,
-        "roi": -0.1405
+        "pnl": -17.34,
+        "roi": -0.1752
       }
     },
     "AST": {
@@ -3991,40 +3936,7 @@
           }
         ]
       },
-      "coupon": {
-        "date": "2026-12-04",
-        "model_version": "ast-2026-12-04",
-        "stat": "AST",
-        "paper_trading": true,
-        "injury_report": true,
-        "n_out": 15,
-        "n_predictions": 12,
-        "picks": [
-          {
-            "game": "San Antonio Spurs @ Dallas Mavericks",
-            "player": "Cooper Flagg",
-            "bet": "over",
-            "stat": "AST",
-            "line": 5.5,
-            "odds": 2.083,
-            "bookmaker": "kalshi",
-            "pts_predicted": 6.7,
-            "p_over": 0.614,
-            "confidence": 61,
-            "ev": 0.2793,
-            "p_market": 0.455,
-            "top_features": [
-              "ast_ewm",
-              "min_avg_10",
-              "opp_ast_allowed"
-            ],
-            "reasoning": "model 6.7 as. vs linia 5.5 (kalshi), ewm 7.1, min 33.7, opp_ast_allowed 26.1, EV +27.9%"
-          }
-        ],
-        "total_picks": 1,
-        "simulated_stake_per_pick": 10.0,
-        "simulated_total_stake": 10.0
-      },
+      "coupon": null,
       "history": [
         {
           "game": "San Antonio Spurs @ Dallas Mavericks",
@@ -4046,9 +3958,9 @@
           ],
           "reasoning": "model 6.7 as. vs linia 5.5 (kalshi), ewm 7.1, min 33.7, opp_ast_allowed 26.1, EV +27.9%",
           "date": "2026-12-04",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 8.0,
+          "result": "WIN",
+          "profit": 1.083
         },
         {
           "game": "Cleveland Cavaliers @ Chicago Bulls",
@@ -4070,9 +3982,9 @@
           ],
           "reasoning": "model 1.8 as. vs linia 1.5 (kalshi), ewm 2.0, min 30.0, opp_ast_allowed 26.9, EV +15.5%",
           "date": "2026-12-03",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 1.0,
+          "result": "WIN",
+          "profit": 1.439
         },
         {
           "game": "Washington Wizards @ Miami Heat",
@@ -4094,9 +4006,9 @@
           ],
           "reasoning": "model 3.0 as. vs linia 1.5 (kalshi), ewm 2.6, min 35.4, opp_ast_allowed 27.7, EV +15.9%",
           "date": "2026-12-03",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 4.0,
+          "result": "WIN",
+          "profit": 0.493
         },
         {
           "game": "Utah Jazz @ Portland Trail Blazers",
@@ -4118,9 +4030,9 @@
           ],
           "reasoning": "model 4.6 as. vs linia 7.5 (kalshi), ewm 7.2, min 25.6, opp_ast_allowed 22.2, EV +40.3%",
           "date": "2026-12-03",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 2.0,
+          "result": "WIN",
+          "profit": 0.587
         },
         {
           "game": "Los Angeles Lakers @ New Orleans Pelicans",
@@ -6332,10 +6244,10 @@
         }
       ],
       "kpi": {
-        "picks": 91,
-        "wins": 50,
-        "pnl": 7.6,
-        "roi": 0.0836
+        "picks": 95,
+        "wins": 54,
+        "pnl": 11.21,
+        "roi": 0.118
       }
     },
     "FG3M": {
@@ -6453,40 +6365,7 @@
           }
         ]
       },
-      "coupon": {
-        "date": "2026-12-04",
-        "model_version": "fg3m-2026-12-04",
-        "stat": "FG3M",
-        "paper_trading": true,
-        "injury_report": true,
-        "n_out": 15,
-        "n_predictions": 12,
-        "picks": [
-          {
-            "game": "San Antonio Spurs @ Dallas Mavericks",
-            "player": "De'Aaron Fox",
-            "bet": "under",
-            "stat": "FG3M",
-            "line": 1.5,
-            "odds": 2.273,
-            "bookmaker": "kalshi",
-            "pts_predicted": 1.4,
-            "p_over": 0.406,
-            "confidence": 59,
-            "ev": 0.351,
-            "p_market": 0.585,
-            "top_features": [
-              "fg3m_ewm",
-              "min_avg_10",
-              "opp_fg3a_allowed"
-            ],
-            "reasoning": "model 1.4 3pt vs linia 1.5 (kalshi), ewm 0.8, min 29.2, opp_fg3a_allowed 39.8, EV +35.1%"
-          }
-        ],
-        "total_picks": 1,
-        "simulated_stake_per_pick": 10.0,
-        "simulated_total_stake": 10.0
-      },
+      "coupon": null,
       "history": [
         {
           "game": "San Antonio Spurs @ Dallas Mavericks",
@@ -6508,9 +6387,9 @@
           ],
           "reasoning": "model 1.4 3pt vs linia 1.5 (kalshi), ewm 0.8, min 29.2, opp_fg3a_allowed 39.8, EV +35.1%",
           "date": "2026-12-04",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 1.0,
+          "result": "WIN",
+          "profit": 1.273
         },
         {
           "game": "Washington Wizards @ Miami Heat",
@@ -6532,9 +6411,9 @@
           ],
           "reasoning": "model 0.8 3pt vs linia 0.5 (kalshi), ewm 0.7, min 35.4, opp_fg3a_allowed 36.4, EV +11.2%",
           "date": "2026-12-03",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 0.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Utah Jazz @ Portland Trail Blazers",
@@ -6556,9 +6435,9 @@
           ],
           "reasoning": "model 1.6 3pt vs linia 1.5 (kalshi), ewm 1.4, min 28.5, opp_fg3a_allowed 35.2, EV +13.8%",
           "date": "2026-12-03",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 0.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Cleveland Cavaliers @ Chicago Bulls",
@@ -6580,9 +6459,9 @@
           ],
           "reasoning": "model 2.4 3pt vs linia 2.5 (kalshi), ewm 3.0, min 24.9, opp_fg3a_allowed 38.6, EV +20.0%",
           "date": "2026-12-03",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 5.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Charlotte Hornets @ Boston Celtics",
@@ -7690,10 +7569,10 @@
         }
       ],
       "kpi": {
-        "picks": 44,
-        "wins": 24,
-        "pnl": 4.8,
-        "roi": 0.1092
+        "picks": 48,
+        "wins": 25,
+        "pnl": 3.08,
+        "roi": 0.0641
       }
     }
   },
@@ -9829,21 +9708,28 @@
     ]
   },
   "daily": {
-    "date": "2026-12-04",
-    "picks": [
+    "date": "2026-12-05",
+    "picks": [],
+    "n_candidates": 0,
+    "rule": "jeden typ na mecz: spośród linii z EV ≥ 0% i kursem 1.4–3.0 największa pewność modelu",
+    "history": [
       {
-        "game": "San Antonio Spurs @ Dallas Mavericks",
-        "player": "De'Aaron Fox",
-        "player_id": 1628368,
-        "stat": "REB",
+        "game": "Memphis Grizzlies @ Portland Trail Blazers",
+        "player": "Deni Avdija",
+        "player_id": 1630166,
+        "stat": "PTS",
         "bet": "under",
-        "line": 5.5,
-        "odds": 1.538,
-        "bookmaker": "kalshi",
-        "mu": 3.5,
-        "confidence": 0.833,
-        "ev": 0.2813,
-        "reasoning": "model 3.5 zb. vs linia 5.5 (kalshi), pewność 83%, EV +28.1%"
+        "line": 25.5,
+        "odds": 1.85,
+        "bookmaker": "unibet",
+        "mu": 22.0,
+        "confidence": 0.665,
+        "ev": 0.2312,
+        "reasoning": "model 22.0 pkt vs linia 25.5 (unibet), pewność 67%, EV +23.1%",
+        "date": "2026-12-04",
+        "actual": null,
+        "result": null,
+        "profit": null
       },
       {
         "game": "Boston Celtics @ Detroit Pistons",
@@ -9857,28 +9743,30 @@
         "mu": 11.7,
         "confidence": 0.74,
         "ev": 0.3544,
-        "reasoning": "model 11.7 pkt vs linia 15.5 (unibet), pewność 74%, EV +35.4%"
+        "reasoning": "model 11.7 pkt vs linia 15.5 (unibet), pewność 74%, EV +35.4%",
+        "date": "2026-12-04",
+        "actual": null,
+        "result": null,
+        "profit": null
       },
       {
-        "game": "Memphis Grizzlies @ Portland Trail Blazers",
-        "player": "Deni Avdija",
-        "player_id": 1630166,
-        "stat": "PTS",
+        "game": "San Antonio Spurs @ Dallas Mavericks",
+        "player": "De'Aaron Fox",
+        "player_id": 1628368,
+        "stat": "REB",
         "bet": "under",
-        "line": 25.5,
-        "odds": 1.85,
-        "bookmaker": "unibet",
-        "mu": 22.0,
-        "confidence": 0.665,
-        "ev": 0.2312,
-        "reasoning": "model 22.0 pkt vs linia 25.5 (unibet), pewność 67%, EV +23.1%"
-      }
-    ],
-    "n_candidates": 156,
-    "n_games": 3,
-    "rule": "jeden typ na mecz: spośród linii z EV ≥ 0% i kursem 1.4–3.0 największa pewność modelu",
-    "paper_trading": true,
-    "history": [
+        "line": 5.5,
+        "odds": 1.538,
+        "bookmaker": "kalshi",
+        "mu": 3.5,
+        "confidence": 0.833,
+        "ev": 0.2813,
+        "reasoning": "model 3.5 zb. vs linia 5.5 (kalshi), pewność 83%, EV +28.1%",
+        "date": "2026-12-04",
+        "actual": 10.0,
+        "result": "LOSS",
+        "profit": -1.0
+      },
       {
         "game": "Boston Celtics @ Detroit Pistons",
         "player": "Neemias Queta",
@@ -9965,9 +9853,9 @@
         "ev": 0.1586,
         "reasoning": "model 3.0 as. vs linia 1.5 (kalshi), pewność 78%, EV +15.9%",
         "date": "2026-12-03",
-        "actual": null,
-        "result": null,
-        "profit": null
+        "actual": 4.0,
+        "result": "WIN",
+        "profit": 0.493
       },
       {
         "game": "Cleveland Cavaliers @ Chicago Bulls",
@@ -9983,9 +9871,9 @@
         "ev": 0.1498,
         "reasoning": "model 3.8 zb. vs linia 5.5 (kalshi), pewność 79%, EV +15.0%",
         "date": "2026-12-03",
-        "actual": null,
-        "result": null,
-        "profit": null
+        "actual": 5.0,
+        "result": "WIN",
+        "profit": 0.449
       },
       {
         "game": "Utah Jazz @ Portland Trail Blazers",
@@ -10001,9 +9889,9 @@
         "ev": 0.4031,
         "reasoning": "model 4.6 as. vs linia 7.5 (kalshi), pewność 88%, EV +40.3%",
         "date": "2026-12-03",
-        "actual": null,
-        "result": null,
-        "profit": null
+        "actual": 2.0,
+        "result": "WIN",
+        "profit": 0.587
       },
       {
         "game": "Indiana Pacers @ Atlanta Hawks",
@@ -11624,60 +11512,6 @@
         "actual": 9.0,
         "result": "LOSS",
         "profit": -1.0
-      },
-      {
-        "game": "New Orleans Pelicans @ Golden State Warriors",
-        "player": "Karlo Matković",
-        "player_id": 1631255,
-        "stat": "REB",
-        "bet": "under",
-        "line": 7.5,
-        "odds": 2.0,
-        "bookmaker": "kalshi",
-        "mu": 3.9,
-        "confidence": 0.927,
-        "ev": 0.854,
-        "reasoning": "model 3.9 zb. vs linia 7.5 (kalshi), pewność 93%, EV +85.4%",
-        "date": "2026-11-09",
-        "actual": 6.0,
-        "result": "WIN",
-        "profit": 1.0
-      },
-      {
-        "game": "Utah Jazz @ Minnesota Timberwolves",
-        "player": "Keyonte George",
-        "player_id": 1641718,
-        "stat": "AST",
-        "bet": "under",
-        "line": 7.5,
-        "odds": 1.923,
-        "bookmaker": "kalshi",
-        "mu": 5.5,
-        "confidence": 0.78,
-        "ev": 0.4997,
-        "reasoning": "model 5.5 as. vs linia 7.5 (kalshi), pewność 78%, EV +50.0%",
-        "date": "2026-11-08",
-        "actual": 8.0,
-        "result": "LOSS",
-        "profit": -1.0
-      },
-      {
-        "game": "Boston Celtics @ Milwaukee Bucks",
-        "player": "Brayden Burries",
-        "player_id": 1643415,
-        "stat": "AST",
-        "bet": "under",
-        "line": 3.5,
-        "odds": 1.408,
-        "bookmaker": "kalshi",
-        "mu": 2.3,
-        "confidence": 0.781,
-        "ev": 0.1001,
-        "reasoning": "model 2.3 as. vs linia 3.5 (kalshi), pewność 78%, EV +10.0%",
-        "date": "2026-11-08",
-        "actual": 4.0,
-        "result": "LOSS",
-        "profit": -1.0
       }
     ],
     "backtest": {
@@ -11719,16 +11553,15 @@
       }
     },
     "kpi": {
-      "picks": 128,
-      "wins": 66,
-      "pnl": -15.19,
-      "roi": -0.1187
+      "picks": 132,
+      "wins": 69,
+      "pnl": -14.66,
+      "roi": -0.1111
     }
   },
   "player_ids": {
-    "Isaiah Joe": 1630198,
-    "Deni Avdija": 1630166,
     "Kyrie Irving": 202681,
+    "Dominick Barlow": 1631230,
     "Brice Sensabaugh": 1641729,
     "Quentin Grimes": 1629656,
     "Reed Sheppard": 1642263,
@@ -11843,7 +11676,6 @@
     "Coby White": 1629632,
     "Ryan Rollins": 1631157,
     "Bones Hyland": 1630538,
-    "Dominick Barlow": 1631230,
     "Rudy Gobert": 203497,
     "Herbert Jones": 1630529,
     "Keyonte George": 1641718,
@@ -11887,9 +11719,11 @@
     "Jrue Holiday": 201950,
     "Devin Vassell": 1630170,
     "Paul George": 202331,
+    "Deni Avdija": 1630166,
     "Malik Monk": 1628370,
     "Michael Porter Jr.": 1629008,
     "Dillon Brooks": 1628415,
+    "Isaiah Joe": 1630198,
     "Nickeil Alexander-Walker": 1629638,
     "Naz Reid": 1629675,
     "Pascal Siakam": 1627783,
