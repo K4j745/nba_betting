@@ -1,142 +1,9 @@
 {
-  "generated_at": "2026-12-06T02:35:20.639048",
-  "game_date": "2026-12-05",
-  "today_coupon": {
-    "date": "2026-12-05",
-    "model_version": "pts-2026-12-05",
-    "stat": "PTS",
-    "paper_trading": true,
-    "injury_report": true,
-    "n_out": 15,
-    "n_predictions": 85,
-    "picks": [
-      {
-        "game": "Los Angeles Clippers @ Minnesota Timberwolves",
-        "player": "Terrence Shannon Jr",
-        "bet": "under",
-        "stat": "PTS",
-        "line": 16.5,
-        "odds": 1.79,
-        "bookmaker": "unibet",
-        "pts_predicted": 12.8,
-        "p_over": 0.273,
-        "confidence": 73,
-        "ev": 0.3013,
-        "p_market": null,
-        "top_features": [
-          "pts_ewm",
-          "min_avg_10",
-          "opp_def_rtg"
-        ],
-        "reasoning": "model 12.8 pkt vs linia 16.5 (unibet), ewm 14.4, min 26.9, opp_def_rtg 114.8, EV +30.1%"
-      },
-      {
-        "game": "Orlando Magic @ Cleveland Cavaliers",
-        "player": "Jaylon Tyson",
-        "bet": "under",
-        "stat": "PTS",
-        "line": 9.5,
-        "odds": 1.87,
-        "bookmaker": "unibet",
-        "pts_predicted": 7.3,
-        "p_over": 0.33,
-        "confidence": 67,
-        "ev": 0.2529,
-        "p_market": null,
-        "top_features": [
-          "pts_ewm",
-          "min_avg_10",
-          "opp_def_rtg"
-        ],
-        "reasoning": "model 7.3 pkt vs linia 9.5 (unibet), ewm 6.6, min 25.1, opp_def_rtg 109.5, EV +25.2%"
-      },
-      {
-        "game": "Memphis Grizzlies @ Portland Trail Blazers",
-        "player": "Kris Murray",
-        "bet": "under",
-        "stat": "PTS",
-        "line": 6.5,
-        "odds": 1.85,
-        "bookmaker": "unibet",
-        "pts_predicted": 4.9,
-        "p_over": 0.356,
-        "confidence": 64,
-        "ev": 0.1914,
-        "p_market": null,
-        "top_features": [
-          "pts_ewm",
-          "min_avg_10",
-          "opp_def_rtg"
-        ],
-        "reasoning": "model 4.9 pkt vs linia 6.5 (unibet), ewm 5.5, min 21.4, opp_def_rtg 106.7, EV +19.2%"
-      },
-      {
-        "game": "Sacramento Kings @ Denver Nuggets",
-        "player": "De'Andre Hunter",
-        "bet": "under",
-        "stat": "PTS",
-        "line": 15.5,
-        "odds": 1.75,
-        "bookmaker": "unibet",
-        "pts_predicted": 12.9,
-        "p_over": 0.335,
-        "confidence": 66,
-        "ev": 0.1638,
-        "p_market": null,
-        "top_features": [
-          "pts_ewm",
-          "min_avg_10",
-          "opp_def_rtg"
-        ],
-        "reasoning": "model 12.9 pkt vs linia 15.5 (unibet), ewm 12.9, min 36.7, opp_def_rtg 113.8, EV +16.3%"
-      },
-      {
-        "game": "Los Angeles Lakers @ Oklahoma City Thunder",
-        "player": "Quentin Grimes",
-        "bet": "over",
-        "stat": "PTS",
-        "line": 9.5,
-        "odds": 1.87,
-        "bookmaker": "unibet",
-        "pts_predicted": 11.2,
-        "p_over": 0.614,
-        "confidence": 61,
-        "ev": 0.1482,
-        "p_market": null,
-        "top_features": [
-          "pts_ewm",
-          "min_avg_10",
-          "opp_def_rtg"
-        ],
-        "reasoning": "model 11.2 pkt vs linia 9.5 (unibet), ewm 12.0, min 31.5, opp_def_rtg 110.5, EV +14.8%"
-      },
-      {
-        "game": "Phoenix Suns @ Houston Rockets",
-        "player": "Dillon Brooks",
-        "bet": "under",
-        "stat": "PTS",
-        "line": 16.5,
-        "odds": 1.83,
-        "bookmaker": "unibet",
-        "pts_predicted": 14.7,
-        "p_over": 0.392,
-        "confidence": 61,
-        "ev": 0.1126,
-        "p_market": null,
-        "top_features": [
-          "pts_ewm",
-          "min_avg_10",
-          "opp_def_rtg"
-        ],
-        "reasoning": "model 14.7 pkt vs linia 16.5 (unibet), ewm 16.6, min 28.4, opp_def_rtg 111.4, EV +11.3%"
-      }
-    ],
-    "total_picks": 6,
-    "simulated_stake_per_pick": 10.0,
-    "simulated_total_stake": 60.0
-  },
-  "no_games_reason": null,
-  "status_message": "",
+  "generated_at": "2026-12-06T16:01:39.737733",
+  "game_date": "2026-12-06",
+  "today_coupon": null,
+  "no_games_reason": "no_props_today",
+  "status_message": "Brak meczów / propsów na dziś (API nie zwróciło zakładów na punkty zawodników).",
   "kpi": {
     "win_rate": 0.3273,
     "roi_30d": -0.472,
@@ -1568,60 +1435,7 @@
           }
         ]
       },
-      "coupon": {
-        "date": "2026-12-05",
-        "model_version": "reb-2026-12-05",
-        "stat": "REB",
-        "paper_trading": true,
-        "injury_report": true,
-        "n_out": 15,
-        "n_predictions": 27,
-        "picks": [
-          {
-            "game": "Memphis Grizzlies @ Portland Trail Blazers",
-            "player": "Kris Murray",
-            "bet": "under",
-            "stat": "REB",
-            "line": 3.5,
-            "odds": 2.273,
-            "bookmaker": "kalshi",
-            "pts_predicted": 2.8,
-            "p_over": 0.308,
-            "confidence": 69,
-            "ev": 0.5733,
-            "p_market": 0.585,
-            "top_features": [
-              "reb_ewm",
-              "min_avg_10",
-              "opp_reb_allowed"
-            ],
-            "reasoning": "model 2.8 zb. vs linia 3.5 (kalshi), ewm 3.3, min 21.4, opp_reb_allowed 42.8, EV +57.3%"
-          },
-          {
-            "game": "Boston Celtics @ Detroit Pistons",
-            "player": "Neemias Queta",
-            "bet": "over",
-            "stat": "REB",
-            "line": 5.5,
-            "odds": 2.041,
-            "bookmaker": "kalshi",
-            "pts_predicted": 7.0,
-            "p_over": 0.663,
-            "confidence": 66,
-            "ev": 0.3535,
-            "p_market": 0.44499999999999995,
-            "top_features": [
-              "reb_ewm",
-              "min_avg_10",
-              "opp_reb_allowed"
-            ],
-            "reasoning": "model 7.0 zb. vs linia 5.5 (kalshi), ewm 8.0, min 25.7, opp_reb_allowed 47.2, EV +35.4%"
-          }
-        ],
-        "total_picks": 2,
-        "simulated_stake_per_pick": 10.0,
-        "simulated_total_stake": 20.0
-      },
+      "coupon": null,
       "history": [
         {
           "game": "Boston Celtics @ Detroit Pistons",
@@ -4146,60 +3960,7 @@
           }
         ]
       },
-      "coupon": {
-        "date": "2026-12-05",
-        "model_version": "ast-2026-12-05",
-        "stat": "AST",
-        "paper_trading": true,
-        "injury_report": true,
-        "n_out": 15,
-        "n_predictions": 22,
-        "picks": [
-          {
-            "game": "Boston Celtics @ Detroit Pistons",
-            "player": "Kevin Huerter",
-            "bet": "over",
-            "stat": "AST",
-            "line": 1.5,
-            "odds": 2.381,
-            "bookmaker": "kalshi",
-            "pts_predicted": 3.1,
-            "p_over": 0.802,
-            "confidence": 80,
-            "ev": 0.9092,
-            "p_market": 0.39,
-            "top_features": [
-              "ast_ewm",
-              "min_avg_10",
-              "opp_ast_allowed"
-            ],
-            "reasoning": "model 3.1 as. vs linia 1.5 (kalshi), ewm 3.5, min 30.9, opp_ast_allowed 24.6, EV +90.9%"
-          },
-          {
-            "game": "Memphis Grizzlies @ Portland Trail Blazers",
-            "player": "Kris Murray",
-            "bet": "under",
-            "stat": "AST",
-            "line": 1.5,
-            "odds": 1.923,
-            "bookmaker": "kalshi",
-            "pts_predicted": 1.2,
-            "p_over": 0.317,
-            "confidence": 68,
-            "ev": 0.3129,
-            "p_market": 0.505,
-            "top_features": [
-              "ast_ewm",
-              "min_avg_10",
-              "opp_ast_allowed"
-            ],
-            "reasoning": "model 1.2 as. vs linia 1.5 (kalshi), ewm 1.3, min 21.4, opp_ast_allowed 21.8, EV +31.3%"
-          }
-        ],
-        "total_picks": 2,
-        "simulated_stake_per_pick": 10.0,
-        "simulated_total_stake": 20.0
-      },
+      "coupon": null,
       "history": [
         {
           "game": "Memphis Grizzlies @ Portland Trail Blazers",
@@ -6676,60 +6437,7 @@
           }
         ]
       },
-      "coupon": {
-        "date": "2026-12-05",
-        "model_version": "fg3m-2026-12-05",
-        "stat": "FG3M",
-        "paper_trading": true,
-        "injury_report": true,
-        "n_out": 15,
-        "n_predictions": 24,
-        "picks": [
-          {
-            "game": "Boston Celtics @ Detroit Pistons",
-            "player": "Paul George",
-            "bet": "over",
-            "stat": "FG3M",
-            "line": 0.5,
-            "odds": 2.222,
-            "bookmaker": "kalshi",
-            "pts_predicted": 2.7,
-            "p_over": 0.905,
-            "confidence": 91,
-            "ev": 1.0112,
-            "p_market": 0.425,
-            "top_features": [
-              "fg3m_ewm",
-              "min_avg_10",
-              "opp_fg3a_allowed"
-            ],
-            "reasoning": "model 2.7 3pt vs linia 0.5 (kalshi), ewm 3.0, min 30.0, opp_fg3a_allowed 35.4, EV +101.1%"
-          },
-          {
-            "game": "Memphis Grizzlies @ Portland Trail Blazers",
-            "player": "Kris Murray",
-            "bet": "under",
-            "stat": "FG3M",
-            "line": 0.5,
-            "odds": 2.273,
-            "bookmaker": "kalshi",
-            "pts_predicted": 0.5,
-            "p_over": 0.401,
-            "confidence": 60,
-            "ev": 0.3625,
-            "p_market": 0.585,
-            "top_features": [
-              "fg3m_ewm",
-              "min_avg_10",
-              "opp_fg3a_allowed"
-            ],
-            "reasoning": "model 0.5 3pt vs linia 0.5 (kalshi), ewm 0.5, min 21.4, opp_fg3a_allowed 34.9, EV +36.2%"
-          }
-        ],
-        "total_picks": 2,
-        "simulated_stake_per_pick": 10.0,
-        "simulated_total_stake": 20.0
-      },
+      "coupon": null,
       "history": [
         {
           "game": "Memphis Grizzlies @ Portland Trail Blazers",
@@ -8157,986 +7865,6 @@
     "generated": "2026-12-06T02:34:21.481014+00:00",
     "injury_report": true,
     "games": [
-      {
-        "game_date": "2026-12-05",
-        "tip": "2026-12-06T03:10:00+00:00",
-        "home": "POR",
-        "away": "MEM",
-        "home_name": "Portland Trail Blazers",
-        "away_name": "Memphis Grizzlies",
-        "teams": {
-          "MEM": [
-            {
-              "player": "Cedric Coward",
-              "id": 1642907,
-              "status": null,
-              "lines": {
-                "PTS": 14.5,
-                "REB": 7.5,
-                "AST": 3.5
-              },
-              "avg5": {
-                "MIN": 29.2,
-                "PTS": 17.6,
-                "REB": 7.8,
-                "AST": 3.0
-              },
-              "season": {
-                "MIN": 29.0,
-                "PTS": 15.9,
-                "REB": 8.0,
-                "AST": 3.3
-              },
-              "games": [
-                {
-                  "date": "2026-12-02",
-                  "opp": "DET",
-                  "home": false,
-                  "min": 32,
-                  "pts": 12,
-                  "reb": 10,
-                  "ast": 3
-                },
-                {
-                  "date": "2026-12-01",
-                  "opp": "PHI",
-                  "home": false,
-                  "min": 29,
-                  "pts": 24,
-                  "reb": 3,
-                  "ast": 4
-                },
-                {
-                  "date": "2026-11-29",
-                  "opp": "LAL",
-                  "home": true,
-                  "min": 31,
-                  "pts": 16,
-                  "reb": 13,
-                  "ast": 4
-                },
-                {
-                  "date": "2026-11-27",
-                  "opp": "MIN",
-                  "home": false,
-                  "min": 28,
-                  "pts": 22,
-                  "reb": 3,
-                  "ast": 3
-                },
-                {
-                  "date": "2026-11-25",
-                  "opp": "LAC",
-                  "home": true,
-                  "min": 26,
-                  "pts": 14,
-                  "reb": 10,
-                  "ast": 1
-                }
-              ]
-            },
-            {
-              "player": "Ty Jerome",
-              "id": 1629660,
-              "status": null,
-              "lines": {
-                "PTS": 19.5,
-                "REB": 3.5,
-                "AST": 3.5
-              },
-              "avg5": {
-                "MIN": 26.8,
-                "PTS": 15.0,
-                "REB": 3.4,
-                "AST": 4.4
-              },
-              "season": {
-                "MIN": 29.3,
-                "PTS": 22.3,
-                "REB": 3.4,
-                "AST": 4.9
-              },
-              "games": [
-                {
-                  "date": "2026-12-02",
-                  "opp": "DET",
-                  "home": false,
-                  "min": 28,
-                  "pts": 17,
-                  "reb": 4,
-                  "ast": 4
-                },
-                {
-                  "date": "2026-12-01",
-                  "opp": "PHI",
-                  "home": false,
-                  "min": 27,
-                  "pts": 12,
-                  "reb": 4,
-                  "ast": 4
-                },
-                {
-                  "date": "2026-11-29",
-                  "opp": "LAL",
-                  "home": true,
-                  "min": 27,
-                  "pts": 11,
-                  "reb": 3,
-                  "ast": 4
-                },
-                {
-                  "date": "2026-11-27",
-                  "opp": "MIN",
-                  "home": false,
-                  "min": 27,
-                  "pts": 18,
-                  "reb": 1,
-                  "ast": 3
-                },
-                {
-                  "date": "2026-11-25",
-                  "opp": "LAC",
-                  "home": true,
-                  "min": 25,
-                  "pts": 17,
-                  "reb": 5,
-                  "ast": 7
-                }
-              ]
-            },
-            {
-              "player": "Cam Spencer",
-              "id": 1642285,
-              "status": null,
-              "lines": {
-                "PTS": 14.5,
-                "REB": 3.5,
-                "AST": 5.5
-              },
-              "avg5": {
-                "MIN": 26.6,
-                "PTS": 13.8,
-                "REB": 3.4,
-                "AST": 5.2
-              },
-              "season": {
-                "MIN": 23.7,
-                "PTS": 12.3,
-                "REB": 3.1,
-                "AST": 5.6
-              },
-              "games": [
-                {
-                  "date": "2026-12-02",
-                  "opp": "DET",
-                  "home": false,
-                  "min": 28,
-                  "pts": 10,
-                  "reb": 7,
-                  "ast": 5
-                },
-                {
-                  "date": "2026-12-01",
-                  "opp": "PHI",
-                  "home": false,
-                  "min": 27,
-                  "pts": 21,
-                  "reb": 0,
-                  "ast": 7
-                },
-                {
-                  "date": "2026-11-29",
-                  "opp": "LAL",
-                  "home": true,
-                  "min": 26,
-                  "pts": 6,
-                  "reb": 4,
-                  "ast": 6
-                },
-                {
-                  "date": "2026-11-27",
-                  "opp": "MIN",
-                  "home": false,
-                  "min": 28,
-                  "pts": 16,
-                  "reb": 6,
-                  "ast": 4
-                },
-                {
-                  "date": "2026-11-25",
-                  "opp": "LAC",
-                  "home": true,
-                  "min": 24,
-                  "pts": 16,
-                  "reb": 0,
-                  "ast": 4
-                }
-              ]
-            },
-            {
-              "player": "Jaylen Wells",
-              "id": 1642377,
-              "status": null,
-              "lines": {
-                "PTS": 9.5,
-                "REB": 3.5,
-                "AST": null
-              },
-              "avg5": {
-                "MIN": 25.8,
-                "PTS": 11.4,
-                "REB": 4.0,
-                "AST": 1.2
-              },
-              "season": {
-                "MIN": 26.2,
-                "PTS": 11.1,
-                "REB": 3.3,
-                "AST": 1.2
-              },
-              "games": [
-                {
-                  "date": "2026-12-02",
-                  "opp": "DET",
-                  "home": false,
-                  "min": 23,
-                  "pts": 10,
-                  "reb": 3,
-                  "ast": 2
-                },
-                {
-                  "date": "2026-12-01",
-                  "opp": "PHI",
-                  "home": false,
-                  "min": 27,
-                  "pts": 5,
-                  "reb": 4,
-                  "ast": 0
-                },
-                {
-                  "date": "2026-11-29",
-                  "opp": "LAL",
-                  "home": true,
-                  "min": 27,
-                  "pts": 13,
-                  "reb": 4,
-                  "ast": 1
-                },
-                {
-                  "date": "2026-11-27",
-                  "opp": "MIN",
-                  "home": false,
-                  "min": 25,
-                  "pts": 10,
-                  "reb": 3,
-                  "ast": 2
-                },
-                {
-                  "date": "2026-11-25",
-                  "opp": "LAC",
-                  "home": true,
-                  "min": 27,
-                  "pts": 19,
-                  "reb": 6,
-                  "ast": 1
-                }
-              ]
-            },
-            {
-              "player": "Taylor Hendricks",
-              "id": 1641707,
-              "status": null,
-              "lines": {
-                "PTS": 9.5,
-                "REB": 3.5,
-                "AST": null
-              },
-              "avg5": {
-                "MIN": 22.6,
-                "PTS": 10.2,
-                "REB": 3.2,
-                "AST": 0.6
-              },
-              "season": {
-                "MIN": 17.6,
-                "PTS": 8.6,
-                "REB": 3.6,
-                "AST": 0.9
-              },
-              "games": [
-                {
-                  "date": "2026-12-02",
-                  "opp": "DET",
-                  "home": false,
-                  "min": 22,
-                  "pts": 12,
-                  "reb": 4,
-                  "ast": 0
-                },
-                {
-                  "date": "2026-12-01",
-                  "opp": "PHI",
-                  "home": false,
-                  "min": 23,
-                  "pts": 13,
-                  "reb": 6,
-                  "ast": 2
-                },
-                {
-                  "date": "2026-11-29",
-                  "opp": "LAL",
-                  "home": true,
-                  "min": 23,
-                  "pts": 14,
-                  "reb": 3,
-                  "ast": 0
-                },
-                {
-                  "date": "2026-11-27",
-                  "opp": "MIN",
-                  "home": false,
-                  "min": 20,
-                  "pts": 7,
-                  "reb": 3,
-                  "ast": 0
-                },
-                {
-                  "date": "2026-11-25",
-                  "opp": "LAC",
-                  "home": true,
-                  "min": 25,
-                  "pts": 5,
-                  "reb": 0,
-                  "ast": 1
-                }
-              ]
-            },
-            {
-              "player": "Kris Murray",
-              "id": 1631200,
-              "status": null,
-              "lines": {
-                "PTS": 4.5,
-                "REB": 3.5,
-                "AST": 1.5
-              },
-              "avg5": {
-                "MIN": 30.8,
-                "PTS": 7.8,
-                "REB": 5.0,
-                "AST": 2.2
-              },
-              "season": {
-                "MIN": 16.8,
-                "PTS": 3.8,
-                "REB": 2.4,
-                "AST": 1.1
-              },
-              "games": [
-                {
-                  "date": "2026-12-02",
-                  "opp": "DET",
-                  "home": false,
-                  "min": 30,
-                  "pts": 3,
-                  "reb": 7,
-                  "ast": 0
-                },
-                {
-                  "date": "2026-12-01",
-                  "opp": "PHI",
-                  "home": false,
-                  "min": 30,
-                  "pts": 7,
-                  "reb": 7,
-                  "ast": 3
-                },
-                {
-                  "date": "2026-11-29",
-                  "opp": "LAL",
-                  "home": true,
-                  "min": 33,
-                  "pts": 15,
-                  "reb": 1,
-                  "ast": 3
-                },
-                {
-                  "date": "2026-11-27",
-                  "opp": "MIN",
-                  "home": false,
-                  "min": 29,
-                  "pts": 6,
-                  "reb": 6,
-                  "ast": 2
-                },
-                {
-                  "date": "2026-11-25",
-                  "opp": "LAC",
-                  "home": true,
-                  "min": 32,
-                  "pts": 8,
-                  "reb": 4,
-                  "ast": 3
-                }
-              ]
-            },
-            {
-              "player": "Javon Small",
-              "id": 1642914,
-              "status": null,
-              "lines": {
-                "PTS": null,
-                "REB": null,
-                "AST": null
-              },
-              "avg5": {
-                "MIN": 16.0,
-                "PTS": 7.4,
-                "REB": 2.4,
-                "AST": 2.0
-              },
-              "season": {
-                "MIN": 19.9,
-                "PTS": 8.4,
-                "REB": 2.9,
-                "AST": 4.3
-              },
-              "games": [
-                {
-                  "date": "2026-12-02",
-                  "opp": "DET",
-                  "home": false,
-                  "min": 16,
-                  "pts": 4,
-                  "reb": 3,
-                  "ast": 1
-                },
-                {
-                  "date": "2026-12-01",
-                  "opp": "PHI",
-                  "home": false,
-                  "min": 15,
-                  "pts": 4,
-                  "reb": 5,
-                  "ast": 4
-                },
-                {
-                  "date": "2026-11-29",
-                  "opp": "LAL",
-                  "home": true,
-                  "min": 15,
-                  "pts": 2,
-                  "reb": 1,
-                  "ast": 2
-                },
-                {
-                  "date": "2026-11-27",
-                  "opp": "MIN",
-                  "home": false,
-                  "min": 17,
-                  "pts": 19,
-                  "reb": 1,
-                  "ast": 2
-                },
-                {
-                  "date": "2026-11-25",
-                  "opp": "LAC",
-                  "home": true,
-                  "min": 17,
-                  "pts": 8,
-                  "reb": 2,
-                  "ast": 1
-                }
-              ]
-            }
-          ],
-          "POR": [
-            {
-              "player": "Toumani Camara",
-              "id": 1641739,
-              "status": null,
-              "lines": {
-                "PTS": 14.5,
-                "REB": 5.5,
-                "AST": 1.5
-              },
-              "avg5": {
-                "MIN": 33.4,
-                "PTS": 15.6,
-                "REB": 5.8,
-                "AST": 1.2
-              },
-              "season": {
-                "MIN": 30.7,
-                "PTS": 12.6,
-                "REB": 4.2,
-                "AST": 1.4
-              },
-              "games": [
-                {
-                  "date": "2026-12-03",
-                  "opp": "UTA",
-                  "home": true,
-                  "min": 34,
-                  "pts": 18,
-                  "reb": 8,
-                  "ast": 1
-                },
-                {
-                  "date": "2026-12-01",
-                  "opp": "MIN",
-                  "home": true,
-                  "min": 38,
-                  "pts": 26,
-                  "reb": 4,
-                  "ast": 0
-                },
-                {
-                  "date": "2026-11-29",
-                  "opp": "NOP",
-                  "home": true,
-                  "min": 33,
-                  "pts": 6,
-                  "reb": 5,
-                  "ast": 1
-                },
-                {
-                  "date": "2026-11-27",
-                  "opp": "GSW",
-                  "home": true,
-                  "min": 31,
-                  "pts": 20,
-                  "reb": 8,
-                  "ast": 2
-                },
-                {
-                  "date": "2026-11-25",
-                  "opp": "SAS",
-                  "home": true,
-                  "min": 31,
-                  "pts": 8,
-                  "reb": 4,
-                  "ast": 2
-                }
-              ]
-            },
-            {
-              "player": "Deni Avdija",
-              "id": 1630166,
-              "status": null,
-              "lines": {
-                "PTS": 24.5,
-                "REB": 7.5,
-                "AST": 5.5
-              },
-              "avg5": {
-                "MIN": 31.2,
-                "PTS": 22.6,
-                "REB": 9.8,
-                "AST": 6.2
-              },
-              "season": {
-                "MIN": 32.2,
-                "PTS": 23.9,
-                "REB": 7.1,
-                "AST": 6.1
-              },
-              "games": [
-                {
-                  "date": "2026-12-03",
-                  "opp": "UTA",
-                  "home": true,
-                  "min": 33,
-                  "pts": 27,
-                  "reb": 8,
-                  "ast": 10
-                },
-                {
-                  "date": "2026-12-01",
-                  "opp": "MIN",
-                  "home": true,
-                  "min": 35,
-                  "pts": 20,
-                  "reb": 15,
-                  "ast": 7
-                },
-                {
-                  "date": "2026-11-29",
-                  "opp": "NOP",
-                  "home": true,
-                  "min": 15,
-                  "pts": 7,
-                  "reb": 7,
-                  "ast": 0
-                },
-                {
-                  "date": "2026-11-27",
-                  "opp": "GSW",
-                  "home": true,
-                  "min": 37,
-                  "pts": 26,
-                  "reb": 7,
-                  "ast": 7
-                },
-                {
-                  "date": "2026-11-25",
-                  "opp": "SAS",
-                  "home": true,
-                  "min": 36,
-                  "pts": 33,
-                  "reb": 12,
-                  "ast": 7
-                }
-              ]
-            },
-            {
-              "player": "Jrue Holiday",
-              "id": 201950,
-              "status": "out",
-              "lines": {
-                "PTS": null,
-                "REB": null,
-                "AST": null
-              },
-              "avg5": {
-                "MIN": 31.4,
-                "PTS": 13.0,
-                "REB": 4.2,
-                "AST": 4.8
-              },
-              "season": {
-                "MIN": 28.1,
-                "PTS": 13.8,
-                "REB": 3.8,
-                "AST": 4.5
-              },
-              "games": [
-                {
-                  "date": "2026-12-03",
-                  "opp": "UTA",
-                  "home": true,
-                  "min": 27,
-                  "pts": 12,
-                  "reb": 5,
-                  "ast": 3
-                },
-                {
-                  "date": "2026-12-01",
-                  "opp": "MIN",
-                  "home": true,
-                  "min": 30,
-                  "pts": 10,
-                  "reb": 3,
-                  "ast": 8
-                },
-                {
-                  "date": "2026-11-29",
-                  "opp": "NOP",
-                  "home": true,
-                  "min": 34,
-                  "pts": 20,
-                  "reb": 3,
-                  "ast": 0
-                },
-                {
-                  "date": "2026-11-27",
-                  "opp": "GSW",
-                  "home": true,
-                  "min": 34,
-                  "pts": 12,
-                  "reb": 4,
-                  "ast": 6
-                },
-                {
-                  "date": "2026-11-25",
-                  "opp": "SAS",
-                  "home": true,
-                  "min": 32,
-                  "pts": 11,
-                  "reb": 6,
-                  "ast": 7
-                }
-              ]
-            },
-            {
-              "player": "Damian Lillard",
-              "id": 203081,
-              "status": "out",
-              "lines": {
-                "PTS": null,
-                "REB": null,
-                "AST": null
-              },
-              "avg5": {
-                "MIN": 32.4,
-                "PTS": 24.0,
-                "REB": 3.6,
-                "AST": 4.0
-              },
-              "season": {
-                "MIN": 30.0,
-                "PTS": 20.9,
-                "REB": 3.2,
-                "AST": 4.2
-              },
-              "games": [
-                {
-                  "date": "2026-11-25",
-                  "opp": "SAS",
-                  "home": true,
-                  "min": 34,
-                  "pts": 29,
-                  "reb": 3,
-                  "ast": 7
-                },
-                {
-                  "date": "2026-11-23",
-                  "opp": "PHI",
-                  "home": false,
-                  "min": 29,
-                  "pts": 18,
-                  "reb": 3,
-                  "ast": 5
-                },
-                {
-                  "date": "2026-11-21",
-                  "opp": "NYK",
-                  "home": false,
-                  "min": 33,
-                  "pts": 15,
-                  "reb": 3,
-                  "ast": 3
-                },
-                {
-                  "date": "2026-11-19",
-                  "opp": "MIL",
-                  "home": false,
-                  "min": 35,
-                  "pts": 33,
-                  "reb": 6,
-                  "ast": 0
-                },
-                {
-                  "date": "2026-11-17",
-                  "opp": "MIN",
-                  "home": false,
-                  "min": 31,
-                  "pts": 25,
-                  "reb": 3,
-                  "ast": 5
-                }
-              ]
-            },
-            {
-              "player": "Donovan Clingan",
-              "id": 1642270,
-              "status": null,
-              "lines": {
-                "PTS": 14.5,
-                "REB": 11.5,
-                "AST": 1.5
-              },
-              "avg5": {
-                "MIN": 30.8,
-                "PTS": 11.2,
-                "REB": 12.0,
-                "AST": 2.0
-              },
-              "season": {
-                "MIN": 27.3,
-                "PTS": 11.5,
-                "REB": 11.5,
-                "AST": 2.1
-              },
-              "games": [
-                {
-                  "date": "2026-12-03",
-                  "opp": "UTA",
-                  "home": true,
-                  "min": 31,
-                  "pts": 13,
-                  "reb": 14,
-                  "ast": 1
-                },
-                {
-                  "date": "2026-12-01",
-                  "opp": "MIN",
-                  "home": true,
-                  "min": 35,
-                  "pts": 17,
-                  "reb": 13,
-                  "ast": 3
-                },
-                {
-                  "date": "2026-11-29",
-                  "opp": "NOP",
-                  "home": true,
-                  "min": 36,
-                  "pts": 11,
-                  "reb": 13,
-                  "ast": 2
-                },
-                {
-                  "date": "2026-11-27",
-                  "opp": "GSW",
-                  "home": true,
-                  "min": 31,
-                  "pts": 10,
-                  "reb": 12,
-                  "ast": 2
-                },
-                {
-                  "date": "2026-11-25",
-                  "opp": "SAS",
-                  "home": true,
-                  "min": 21,
-                  "pts": 5,
-                  "reb": 8,
-                  "ast": 2
-                }
-              ]
-            },
-            {
-              "player": "Sidy Cissoko",
-              "id": 1631321,
-              "status": null,
-              "lines": {
-                "PTS": 9.5,
-                "REB": 3.5,
-                "AST": 1.5
-              },
-              "avg5": {
-                "MIN": 29.8,
-                "PTS": 8.8,
-                "REB": 4.0,
-                "AST": 1.4
-              },
-              "season": {
-                "MIN": 25.7,
-                "PTS": 8.1,
-                "REB": 3.8,
-                "AST": 1.7
-              },
-              "games": [
-                {
-                  "date": "2026-12-03",
-                  "opp": "UTA",
-                  "home": true,
-                  "min": 28,
-                  "pts": 2,
-                  "reb": 4,
-                  "ast": 2
-                },
-                {
-                  "date": "2026-12-01",
-                  "opp": "MIN",
-                  "home": true,
-                  "min": 25,
-                  "pts": 4,
-                  "reb": 3,
-                  "ast": 1
-                },
-                {
-                  "date": "2026-11-29",
-                  "opp": "NOP",
-                  "home": true,
-                  "min": 36,
-                  "pts": 18,
-                  "reb": 6,
-                  "ast": 0
-                },
-                {
-                  "date": "2026-11-27",
-                  "opp": "GSW",
-                  "home": true,
-                  "min": 30,
-                  "pts": 4,
-                  "reb": 3,
-                  "ast": 2
-                },
-                {
-                  "date": "2026-11-25",
-                  "opp": "SAS",
-                  "home": true,
-                  "min": 30,
-                  "pts": 16,
-                  "reb": 4,
-                  "ast": 2
-                }
-              ]
-            },
-            {
-              "player": "Scoot Henderson",
-              "id": 1630703,
-              "status": null,
-              "lines": {
-                "PTS": 14.5,
-                "REB": 3.5,
-                "AST": 3.5
-              },
-              "avg5": {
-                "MIN": 29.8,
-                "PTS": 17.0,
-                "REB": 4.4,
-                "AST": 3.2
-              },
-              "season": {
-                "MIN": 24.7,
-                "PTS": 11.5,
-                "REB": 2.6,
-                "AST": 1.9
-              },
-              "games": [
-                {
-                  "date": "2026-12-03",
-                  "opp": "UTA",
-                  "home": true,
-                  "min": 33,
-                  "pts": 26,
-                  "reb": 3,
-                  "ast": 2
-                },
-                {
-                  "date": "2026-12-01",
-                  "opp": "MIN",
-                  "home": true,
-                  "min": 28,
-                  "pts": 11,
-                  "reb": 3,
-                  "ast": 2
-                },
-                {
-                  "date": "2026-11-29",
-                  "opp": "NOP",
-                  "home": true,
-                  "min": 34,
-                  "pts": 20,
-                  "reb": 5,
-                  "ast": 4
-                },
-                {
-                  "date": "2026-11-27",
-                  "opp": "GSW",
-                  "home": true,
-                  "min": 31,
-                  "pts": 18,
-                  "reb": 6,
-                  "ast": 7
-                },
-                {
-                  "date": "2026-11-25",
-                  "opp": "SAS",
-                  "home": true,
-                  "min": 23,
-                  "pts": 10,
-                  "reb": 5,
-                  "ast": 1
-                }
-              ]
-            }
-          ]
-        }
-      },
       {
         "game_date": "2026-12-06",
         "tip": "2026-12-06T20:40:00+00:00",
@@ -16000,91 +14728,28 @@
     ]
   },
   "daily": {
-    "date": "2026-12-05",
-    "picks": [
+    "date": "2026-12-06",
+    "picks": [],
+    "n_candidates": 0,
+    "rule": "jeden typ na mecz: spośród linii z EV ≥ 0% i kursem 1.4–3.0 największa pewność modelu",
+    "history": [
       {
-        "game": "Boston Celtics @ Detroit Pistons",
-        "player": "Daniss Jenkins",
-        "player_id": 1642450,
-        "stat": "FG3M",
-        "bet": "under",
-        "line": 4.5,
-        "odds": 1.471,
-        "bookmaker": "kalshi",
-        "mu": 1.9,
-        "confidence": 0.945,
-        "ev": 0.3902,
-        "reasoning": "model 1.9 3pt vs linia 4.5 (kalshi), pewność 95%, EV +39.0%"
-      },
-      {
-        "game": "Los Angeles Clippers @ Minnesota Timberwolves",
-        "player": "Terrence Shannon Jr",
-        "player_id": 1630545,
-        "stat": "PTS",
-        "bet": "under",
-        "line": 16.5,
-        "odds": 1.79,
-        "bookmaker": "unibet",
-        "mu": 12.8,
-        "confidence": 0.727,
-        "ev": 0.3015,
-        "reasoning": "model 12.8 pkt vs linia 16.5 (unibet), pewność 73%, EV +30.2%"
-      },
-      {
-        "game": "Memphis Grizzlies @ Portland Trail Blazers",
-        "player": "Jaylen Wells",
-        "player_id": 1642377,
-        "stat": "REB",
-        "bet": "under",
-        "line": 3.5,
-        "odds": 1.587,
-        "bookmaker": "kalshi",
-        "mu": 2.8,
-        "confidence": 0.694,
-        "ev": 0.1015,
-        "reasoning": "model 2.8 zb. vs linia 3.5 (kalshi), pewność 69%, EV +10.2%"
-      },
-      {
-        "game": "Orlando Magic @ Cleveland Cavaliers",
-        "player": "Jaylon Tyson",
-        "player_id": 1642281,
-        "stat": "PTS",
-        "bet": "under",
-        "line": 9.5,
-        "odds": 1.87,
-        "bookmaker": "unibet",
-        "mu": 7.3,
-        "confidence": 0.67,
-        "ev": 0.2522,
-        "reasoning": "model 7.3 pkt vs linia 9.5 (unibet), pewność 67%, EV +25.2%"
-      },
-      {
-        "game": "Sacramento Kings @ Denver Nuggets",
-        "player": "De'Andre Hunter",
-        "player_id": 1629631,
-        "stat": "PTS",
-        "bet": "under",
-        "line": 15.5,
-        "odds": 1.75,
-        "bookmaker": "unibet",
-        "mu": 12.9,
-        "confidence": 0.665,
-        "ev": 0.1631,
-        "reasoning": "model 12.9 pkt vs linia 15.5 (unibet), pewność 66%, EV +16.3%"
-      },
-      {
-        "game": "Los Angeles Lakers @ Oklahoma City Thunder",
-        "player": "Quentin Grimes",
-        "player_id": 1629656,
+        "game": "Washington Wizards @ New York Knicks",
+        "player": "Karl-Anthony Towns",
+        "player_id": 1626157,
         "stat": "PTS",
         "bet": "over",
-        "line": 9.5,
-        "odds": 1.87,
+        "line": 19.5,
+        "odds": 1.68,
         "bookmaker": "unibet",
-        "mu": 11.2,
-        "confidence": 0.614,
-        "ev": 0.1476,
-        "reasoning": "model 11.2 pkt vs linia 9.5 (unibet), pewność 61%, EV +14.8%"
+        "mu": 21.5,
+        "confidence": 0.599,
+        "ev": 0.007,
+        "reasoning": "model 21.5 pkt vs linia 19.5 (unibet), pewność 60%, EV +0.7%",
+        "date": "2026-12-05",
+        "actual": null,
+        "result": null,
+        "profit": null
       },
       {
         "game": "Phoenix Suns @ Houston Rockets",
@@ -16098,28 +14763,120 @@
         "mu": 14.7,
         "confidence": 0.608,
         "ev": 0.1128,
-        "reasoning": "model 14.7 pkt vs linia 16.5 (unibet), pewność 61%, EV +11.3%"
+        "reasoning": "model 14.7 pkt vs linia 16.5 (unibet), pewność 61%, EV +11.3%",
+        "date": "2026-12-05",
+        "actual": null,
+        "result": null,
+        "profit": null
       },
       {
-        "game": "Washington Wizards @ New York Knicks",
-        "player": "Karl-Anthony Towns",
-        "player_id": 1626157,
+        "game": "Los Angeles Lakers @ Oklahoma City Thunder",
+        "player": "Quentin Grimes",
+        "player_id": 1629656,
         "stat": "PTS",
         "bet": "over",
-        "line": 19.5,
-        "odds": 1.68,
+        "line": 9.5,
+        "odds": 1.87,
         "bookmaker": "unibet",
-        "mu": 21.5,
-        "confidence": 0.599,
-        "ev": 0.007,
-        "reasoning": "model 21.5 pkt vs linia 19.5 (unibet), pewność 60%, EV +0.7%"
-      }
-    ],
-    "n_candidates": 298,
-    "n_games": 8,
-    "rule": "jeden typ na mecz: spośród linii z EV ≥ 0% i kursem 1.4–3.0 największa pewność modelu",
-    "paper_trading": true,
-    "history": [
+        "mu": 11.2,
+        "confidence": 0.614,
+        "ev": 0.1476,
+        "reasoning": "model 11.2 pkt vs linia 9.5 (unibet), pewność 61%, EV +14.8%",
+        "date": "2026-12-05",
+        "actual": null,
+        "result": null,
+        "profit": null
+      },
+      {
+        "game": "Sacramento Kings @ Denver Nuggets",
+        "player": "De'Andre Hunter",
+        "player_id": 1629631,
+        "stat": "PTS",
+        "bet": "under",
+        "line": 15.5,
+        "odds": 1.75,
+        "bookmaker": "unibet",
+        "mu": 12.9,
+        "confidence": 0.665,
+        "ev": 0.1631,
+        "reasoning": "model 12.9 pkt vs linia 15.5 (unibet), pewność 66%, EV +16.3%",
+        "date": "2026-12-05",
+        "actual": null,
+        "result": null,
+        "profit": null
+      },
+      {
+        "game": "Orlando Magic @ Cleveland Cavaliers",
+        "player": "Jaylon Tyson",
+        "player_id": 1642281,
+        "stat": "PTS",
+        "bet": "under",
+        "line": 9.5,
+        "odds": 1.87,
+        "bookmaker": "unibet",
+        "mu": 7.3,
+        "confidence": 0.67,
+        "ev": 0.2522,
+        "reasoning": "model 7.3 pkt vs linia 9.5 (unibet), pewność 67%, EV +25.2%",
+        "date": "2026-12-05",
+        "actual": null,
+        "result": null,
+        "profit": null
+      },
+      {
+        "game": "Memphis Grizzlies @ Portland Trail Blazers",
+        "player": "Jaylen Wells",
+        "player_id": 1642377,
+        "stat": "REB",
+        "bet": "under",
+        "line": 3.5,
+        "odds": 1.587,
+        "bookmaker": "kalshi",
+        "mu": 2.8,
+        "confidence": 0.694,
+        "ev": 0.1015,
+        "reasoning": "model 2.8 zb. vs linia 3.5 (kalshi), pewność 69%, EV +10.2%",
+        "date": "2026-12-05",
+        "actual": null,
+        "result": null,
+        "profit": null
+      },
+      {
+        "game": "Los Angeles Clippers @ Minnesota Timberwolves",
+        "player": "Terrence Shannon Jr",
+        "player_id": 1630545,
+        "stat": "PTS",
+        "bet": "under",
+        "line": 16.5,
+        "odds": 1.79,
+        "bookmaker": "unibet",
+        "mu": 12.8,
+        "confidence": 0.727,
+        "ev": 0.3015,
+        "reasoning": "model 12.8 pkt vs linia 16.5 (unibet), pewność 73%, EV +30.2%",
+        "date": "2026-12-05",
+        "actual": null,
+        "result": null,
+        "profit": null
+      },
+      {
+        "game": "Boston Celtics @ Detroit Pistons",
+        "player": "Daniss Jenkins",
+        "player_id": 1642450,
+        "stat": "FG3M",
+        "bet": "under",
+        "line": 4.5,
+        "odds": 1.471,
+        "bookmaker": "kalshi",
+        "mu": 1.9,
+        "confidence": 0.945,
+        "ev": 0.3902,
+        "reasoning": "model 1.9 3pt vs linia 4.5 (kalshi), pewność 95%, EV +39.0%",
+        "date": "2026-12-05",
+        "actual": null,
+        "result": null,
+        "profit": null
+      },
       {
         "game": "Memphis Grizzlies @ Portland Trail Blazers",
         "player": "Deni Avdija",
@@ -17775,150 +16532,6 @@
         "actual": 4.0,
         "result": "WIN",
         "profit": 0.471
-      },
-      {
-        "game": "Los Angeles Clippers @ Phoenix Suns",
-        "player": "Khaman Maluach",
-        "player_id": 1642863,
-        "stat": "AST",
-        "bet": "under",
-        "line": 1.5,
-        "odds": 1.429,
-        "bookmaker": "kalshi",
-        "mu": 1.0,
-        "confidence": 0.749,
-        "ev": 0.07,
-        "reasoning": "model 1.0 as. vs linia 1.5 (kalshi), pewność 75%, EV +7.0%",
-        "date": "2026-11-10",
-        "actual": 3.0,
-        "result": "LOSS",
-        "profit": -1.0
-      },
-      {
-        "game": "Oklahoma City Thunder @ Portland Trail Blazers",
-        "player": "Isaiah Hartenstein",
-        "player_id": 1628392,
-        "stat": "PTS",
-        "bet": "under",
-        "line": 9.5,
-        "odds": 1.8,
-        "bookmaker": "unibet",
-        "mu": 6.4,
-        "confidence": 0.752,
-        "ev": 0.3538,
-        "reasoning": "model 6.4 pkt vs linia 9.5 (unibet), pewność 75%, EV +35.4%",
-        "date": "2026-11-10",
-        "actual": 7.0,
-        "result": "WIN",
-        "profit": 0.8
-      },
-      {
-        "game": "Milwaukee Bucks @ New York Knicks",
-        "player": "Jalen Brunson",
-        "player_id": 1628973,
-        "stat": "AST",
-        "bet": "over",
-        "line": 3.5,
-        "odds": 2.273,
-        "bookmaker": "kalshi",
-        "mu": 5.9,
-        "confidence": 0.783,
-        "ev": 0.7809,
-        "reasoning": "model 5.9 as. vs linia 3.5 (kalshi), pewność 78%, EV +78.1%",
-        "date": "2026-11-10",
-        "actual": 2.0,
-        "result": "LOSS",
-        "profit": -1.0
-      },
-      {
-        "game": "Orlando Magic @ Sacramento Kings",
-        "player": "Jase Richardson",
-        "player_id": 1642859,
-        "stat": "REB",
-        "bet": "under",
-        "line": 3.5,
-        "odds": 1.408,
-        "bookmaker": "kalshi",
-        "mu": 1.8,
-        "confidence": 0.849,
-        "ev": 0.1951,
-        "reasoning": "model 1.8 zb. vs linia 3.5 (kalshi), pewność 85%, EV +19.5%",
-        "date": "2026-11-10",
-        "actual": 1.0,
-        "result": "WIN",
-        "profit": 0.408
-      },
-      {
-        "game": "Miami Heat @ Utah Jazz",
-        "player": "Isaiah Collier",
-        "player_id": 1642268,
-        "stat": "AST",
-        "bet": "under",
-        "line": 7.5,
-        "odds": 1.613,
-        "bookmaker": "kalshi",
-        "mu": 4.7,
-        "confidence": 0.863,
-        "ev": 0.3922,
-        "reasoning": "model 4.7 as. vs linia 7.5 (kalshi), pewność 86%, EV +39.2%",
-        "date": "2026-11-10",
-        "actual": 5.0,
-        "result": "WIN",
-        "profit": 0.613
-      },
-      {
-        "game": "Boston Celtics @ Philadelphia 76ers",
-        "player": "Neemias Queta",
-        "player_id": 1629674,
-        "stat": "PTS",
-        "bet": "under",
-        "line": 9.5,
-        "odds": 1.88,
-        "bookmaker": "unibet",
-        "mu": 7.5,
-        "confidence": 0.662,
-        "ev": 0.2442,
-        "reasoning": "model 7.5 pkt vs linia 9.5 (unibet), pewność 66%, EV +24.4%",
-        "date": "2026-11-09",
-        "actual": null,
-        "result": null,
-        "profit": null
-      },
-      {
-        "game": "Denver Nuggets @ Houston Rockets",
-        "player": "Christian Braun",
-        "player_id": 1631128,
-        "stat": "REB",
-        "bet": "under",
-        "line": 5.5,
-        "odds": 1.639,
-        "bookmaker": "kalshi",
-        "mu": 3.7,
-        "confidence": 0.806,
-        "ev": 0.3219,
-        "reasoning": "model 3.7 zb. vs linia 5.5 (kalshi), pewność 81%, EV +32.2%",
-        "date": "2026-11-09",
-        "actual": 5.0,
-        "result": "WIN",
-        "profit": 0.639
-      },
-      {
-        "game": "San Antonio Spurs @ Phoenix Suns",
-        "player": "De'Aaron Fox",
-        "player_id": 1628368,
-        "stat": "REB",
-        "bet": "under",
-        "line": 7.5,
-        "odds": 1.852,
-        "bookmaker": "kalshi",
-        "mu": 3.9,
-        "confidence": 0.926,
-        "ev": 0.7146,
-        "reasoning": "model 3.9 zb. vs linia 7.5 (kalshi), pewność 93%, EV +71.5%",
-        "date": "2026-11-09",
-        "actual": 9.0,
-        "result": "LOSS",
-        "profit": -1.0
       }
     ],
     "backtest": {
@@ -17967,15 +16580,10 @@
     }
   },
   "player_ids": {
-    "Terrence Shannon Jr": 1630545,
-    "Jaylon Tyson": 1642281,
-    "Kris Murray": 1631200,
-    "De'Andre Hunter": 1629631,
-    "Quentin Grimes": 1629656,
-    "Dillon Brooks": 1628415,
     "Kyrie Irving": 202681,
     "Dominick Barlow": 1631230,
     "Brice Sensabaugh": 1641729,
+    "Quentin Grimes": 1629656,
     "Reed Sheppard": 1642263,
     "Spencer Jones": 1642461,
     "Devin Booker": 1626164,
@@ -17990,6 +16598,7 @@
     "Kelly Oubre Jr.": 1626162,
     "Norman Powell": 1626181,
     "Desmond Bane": 1630217,
+    "Jaylon Tyson": 1642281,
     "Ryan Kalkbrenner": 1641750,
     "LaMelo Ball": 1630163,
     "Jakob Poeltl": 1627751,
@@ -18014,11 +16623,13 @@
     "Ivica Zubac": 1627826,
     "Derrick White": 1628401,
     "Neemias Queta": 1629674,
+    "Kris Murray": 1631200,
     "De'Aaron Fox": 1628368,
     "Bam Adebayo": 1628389,
     "Donovan Clingan": 1642270,
     "Jarrett Allen": 1628386,
     "Hugo González": 1642864,
+    "Terrence Shannon Jr": 1630545,
     "Goga Bitadze": 1629048,
     "Walker Kessler": 1631117,
     "Isaiah Hartenstein": 1628392,
@@ -18081,6 +16692,7 @@
     "Jusuf Nurkić": 203994,
     "Ziaire Williams": 1630533,
     "Aaron Nesmith": 1630174,
+    "De'Andre Hunter": 1629631,
     "Coby White": 1629632,
     "Ryan Rollins": 1631157,
     "Bones Hyland": 1630538,
@@ -18130,6 +16742,7 @@
     "Deni Avdija": 1630166,
     "Malik Monk": 1628370,
     "Michael Porter Jr.": 1629008,
+    "Dillon Brooks": 1628415,
     "Jaylen Wells": 1642377,
     "Isaiah Joe": 1630198,
     "Nickeil Alexander-Walker": 1629638,
@@ -18145,9 +16758,6 @@
     "Jaylen Clark": 1641740,
     "Cedric Coward": 1642907,
     "Dylan Harper": 1642844,
-    "Ty Jerome": 1629660,
-    "Taylor Hendricks": 1641707,
-    "Javon Small": 1642914,
     "Miles Bridges": 1628970,
     "Jordan Goodwin": 1630692,
     "Tari Eason": 1631106,
