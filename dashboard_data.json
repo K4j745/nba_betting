@@ -1,88 +1,15 @@
 {
-  "generated_at": "2026-12-07T02:49:24.214261",
-  "game_date": "2026-12-06",
-  "today_coupon": {
-    "date": "2026-12-06",
-    "model_version": "pts-2026-12-06",
-    "stat": "PTS",
-    "paper_trading": true,
-    "injury_report": true,
-    "n_out": 54,
-    "n_predictions": 38,
-    "picks": [
-      {
-        "game": "Los Angeles Clippers @ Minnesota Timberwolves",
-        "player": "Bones Hyland",
-        "bet": "under",
-        "stat": "PTS",
-        "line": 17.5,
-        "odds": 1.77,
-        "bookmaker": "pinnacle",
-        "pts_predicted": 13.2,
-        "p_over": 0.24,
-        "confidence": 76,
-        "ev": 0.3452,
-        "p_market": null,
-        "top_features": [
-          "pts_ewm",
-          "min_avg_10",
-          "opp_def_rtg"
-        ],
-        "reasoning": "model 13.2 pkt vs linia 17.5 (pinnacle), ewm 14.6, min 19.3, opp_def_rtg 114.8, EV +34.5%"
-      },
-      {
-        "game": "San Antonio Spurs @ Memphis Grizzlies",
-        "player": "Kris Murray",
-        "bet": "under",
-        "stat": "PTS",
-        "line": 6.5,
-        "odds": 1.88,
-        "bookmaker": "unibet",
-        "pts_predicted": 4.5,
-        "p_over": 0.325,
-        "confidence": 67,
-        "ev": 0.269,
-        "p_market": null,
-        "top_features": [
-          "pts_ewm",
-          "min_avg_10",
-          "opp_def_rtg"
-        ],
-        "reasoning": "model 4.5 pkt vs linia 6.5 (unibet), ewm 5.5, min 21.4, opp_def_rtg 106.3, EV +26.9%"
-      },
-      {
-        "game": "Boston Celtics @ Atlanta Hawks",
-        "player": "Neemias Queta",
-        "bet": "over",
-        "stat": "PTS",
-        "line": 7.5,
-        "odds": 1.76,
-        "bookmaker": "unibet",
-        "pts_predicted": 10.1,
-        "p_over": 0.681,
-        "confidence": 68,
-        "ev": 0.1986,
-        "p_market": null,
-        "top_features": [
-          "pts_ewm",
-          "min_avg_10",
-          "opp_def_rtg"
-        ],
-        "reasoning": "model 10.1 pkt vs linia 7.5 (unibet), ewm 11.7, min 25.7, opp_def_rtg 106.0, EV +19.9%"
-      }
-    ],
-    "total_picks": 3,
-    "simulated_stake_per_pick": 10.0,
-    "simulated_total_stake": 30.0
-  },
-  "no_games_reason": null,
-  "status_message": "",
+  "generated_at": "2026-12-07T20:20:58.391672",
+  "game_date": "2026-12-07",
+  "today_coupon": null,
+  "no_games_reason": "no_props_today",
+  "status_message": "Brak meczów / propsów na dziś (API nie zwróciło zakładów na punkty zawodników).",
   "kpi": {
-    "win_rate": 0.3273,
-    "roi_30d": -0.472,
-    "pnl_total": -223.3,
-    "total_picks": 55,
-    "total_wins": 18
+    "win_rate": 0.3393,
+    "roi_30d": -0.4424,
+    "pnl_total": -215.6,
+    "total_picks": 56,
+    "total_wins": 19
   },
   "bankroll_curve": [
     {
@@ -304,6 +231,10 @@
     {
       "date": "2026-12-04",
       "cumulative_pnl": -223.3
+    },
+    {
+      "date": "2026-12-06",
+      "cumulative_pnl": -215.6
     }
   ],
   "win_rate_by_team": [],
@@ -316,15 +247,28 @@
       0.701
     ],
     "prob_true": [
-      0.727,
+      0.667,
       0.636,
       0.636,
       0.25,
       0.4
     ],
-    "n_samples": 55
+    "n_samples": 56
   },
   "bet_history": [
+    {
+      "date": "2026-12-06",
+      "player": "Bones Hyland",
+      "game": "Los Angeles Clippers @ Minnesota Timberwolves",
+      "bet": "under",
+      "line": 17.5,
+      "odds": 1.77,
+      "p_over": 0.24,
+      "confidence": 76,
+      "actual_pts": 17.0,
+      "result": "WIN",
+      "profit": 7.7
+    },
     {
       "date": "2026-12-04",
       "player": "Kyrie Irving",
@@ -1508,40 +1452,7 @@
           }
         ]
       },
-      "coupon": {
-        "date": "2026-12-06",
-        "model_version": "reb-2026-12-06",
-        "stat": "REB",
-        "paper_trading": true,
-        "injury_report": true,
-        "n_out": 54,
-        "n_predictions": 19,
-        "picks": [
-          {
-            "game": "Sacramento Kings @ Denver Nuggets",
-            "player": "Domantas Sabonis",
-            "bet": "over",
-            "stat": "REB",
-            "line": 9.5,
-            "odds": 2.174,
-            "bookmaker": "kalshi",
-            "pts_predicted": 12.5,
-            "p_over": 0.73,
-            "confidence": 73,
-            "ev": 0.5869,
-            "p_market": 0.43,
-            "top_features": [
-              "reb_ewm",
-              "min_avg_10",
-              "opp_reb_allowed"
-            ],
-            "reasoning": "model 12.5 zb. vs linia 9.5 (kalshi), ewm 12.4, min 30.5, opp_reb_allowed 42.9, EV +58.7%"
-          }
-        ],
-        "total_picks": 1,
-        "simulated_stake_per_pick": 10.0,
-        "simulated_total_stake": 10.0
-      },
+      "coupon": null,
       "history": [
         {
           "game": "Sacramento Kings @ Denver Nuggets",
@@ -1563,9 +1474,9 @@
           ],
           "reasoning": "model 12.5 zb. vs linia 9.5 (kalshi), ewm 12.4, min 30.5, opp_reb_allowed 42.9, EV +58.7%",
           "date": "2026-12-06",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 13.0,
+          "result": "WIN",
+          "profit": 1.174
         },
         {
           "game": "Boston Celtics @ Detroit Pistons",
@@ -1587,9 +1498,9 @@
           ],
           "reasoning": "model 7.0 zb. vs linia 5.5 (kalshi), ewm 8.0, min 25.7, opp_reb_allowed 47.2, EV +35.4%",
           "date": "2026-12-05",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 6.0,
+          "result": "WIN",
+          "profit": 1.041
         },
         {
           "game": "Memphis Grizzlies @ Portland Trail Blazers",
@@ -1611,9 +1522,9 @@
           ],
           "reasoning": "model 2.8 zb. vs linia 3.5 (kalshi), ewm 3.3, min 21.4, opp_reb_allowed 42.8, EV +57.3%",
           "date": "2026-12-05",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 7.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "San Antonio Spurs @ Dallas Mavericks",
@@ -3945,10 +3856,10 @@
         }
       ],
       "kpi": {
-        "picks": 99,
-        "wins": 41,
-        "pnl": -17.34,
-        "roi": -0.1752
+        "picks": 102,
+        "wins": 43,
+        "pnl": -16.13,
+        "roi": -0.1581
       }
     },
     "AST": {
@@ -4066,40 +3977,7 @@
           }
         ]
       },
-      "coupon": {
-        "date": "2026-12-06",
-        "model_version": "ast-2026-12-06",
-        "stat": "AST",
-        "paper_trading": true,
-        "injury_report": true,
-        "n_out": 54,
-        "n_predictions": 13,
-        "picks": [
-          {
-            "game": "Sacramento Kings @ Denver Nuggets",
-            "player": "Domantas Sabonis",
-            "bet": "over",
-            "stat": "AST",
-            "line": 3.5,
-            "odds": 1.754,
-            "bookmaker": "kalshi",
-            "pts_predicted": 5.1,
-            "p_over": 0.719,
-            "confidence": 72,
-            "ev": 0.2604,
-            "p_market": 0.54,
-            "top_features": [
-              "ast_ewm",
-              "min_avg_10",
-              "opp_ast_allowed"
-            ],
-            "reasoning": "model 5.1 as. vs linia 3.5 (kalshi), ewm 4.7, min 30.5, opp_ast_allowed 28.7, EV +26.0%"
-          }
-        ],
-        "total_picks": 1,
-        "simulated_stake_per_pick": 10.0,
-        "simulated_total_stake": 10.0
-      },
+      "coupon": null,
       "history": [
         {
           "game": "Sacramento Kings @ Denver Nuggets",
@@ -4121,9 +3999,9 @@
           ],
           "reasoning": "model 5.1 as. vs linia 3.5 (kalshi), ewm 4.7, min 30.5, opp_ast_allowed 28.7, EV +26.0%",
           "date": "2026-12-06",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 4.0,
+          "result": "WIN",
+          "profit": 0.754
         },
         {
           "game": "Memphis Grizzlies @ Portland Trail Blazers",
@@ -4145,9 +4023,9 @@
           ],
           "reasoning": "model 1.2 as. vs linia 1.5 (kalshi), ewm 1.3, min 21.4, opp_ast_allowed 21.8, EV +31.3%",
           "date": "2026-12-05",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 4.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Boston Celtics @ Detroit Pistons",
@@ -4169,9 +4047,9 @@
           ],
           "reasoning": "model 3.1 as. vs linia 1.5 (kalshi), ewm 3.5, min 30.9, opp_ast_allowed 24.6, EV +90.9%",
           "date": "2026-12-05",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 3.0,
+          "result": "WIN",
+          "profit": 1.381
         },
         {
           "game": "San Antonio Spurs @ Dallas Mavericks",
@@ -6479,10 +6357,10 @@
         }
       ],
       "kpi": {
-        "picks": 95,
-        "wins": 54,
-        "pnl": 11.21,
-        "roi": 0.118
+        "picks": 98,
+        "wins": 56,
+        "pnl": 12.34,
+        "roi": 0.1259
       }
     },
     "FG3M": {
@@ -6600,40 +6478,7 @@
           }
         ]
       },
-      "coupon": {
-        "date": "2026-12-06",
-        "model_version": "fg3m-2026-12-06",
-        "stat": "FG3M",
-        "paper_trading": true,
-        "injury_report": true,
-        "n_out": 54,
-        "n_predictions": 13,
-        "picks": [
-          {
-            "game": "Sacramento Kings @ Denver Nuggets",
-            "player": "Nikola Jokić",
-            "bet": "under",
-            "stat": "FG3M",
-            "line": 2.5,
-            "odds": 2.128,
-            "bookmaker": "kalshi",
-            "pts_predicted": 1.5,
-            "p_over": 0.183,
-            "confidence": 82,
-            "ev": 0.7376,
-            "p_market": 0.575,
-            "top_features": [
-              "fg3m_ewm",
-              "min_avg_10",
-              "opp_fg3a_allowed"
-            ],
-            "reasoning": "model 1.5 3pt vs linia 2.5 (kalshi), ewm 1.4, min 37.7, opp_fg3a_allowed 38.1, EV +73.8%"
-          }
-        ],
-        "total_picks": 1,
-        "simulated_stake_per_pick": 10.0,
-        "simulated_total_stake": 10.0
-      },
+      "coupon": null,
       "history": [
         {
           "game": "Sacramento Kings @ Denver Nuggets",
@@ -6655,9 +6500,9 @@
           ],
           "reasoning": "model 1.5 3pt vs linia 2.5 (kalshi), ewm 1.4, min 37.7, opp_fg3a_allowed 38.1, EV +73.8%",
           "date": "2026-12-06",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 2.0,
+          "result": "WIN",
+          "profit": 1.128
         },
         {
           "game": "Memphis Grizzlies @ Portland Trail Blazers",
@@ -6679,9 +6524,9 @@
           ],
           "reasoning": "model 0.5 3pt vs linia 0.5 (kalshi), ewm 0.5, min 21.4, opp_fg3a_allowed 34.9, EV +36.2%",
           "date": "2026-12-05",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 1.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Boston Celtics @ Detroit Pistons",
@@ -6703,9 +6548,9 @@
           ],
           "reasoning": "model 2.7 3pt vs linia 0.5 (kalshi), ewm 3.0, min 30.0, opp_fg3a_allowed 35.4, EV +101.1%",
           "date": "2026-12-05",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 0.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "San Antonio Spurs @ Dallas Mavericks",
@@ -7909,10 +7754,10 @@
         }
       ],
       "kpi": {
-        "picks": 48,
-        "wins": 25,
-        "pnl": 3.08,
-        "roi": 0.0641
+        "picks": 51,
+        "wins": 26,
+        "pnl": 2.2,
+        "roi": 0.0432
       }
     }
   },
@@ -12008,35 +11853,28 @@
     ]
   },
   "daily": {
-    "date": "2026-12-06",
-    "picks": [
+    "date": "2026-12-07",
+    "picks": [],
+    "n_candidates": 0,
+    "rule": "jeden typ na mecz: spośród linii z EV ≥ 0% i kursem 1.4–3.0 największa pewność modelu",
+    "history": [
       {
-        "game": "Sacramento Kings @ Denver Nuggets",
-        "player": "Maxime Raynaud",
-        "player_id": 1642875,
-        "stat": "REB",
-        "bet": "over",
-        "line": 1.5,
-        "odds": 1.613,
-        "bookmaker": "kalshi",
-        "mu": 5.6,
-        "confidence": 0.96,
-        "ev": 0.5488,
-        "reasoning": "model 5.6 zb. vs linia 1.5 (kalshi), pewność 96%, EV +54.9%"
-      },
-      {
-        "game": "Los Angeles Clippers @ Minnesota Timberwolves",
-        "player": "Bones Hyland",
-        "player_id": 1630538,
+        "game": "San Antonio Spurs @ Memphis Grizzlies",
+        "player": "Kris Murray",
+        "player_id": 1631200,
         "stat": "PTS",
         "bet": "under",
-        "line": 17.5,
-        "odds": 1.77,
-        "bookmaker": "pinnacle",
-        "mu": 13.2,
-        "confidence": 0.76,
-        "ev": 0.345,
-        "reasoning": "model 13.2 pkt vs linia 17.5 (pinnacle), pewność 76%, EV +34.5%"
+        "line": 6.5,
+        "odds": 1.88,
+        "bookmaker": "unibet",
+        "mu": 4.5,
+        "confidence": 0.675,
+        "ev": 0.2686,
+        "reasoning": "model 4.5 pkt vs linia 6.5 (unibet), pewność 67%, EV +26.9%",
+        "date": "2026-12-06",
+        "actual": null,
+        "result": null,
+        "profit": null
       },
       {
         "game": "Boston Celtics @ Atlanta Hawks",
@@ -12050,28 +11888,48 @@
         "mu": 10.1,
         "confidence": 0.681,
         "ev": 0.1994,
-        "reasoning": "model 10.1 pkt vs linia 7.5 (unibet), pewność 68%, EV +19.9%"
+        "reasoning": "model 10.1 pkt vs linia 7.5 (unibet), pewność 68%, EV +19.9%",
+        "date": "2026-12-06",
+        "actual": null,
+        "result": null,
+        "profit": null
       },
       {
-        "game": "San Antonio Spurs @ Memphis Grizzlies",
-        "player": "Kris Murray",
-        "player_id": 1631200,
+        "game": "Los Angeles Clippers @ Minnesota Timberwolves",
+        "player": "Bones Hyland",
+        "player_id": 1630538,
         "stat": "PTS",
         "bet": "under",
-        "line": 6.5,
-        "odds": 1.88,
-        "bookmaker": "unibet",
-        "mu": 4.5,
-        "confidence": 0.675,
-        "ev": 0.2686,
-        "reasoning": "model 4.5 pkt vs linia 6.5 (unibet), pewność 67%, EV +26.9%"
-      }
-    ],
-    "n_candidates": 166,
-    "n_games": 5,
-    "rule": "jeden typ na mecz: spośród linii z EV ≥ 0% i kursem 1.4–3.0 największa pewność modelu",
-    "paper_trading": true,
-    "history": [
+        "line": 17.5,
+        "odds": 1.77,
+        "bookmaker": "pinnacle",
+        "mu": 13.2,
+        "confidence": 0.76,
+        "ev": 0.345,
+        "reasoning": "model 13.2 pkt vs linia 17.5 (pinnacle), pewność 76%, EV +34.5%",
+        "date": "2026-12-06",
+        "actual": 17.0,
+        "result": "WIN",
+        "profit": 0.77
+      },
+      {
+        "game": "Sacramento Kings @ Denver Nuggets",
+        "player": "Maxime Raynaud",
+        "player_id": 1642875,
+        "stat": "REB",
+        "bet": "over",
+        "line": 1.5,
+        "odds": 1.613,
+        "bookmaker": "kalshi",
+        "mu": 5.6,
+        "confidence": 0.96,
+        "ev": 0.5488,
+        "reasoning": "model 5.6 zb. vs linia 1.5 (kalshi), pewność 96%, EV +54.9%",
+        "date": "2026-12-06",
+        "actual": 2.0,
+        "result": "WIN",
+        "profit": 0.613
+      },
       {
         "game": "Washington Wizards @ New York Knicks",
         "player": "Karl-Anthony Towns",
@@ -12176,9 +12034,9 @@
         "ev": 0.1015,
         "reasoning": "model 2.8 zb. vs linia 3.5 (kalshi), pewność 69%, EV +10.2%",
         "date": "2026-12-05",
-        "actual": null,
-        "result": null,
-        "profit": null
+        "actual": 6.0,
+        "result": "LOSS",
+        "profit": -1.0
       },
       {
         "game": "Los Angeles Clippers @ Minnesota Timberwolves",
@@ -12212,9 +12070,9 @@
         "ev": 0.3902,
         "reasoning": "model 1.9 3pt vs linia 4.5 (kalshi), pewność 95%, EV +39.0%",
         "date": "2026-12-05",
-        "actual": null,
-        "result": null,
-        "profit": null
+        "actual": 4.0,
+        "result": "WIN",
+        "profit": 0.471
       },
       {
         "game": "Memphis Grizzlies @ Portland Trail Blazers",
@@ -13799,78 +13657,6 @@
         "actual": 11.0,
         "result": "WIN",
         "profit": 0.515
-      },
-      {
-        "game": "Brooklyn Nets @ New Orleans Pelicans",
-        "player": "Herbert Jones",
-        "player_id": 1630529,
-        "stat": "AST",
-        "bet": "under",
-        "line": 3.5,
-        "odds": 1.724,
-        "bookmaker": "kalshi",
-        "mu": 1.4,
-        "confidence": 0.927,
-        "ev": 0.5976,
-        "reasoning": "model 1.4 as. vs linia 3.5 (kalshi), pewność 93%, EV +59.8%",
-        "date": "2026-11-11",
-        "actual": 3.0,
-        "result": "WIN",
-        "profit": 0.724
-      },
-      {
-        "game": "Los Angeles Lakers @ Milwaukee Bucks",
-        "player": "Tyler Herro",
-        "player_id": 1629639,
-        "stat": "AST",
-        "bet": "under",
-        "line": 9.5,
-        "odds": 1.562,
-        "bookmaker": "kalshi",
-        "mu": 4.5,
-        "confidence": 0.965,
-        "ev": 0.5075,
-        "reasoning": "model 4.5 as. vs linia 9.5 (kalshi), pewność 97%, EV +50.7%",
-        "date": "2026-11-11",
-        "actual": 7.0,
-        "result": "WIN",
-        "profit": 0.562
-      },
-      {
-        "game": "San Antonio Spurs @ Chicago Bulls",
-        "player": "Dylan Harper",
-        "player_id": 1642844,
-        "stat": "AST",
-        "bet": "under",
-        "line": 9.5,
-        "odds": 2.941,
-        "bookmaker": "kalshi",
-        "mu": 4.3,
-        "confidence": 0.973,
-        "ev": 1.8622,
-        "reasoning": "model 4.3 as. vs linia 9.5 (kalshi), pewność 97%, EV +186.2%",
-        "date": "2026-11-11",
-        "actual": 10.0,
-        "result": "LOSS",
-        "profit": -1.0
-      },
-      {
-        "game": "Boston Celtics @ Philadelphia 76ers",
-        "player": "Tyrese Maxey",
-        "player_id": 1630178,
-        "stat": "AST",
-        "bet": "over",
-        "line": 3.5,
-        "odds": 1.471,
-        "bookmaker": "kalshi",
-        "mu": 5.3,
-        "confidence": 0.729,
-        "ev": 0.0719,
-        "reasoning": "model 5.3 as. vs linia 3.5 (kalshi), pewność 73%, EV +7.2%",
-        "date": "2026-11-10",
-        "actual": 4.0,
-        "result": "WIN",
-        "profit": 0.471
       }
     ],
     "backtest": {
@@ -13912,16 +13698,14 @@
       }
     },
     "kpi": {
-      "picks": 132,
-      "wins": 69,
-      "pnl": -14.66,
-      "roi": -0.1111
+      "picks": 136,
+      "wins": 72,
+      "pnl": -13.8,
+      "roi": -0.1015
     }
   },
   "player_ids": {
     "Bones Hyland": 1630538,
-    "Kris Murray": 1631200,
-    "Neemias Queta": 1629674,
     "Kyrie Irving": 202681,
     "Dominick Barlow": 1631230,
     "Brice Sensabaugh": 1641729,
@@ -13965,6 +13749,8 @@
     "Ivica Zubac": 1627826,
     "Derrick White": 1628401,
     "Domantas Sabonis": 1627734,
+    "Neemias Queta": 1629674,
+    "Kris Murray": 1631200,
     "De'Aaron Fox": 1628368,
     "Bam Adebayo": 1628389,
     "Donovan Clingan": 1642270,
@@ -14096,7 +13882,6 @@
     "Tidjane Salaün": 1642275,
     "Jaylen Clark": 1641740,
     "Cedric Coward": 1642907,
-    "Dylan Harper": 1642844,
     "Davion Mitchell": 1630558,
     "Pelle Larsson": 1641796,
     "Andrew Wiggins": 203952,
