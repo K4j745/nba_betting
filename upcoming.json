@@ -1,1691 +1,1484 @@
 {
- "generated": "2026-12-07T02:48:16.416463+00:00",
+ "generated": "2026-12-08T07:14:58.859330+00:00",
  "injury_report": true,
  "games": [
   {
-   "game_date": "2026-12-07",
-   "tip": "2026-12-08T00:10:00+00:00",
-   "home": "IND",
-   "away": "MIA",
-   "home_name": "Indiana Pacers",
-   "away_name": "Miami Heat",
+   "game_date": "2026-12-08",
+   "tip": "2026-12-09T00:10:00+00:00",
+   "home": "ATL",
+   "away": "BOS",
+   "home_name": "Atlanta Hawks",
+   "away_name": "Boston Celtics",
    "teams": {
-    "MIA": [
+    "BOS": [
      {
-      "player": "Davion Mitchell",
-      "id": 1630558,
+      "player": "Jayson Tatum",
+      "id": 1628369,
       "status": null,
       "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
+       "PTS": 24.5,
+       "REB": 7.5,
+       "AST": 7.5
       },
       "avg5": {
-       "MIN": 37.4,
-       "PTS": 15.6,
-       "REB": 2.0,
-       "AST": 9.8
+       "MIN": 35.4,
+       "PTS": 21.8,
+       "REB": 8.0,
+       "AST": 7.0
       },
       "season": {
-       "MIN": 35.9,
-       "PTS": 16.7,
-       "REB": 2.4,
-       "AST": 8.9
+       "MIN": 34.7,
+       "PTS": 26.0,
+       "REB": 7.1,
+       "AST": 6.9
       },
       "games": [
        {
-        "date": "2026-12-03",
-        "opp": "WAS",
-        "home": true,
+        "date": "2026-12-05",
+        "opp": "DET",
+        "home": false,
         "min": 37,
-        "pts": 16,
-        "reb": 2,
-        "ast": 12
+        "pts": 27,
+        "reb": 6,
+        "ast": 6
        },
        {
-        "date": "2026-12-01",
-        "opp": "ATL",
+        "date": "2026-12-02",
+        "opp": "CHA",
         "home": true,
-        "min": 37,
-        "pts": 16,
-        "reb": 2,
-        "ast": 9
+        "min": 38,
+        "pts": 17,
+        "reb": 11,
+        "ast": 7
+       },
+       {
+        "date": "2026-11-30",
+        "opp": "DAL",
+        "home": false,
+        "min": 33,
+        "pts": 22,
+        "reb": 7,
+        "ast": 10
        },
        {
         "date": "2026-11-29",
-        "opp": "CLE",
+        "opp": "SAS",
         "home": false,
-        "min": 37,
-        "pts": 14,
-        "reb": 1,
-        "ast": 9
+        "min": 31,
+        "pts": 23,
+        "reb": 7,
+        "ast": 7
        },
        {
         "date": "2026-11-27",
-        "opp": "NYK",
-        "home": false,
-        "min": 36,
-        "pts": 12,
-        "reb": 1,
-        "ast": 9
-       },
-       {
-        "date": "2026-11-25",
-        "opp": "PHI",
-        "home": false,
-        "min": 40,
+        "opp": "ATL",
+        "home": true,
+        "min": 38,
         "pts": 20,
-        "reb": 4,
-        "ast": 10
+        "reb": 9,
+        "ast": 5
        }
       ]
      },
      {
-      "player": "Bam Adebayo",
-      "id": 1628389,
+      "player": "Paul George",
+      "id": 202331,
       "status": null,
       "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
+       "PTS": 19.5,
+       "REB": 5.5,
+       "AST": 3.5
       },
       "avg5": {
-       "MIN": 36.2,
-       "PTS": 18.4,
-       "REB": 10.0,
-       "AST": 4.0
+       "MIN": 31.0,
+       "PTS": 17.0,
+       "REB": 4.2,
+       "AST": 4.4
       },
       "season": {
-       "MIN": 33.5,
-       "PTS": 19.0,
-       "REB": 8.6,
-       "AST": 3.8
+       "MIN": 30.4,
+       "PTS": 19.1,
+       "REB": 5.3,
+       "AST": 3.9
       },
       "games": [
        {
-        "date": "2026-12-03",
-        "opp": "WAS",
-        "home": true,
-        "min": 35,
-        "pts": 23,
-        "reb": 13,
-        "ast": 9
+        "date": "2026-12-05",
+        "opp": "DET",
+        "home": false,
+        "min": 34,
+        "pts": 16,
+        "reb": 10,
+        "ast": 3
        },
        {
-        "date": "2026-12-01",
-        "opp": "ATL",
+        "date": "2026-12-02",
+        "opp": "CHA",
         "home": true,
-        "min": 36,
-        "pts": 8,
-        "reb": 10,
+        "min": 33,
+        "pts": 21,
+        "reb": 1,
         "ast": 5
        },
        {
         "date": "2026-11-29",
-        "opp": "CLE",
+        "opp": "SAS",
         "home": false,
-        "min": 38,
-        "pts": 19,
-        "reb": 9,
-        "ast": 3
+        "min": 26,
+        "pts": 12,
+        "reb": 3,
+        "ast": 4
        },
        {
         "date": "2026-11-27",
-        "opp": "NYK",
-        "home": false,
-        "min": 37,
-        "pts": 25,
-        "reb": 7,
-        "ast": 0
+        "opp": "ATL",
+        "home": true,
+        "min": 29,
+        "pts": 8,
+        "reb": 3,
+        "ast": 1
        },
        {
-        "date": "2026-11-25",
-        "opp": "PHI",
+        "date": "2026-11-24",
+        "opp": "WAS",
         "home": false,
-        "min": 35,
-        "pts": 17,
-        "reb": 11,
-        "ast": 3
+        "min": 33,
+        "pts": 28,
+        "reb": 4,
+        "ast": 9
        }
       ]
      },
      {
-      "player": "Giannis Antetokounmpo",
-      "id": 203507,
+      "player": "Derrick White",
+      "id": 1628401,
       "status": null,
       "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
+       "PTS": 14.5,
+       "REB": 3.5,
+       "AST": 3.5
       },
       "avg5": {
-       "MIN": 33.2,
-       "PTS": 29.2,
-       "REB": 13.6,
-       "AST": 3.8
+       "MIN": 29.6,
+       "PTS": 13.8,
+       "REB": 3.4,
+       "AST": 5.0
       },
       "season": {
-       "MIN": 32.5,
-       "PTS": 28.4,
-       "REB": 12.8,
+       "MIN": 29.9,
+       "PTS": 12.7,
+       "REB": 3.3,
        "AST": 5.0
       },
       "games": [
        {
-        "date": "2026-12-03",
-        "opp": "WAS",
-        "home": true,
+        "date": "2026-12-05",
+        "opp": "DET",
+        "home": false,
         "min": 34,
-        "pts": 29,
-        "reb": 13,
-        "ast": 3
+        "pts": 12,
+        "reb": 6,
+        "ast": 8
        },
        {
-        "date": "2026-12-01",
-        "opp": "ATL",
+        "date": "2026-12-02",
+        "opp": "CHA",
         "home": true,
-        "min": 32,
-        "pts": 27,
-        "reb": 9,
-        "ast": 5
+        "min": 28,
+        "pts": 18,
+        "reb": 2,
+        "ast": 4
+       },
+       {
+        "date": "2026-11-30",
+        "opp": "DAL",
+        "home": false,
+        "min": 28,
+        "pts": 12,
+        "reb": 1,
+        "ast": 8
        },
        {
         "date": "2026-11-29",
-        "opp": "CLE",
+        "opp": "SAS",
         "home": false,
-        "min": 32,
-        "pts": 36,
-        "reb": 9,
-        "ast": 4
+        "min": 27,
+        "pts": 14,
+        "reb": 5,
+        "ast": 5
        },
        {
         "date": "2026-11-27",
-        "opp": "NYK",
-        "home": false,
-        "min": 32,
-        "pts": 22,
-        "reb": 23,
-        "ast": 3
-       },
-       {
-        "date": "2026-11-25",
-        "opp": "PHI",
-        "home": false,
-        "min": 36,
-        "pts": 32,
-        "reb": 14,
-        "ast": 4
+        "opp": "ATL",
+        "home": true,
+        "min": 31,
+        "pts": 13,
+        "reb": 3,
+        "ast": 0
        }
       ]
      },
      {
-      "player": "Pelle Larsson",
-      "id": 1641796,
+      "player": "Payton Pritchard",
+      "id": 1630202,
       "status": null,
       "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
+       "PTS": 14.5,
+       "REB": 3.5,
+       "AST": 3.5
       },
       "avg5": {
-       "MIN": 26.8,
-       "PTS": 8.8,
-       "REB": 2.2,
-       "AST": 2.8
+       "MIN": 29.6,
+       "PTS": 15.0,
+       "REB": 2.0,
+       "AST": 5.0
       },
       "season": {
-       "MIN": 28.0,
-       "PTS": 10.8,
-       "REB": 3.0,
-       "AST": 3.3
+       "MIN": 28.1,
+       "PTS": 13.4,
+       "REB": 2.9,
+       "AST": 4.2
       },
       "games": [
        {
-        "date": "2026-12-03",
-        "opp": "WAS",
+        "date": "2026-12-05",
+        "opp": "DET",
+        "home": false,
+        "min": 33,
+        "pts": 23,
+        "reb": 1,
+        "ast": 5
+       },
+       {
+        "date": "2026-12-02",
+        "opp": "CHA",
         "home": true,
-        "min": 17,
-        "pts": 0,
+        "min": 26,
+        "pts": 16,
+        "reb": 3,
+        "ast": 5
+       },
+       {
+        "date": "2026-11-30",
+        "opp": "DAL",
+        "home": false,
+        "min": 27,
+        "pts": 17,
         "reb": 1,
         "ast": 2
        },
        {
-        "date": "2026-12-01",
-        "opp": "ATL",
-        "home": true,
-        "min": 29,
-        "pts": 13,
-        "reb": 1,
-        "ast": 3
-       },
-       {
         "date": "2026-11-29",
-        "opp": "CLE",
+        "opp": "SAS",
         "home": false,
-        "min": 30,
-        "pts": 12,
-        "reb": 4,
-        "ast": 5
-       },
-       {
-        "date": "2026-11-27",
-        "opp": "NYK",
-        "home": false,
-        "min": 30,
-        "pts": 11,
-        "reb": 1,
-        "ast": 3
-       },
-       {
-        "date": "2026-11-25",
-        "opp": "PHI",
-        "home": false,
-        "min": 28,
-        "pts": 8,
-        "reb": 4,
-        "ast": 1
-       }
-      ]
-     },
-     {
-      "player": "Klay Thompson",
-      "id": 202691,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 27.8,
-       "PTS": 15.0,
-       "REB": 2.4,
-       "AST": 2.2
-      },
-      "season": {
-       "MIN": 24.9,
-       "PTS": 14.9,
-       "REB": 1.9,
-       "AST": 2.1
-      },
-      "games": [
-       {
-        "date": "2026-12-03",
-        "opp": "WAS",
-        "home": true,
-        "min": 29,
-        "pts": 18,
-        "reb": 4,
-        "ast": 1
-       },
-       {
-        "date": "2026-12-01",
-        "opp": "ATL",
-        "home": true,
-        "min": 28,
-        "pts": 27,
-        "reb": 3,
-        "ast": 1
-       },
-       {
-        "date": "2026-11-29",
-        "opp": "CLE",
-        "home": false,
-        "min": 30,
-        "pts": 17,
-        "reb": 3,
-        "ast": 1
-       },
-       {
-        "date": "2026-11-27",
-        "opp": "NYK",
-        "home": false,
-        "min": 21,
-        "pts": 6,
+        "min": 27,
+        "pts": 9,
         "reb": 2,
-        "ast": 7
+        "ast": 9
        },
        {
-        "date": "2026-11-25",
-        "opp": "PHI",
-        "home": false,
-        "min": 31,
-        "pts": 7,
-        "reb": 0,
-        "ast": 1
+        "date": "2026-11-27",
+        "opp": "ATL",
+        "home": true,
+        "min": 35,
+        "pts": 10,
+        "reb": 3,
+        "ast": 4
        }
       ]
      },
      {
-      "player": "Ryan Conwell",
-      "id": 1643553,
+      "player": "Neemias Queta",
+      "id": 1629674,
       "status": null,
       "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 22.2,
-       "PTS": 7.6,
-       "REB": 2.4,
-       "AST": 2.0
-      },
-      "season": {
-       "MIN": 19.3,
-       "PTS": 7.5,
-       "REB": 2.0,
+       "PTS": 9.5,
+       "REB": 7.5,
        "AST": 1.5
       },
-      "games": [
-       {
-        "date": "2026-12-03",
-        "opp": "WAS",
-        "home": true,
-        "min": 27,
-        "pts": 13,
-        "reb": 2,
-        "ast": 3
-       },
-       {
-        "date": "2026-12-01",
-        "opp": "ATL",
-        "home": true,
-        "min": 23,
-        "pts": 4,
-        "reb": 5,
-        "ast": 2
-       },
-       {
-        "date": "2026-11-29",
-        "opp": "CLE",
-        "home": false,
-        "min": 18,
-        "pts": 6,
-        "reb": 2,
-        "ast": 3
-       },
-       {
-        "date": "2026-11-27",
-        "opp": "NYK",
-        "home": false,
-        "min": 25,
-        "pts": 8,
-        "reb": 2,
-        "ast": 1
-       },
-       {
-        "date": "2026-11-25",
-        "opp": "PHI",
-        "home": false,
-        "min": 18,
-        "pts": 7,
-        "reb": 1,
-        "ast": 1
-       }
-      ]
-     },
-     {
-      "player": "Andrew Wiggins",
-      "id": 203952,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
       "avg5": {
-       "MIN": 22.2,
-       "PTS": 7.4,
-       "REB": 2.6,
+       "MIN": 23.6,
+       "PTS": 11.4,
+       "REB": 8.6,
        "AST": 1.4
       },
       "season": {
-       "MIN": 25.3,
-       "PTS": 8.8,
-       "REB": 2.8,
-       "AST": 1.5
+       "MIN": 23.4,
+       "PTS": 10.6,
+       "REB": 7.3,
+       "AST": 1.9
       },
       "games": [
        {
-        "date": "2026-12-03",
-        "opp": "WAS",
+        "date": "2026-12-05",
+        "opp": "DET",
+        "home": false,
+        "min": 19,
+        "pts": 10,
+        "reb": 6,
+        "ast": 2
+       },
+       {
+        "date": "2026-12-02",
+        "opp": "CHA",
         "home": true,
-        "min": 18,
-        "pts": 8,
-        "reb": 1,
+        "min": 24,
+        "pts": 12,
+        "reb": 5,
         "ast": 0
        },
        {
-        "date": "2026-12-01",
+        "date": "2026-11-30",
+        "opp": "DAL",
+        "home": false,
+        "min": 21,
+        "pts": 12,
+        "reb": 4,
+        "ast": 2
+       },
+       {
+        "date": "2026-11-29",
+        "opp": "SAS",
+        "home": false,
+        "min": 21,
+        "pts": 12,
+        "reb": 6,
+        "ast": 0
+       },
+       {
+        "date": "2026-11-27",
         "opp": "ATL",
         "home": true,
-        "min": 23,
+        "min": 33,
+        "pts": 11,
+        "reb": 22,
+        "ast": 3
+       }
+      ]
+     },
+     {
+      "player": "Sam Hauser",
+      "id": 1630573,
+      "status": null,
+      "lines": {
+       "PTS": 4.5,
+       "REB": 1.5,
+       "AST": 1.5
+      },
+      "avg5": {
+       "MIN": 20.0,
+       "PTS": 6.6,
+       "REB": 2.6,
+       "AST": 0.8
+      },
+      "season": {
+       "MIN": 20.9,
+       "PTS": 7.8,
+       "REB": 3.0,
+       "AST": 1.1
+      },
+      "games": [
+       {
+        "date": "2026-12-05",
+        "opp": "DET",
+        "home": false,
+        "min": 15,
+        "pts": 2,
+        "reb": 2,
+        "ast": 0
+       },
+       {
+        "date": "2026-12-02",
+        "opp": "CHA",
+        "home": true,
+        "min": 19,
+        "pts": 9,
+        "reb": 1,
+        "ast": 1
+       },
+       {
+        "date": "2026-11-30",
+        "opp": "DAL",
+        "home": false,
+        "min": 14,
+        "pts": 6,
+        "reb": 3,
+        "ast": 2
+       },
+       {
+        "date": "2026-11-29",
+        "opp": "SAS",
+        "home": false,
+        "min": 27,
+        "pts": 8,
+        "reb": 5,
+        "ast": 1
+       },
+       {
+        "date": "2026-11-27",
+        "opp": "ATL",
+        "home": true,
+        "min": 25,
+        "pts": 8,
+        "reb": 2,
+        "ast": 0
+       }
+      ]
+     },
+     {
+      "player": "Mitchell Robinson",
+      "id": 1629011,
+      "status": null,
+      "lines": {
+       "PTS": 4.5,
+       "REB": 5.5,
+       "AST": 1.5
+      },
+      "avg5": {
+       "MIN": 18.8,
+       "PTS": 4.2,
+       "REB": 5.4,
+       "AST": 0.8
+      },
+      "season": {
+       "MIN": 17.9,
+       "PTS": 4.9,
+       "REB": 5.5,
+       "AST": 0.8
+      },
+      "games": [
+       {
+        "date": "2026-12-05",
+        "opp": "DET",
+        "home": false,
+        "min": 22,
+        "pts": 4,
+        "reb": 5,
+        "ast": 0
+       },
+       {
+        "date": "2026-12-02",
+        "opp": "CHA",
+        "home": true,
+        "min": 18,
+        "pts": 2,
+        "reb": 5,
+        "ast": 1
+       },
+       {
+        "date": "2026-11-30",
+        "opp": "DAL",
+        "home": false,
+        "min": 20,
         "pts": 5,
+        "reb": 8,
+        "ast": 0
+       },
+       {
+        "date": "2026-11-18",
+        "opp": "DEN",
+        "home": false,
+        "min": 16,
+        "pts": 6,
         "reb": 4,
         "ast": 1
        },
        {
-        "date": "2026-11-29",
-        "opp": "CLE",
-        "home": false,
-        "min": 22,
-        "pts": 9,
-        "reb": 2,
-        "ast": 2
-       },
-       {
-        "date": "2026-11-27",
-        "opp": "NYK",
-        "home": false,
-        "min": 24,
-        "pts": 7,
-        "reb": 4,
-        "ast": 2
-       },
-       {
-        "date": "2026-11-25",
-        "opp": "PHI",
-        "home": false,
-        "min": 24,
-        "pts": 8,
-        "reb": 2,
+        "date": "2026-11-16",
+        "opp": "ORL",
+        "home": true,
+        "min": 18,
+        "pts": 4,
+        "reb": 5,
         "ast": 2
        }
       ]
      }
     ],
-    "IND": [
+    "ATL": [
      {
-      "player": "Andrew Nembhard",
-      "id": 1629614,
+      "player": "Dyson Daniels",
+      "id": 1630700,
       "status": null,
       "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
+       "PTS": 9.5,
+       "REB": 7.5,
+       "AST": 5.5
       },
       "avg5": {
-       "MIN": 32.8,
-       "PTS": 10.6,
-       "REB": 2.2,
-       "AST": 7.0
+       "MIN": 35.0,
+       "PTS": 11.0,
+       "REB": 8.2,
+       "AST": 5.0
       },
       "season": {
-       "MIN": 32.7,
-       "PTS": 14.7,
-       "REB": 2.3,
-       "AST": 7.5
+       "MIN": 32.4,
+       "PTS": 9.7,
+       "REB": 8.0,
+       "AST": 5.7
       },
       "games": [
        {
-        "date": "2026-12-02",
-        "opp": "ATL",
-        "home": false,
-        "min": 35,
-        "pts": 10,
-        "reb": 2,
-        "ast": 12
-       },
-       {
-        "date": "2026-12-01",
-        "opp": "CLE",
-        "home": false,
-        "min": 27,
-        "pts": 5,
-        "reb": 2,
-        "ast": 5
-       },
-       {
-        "date": "2026-11-28",
-        "opp": "CHI",
-        "home": false,
-        "min": 38,
-        "pts": 9,
-        "reb": 1,
-        "ast": 9
-       },
-       {
-        "date": "2026-11-27",
+        "date": "2026-12-04",
         "opp": "PHI",
         "home": true,
-        "min": 26,
-        "pts": 14,
-        "reb": 4,
+        "min": 38,
+        "pts": 17,
+        "reb": 10,
         "ast": 3
        },
        {
-        "date": "2026-11-23",
-        "opp": "OKC",
-        "home": true,
-        "min": 38,
-        "pts": 15,
-        "reb": 2,
-        "ast": 6
-       }
-      ]
-     },
-     {
-      "player": "Pascal Siakam",
-      "id": 1627783,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 31.2,
-       "PTS": 21.4,
-       "REB": 5.0,
-       "AST": 3.4
-      },
-      "season": {
-       "MIN": 32.0,
-       "PTS": 22.7,
-       "REB": 5.9,
-       "AST": 3.6
-      },
-      "games": [
-       {
         "date": "2026-12-02",
-        "opp": "ATL",
-        "home": false,
-        "min": 33,
-        "pts": 24,
-        "reb": 8,
-        "ast": 2
-       },
-       {
-        "date": "2026-12-01",
-        "opp": "CLE",
-        "home": false,
-        "min": 33,
-        "pts": 38,
-        "reb": 2,
-        "ast": 4
-       },
-       {
-        "date": "2026-11-28",
-        "opp": "CHI",
-        "home": false,
-        "min": 30,
-        "pts": 14,
-        "reb": 5,
-        "ast": 4
-       },
-       {
-        "date": "2026-11-27",
-        "opp": "PHI",
+        "opp": "IND",
         "home": true,
-        "min": 25,
-        "pts": 11,
-        "reb": 2,
-        "ast": 2
-       },
-       {
-        "date": "2026-11-23",
-        "opp": "OKC",
-        "home": true,
-        "min": 35,
-        "pts": 20,
-        "reb": 8,
-        "ast": 5
-       }
-      ]
-     },
-     {
-      "player": "Aaron Nesmith",
-      "id": 1630174,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 31.4,
-       "PTS": 11.2,
-       "REB": 4.2,
-       "AST": 2.0
-      },
-      "season": {
-       "MIN": 28.2,
-       "PTS": 10.9,
-       "REB": 3.5,
-       "AST": 2.2
-      },
-      "games": [
-       {
-        "date": "2026-12-02",
-        "opp": "ATL",
-        "home": false,
-        "min": 32,
+        "min": 36,
         "pts": 16,
-        "reb": 4,
-        "ast": 3
+        "reb": 7,
+        "ast": 6
        },
        {
         "date": "2026-12-01",
-        "opp": "CLE",
-        "home": false,
-        "min": 34,
-        "pts": 6,
-        "reb": 5,
-        "ast": 1
-       },
-       {
-        "date": "2026-11-28",
-        "opp": "CHI",
+        "opp": "MIA",
         "home": false,
         "min": 35,
-        "pts": 19,
-        "reb": 6,
-        "ast": 4
+        "pts": 0,
+        "reb": 9,
+        "ast": 5
        },
        {
-        "date": "2026-11-27",
-        "opp": "PHI",
-        "home": true,
-        "min": 24,
-        "pts": 6,
-        "reb": 4,
-        "ast": 0
-       },
-       {
-        "date": "2026-11-22",
+        "date": "2026-11-29",
         "opp": "NYK",
         "home": false,
-        "min": 32,
-        "pts": 9,
-        "reb": 2,
-        "ast": 2
-       }
-      ]
-     },
-     {
-      "player": "Tyrese Haliburton",
-      "id": 1630169,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 29.6,
-       "PTS": 19.8,
-       "REB": 4.0,
-       "AST": 8.8
-      },
-      "season": {
-       "MIN": 29.6,
-       "PTS": 19.8,
-       "REB": 4.0,
-       "AST": 8.8
-      },
-      "games": [
-       {
-        "date": "2026-12-01",
-        "opp": "CLE",
-        "home": false,
-        "min": 16,
-        "pts": 12,
-        "reb": 2,
+        "min": 29,
+        "pts": 17,
+        "reb": 9,
         "ast": 6
        },
        {
-        "date": "2026-10-26",
-        "opp": "MIL",
-        "home": false,
-        "min": 35,
-        "pts": 22,
-        "reb": 6,
-        "ast": 9
-       },
-       {
-        "date": "2026-10-25",
-        "opp": "BKN",
-        "home": false,
-        "min": 31,
-        "pts": 24,
-        "reb": 4,
-        "ast": 10
-       },
-       {
-        "date": "2026-10-23",
-        "opp": "DAL",
-        "home": true,
-        "min": 32,
-        "pts": 18,
-        "reb": 6,
-        "ast": 7
-       },
-       {
-        "date": "2026-10-21",
-        "opp": "NOP",
-        "home": false,
-        "min": 34,
-        "pts": 23,
-        "reb": 2,
-        "ast": 12
-       }
-      ]
-     },
-     {
-      "player": "Kelly Oubre Jr.",
-      "id": 1626162,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 27.4,
-       "PTS": 15.6,
-       "REB": 3.6,
-       "AST": 1.2
-      },
-      "season": {
-       "MIN": 25.2,
-       "PTS": 12.8,
-       "REB": 3.5,
-       "AST": 1.1
-      },
-      "games": [
-       {
-        "date": "2026-12-02",
-        "opp": "ATL",
-        "home": false,
-        "min": 24,
-        "pts": 14,
-        "reb": 3,
-        "ast": 2
-       },
-       {
-        "date": "2026-12-01",
-        "opp": "CLE",
-        "home": false,
-        "min": 31,
-        "pts": 17,
-        "reb": 4,
-        "ast": 2
-       },
-       {
-        "date": "2026-11-28",
-        "opp": "CHI",
+        "date": "2026-11-27",
+        "opp": "BOS",
         "home": false,
         "min": 37,
-        "pts": 19,
-        "reb": 4,
-        "ast": 0
-       },
-       {
-        "date": "2026-11-27",
-        "opp": "PHI",
-        "home": true,
-        "min": 17,
-        "pts": 8,
-        "reb": 3,
-        "ast": 0
-       },
-       {
-        "date": "2026-11-23",
-        "opp": "OKC",
-        "home": true,
-        "min": 28,
-        "pts": 20,
-        "reb": 4,
-        "ast": 2
+        "pts": 5,
+        "reb": 6,
+        "ast": 5
        }
       ]
      },
      {
-      "player": "Ivica Zubac",
-      "id": 1627826,
+      "player": "Jalen Johnson",
+      "id": 1630552,
       "status": null,
       "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
+       "PTS": 19.5,
+       "REB": 9.5,
+       "AST": 5.5
       },
       "avg5": {
-       "MIN": 26.6,
-       "PTS": 10.0,
-       "REB": 12.4,
-       "AST": 2.0
-      },
-      "season": {
-       "MIN": 25.0,
-       "PTS": 10.5,
-       "REB": 9.7,
-       "AST": 1.9
-      },
-      "games": [
-       {
-        "date": "2026-12-02",
-        "opp": "ATL",
-        "home": false,
-        "min": 19,
-        "pts": 12,
-        "reb": 4,
-        "ast": 2
-       },
-       {
-        "date": "2026-12-01",
-        "opp": "CLE",
-        "home": false,
-        "min": 30,
-        "pts": 5,
-        "reb": 11,
-        "ast": 1
-       },
-       {
-        "date": "2026-11-28",
-        "opp": "CHI",
-        "home": false,
-        "min": 34,
-        "pts": 14,
-        "reb": 16,
-        "ast": 4
-       },
-       {
-        "date": "2026-11-27",
-        "opp": "PHI",
-        "home": true,
-        "min": 24,
-        "pts": 5,
-        "reb": 16,
-        "ast": 2
-       },
-       {
-        "date": "2026-11-23",
-        "opp": "OKC",
-        "home": true,
-        "min": 26,
-        "pts": 14,
-        "reb": 15,
-        "ast": 1
-       }
-      ]
-     },
-     {
-      "player": "Braden Smith",
-      "id": 1643552,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 20.0,
-       "PTS": 5.4,
-       "REB": 2.2,
+       "MIN": 34.0,
+       "PTS": 25.6,
+       "REB": 10.0,
        "AST": 5.4
       },
       "season": {
-       "MIN": 17.2,
-       "PTS": 5.0,
-       "REB": 1.6,
-       "AST": 3.8
+       "MIN": 34.1,
+       "PTS": 20.8,
+       "REB": 9.4,
+       "AST": 6.5
       },
       "games": [
        {
-        "date": "2026-12-02",
-        "opp": "ATL",
-        "home": false,
-        "min": 26,
-        "pts": 8,
-        "reb": 4,
-        "ast": 11
-       },
-       {
-        "date": "2026-11-27",
+        "date": "2026-12-04",
         "opp": "PHI",
         "home": true,
-        "min": 21,
-        "pts": 2,
-        "reb": 1,
-        "ast": 1
-       },
-       {
-        "date": "2026-11-23",
-        "opp": "OKC",
-        "home": true,
-        "min": 24,
-        "pts": 6,
-        "reb": 2,
+        "min": 34,
+        "pts": 23,
+        "reb": 9,
         "ast": 6
        },
        {
-        "date": "2026-11-22",
-        "opp": "NYK",
-        "home": false,
-        "min": 18,
-        "pts": 6,
-        "reb": 1,
+        "date": "2026-12-02",
+        "opp": "IND",
+        "home": true,
+        "min": 34,
+        "pts": 26,
+        "reb": 8,
         "ast": 4
        },
        {
-        "date": "2026-11-20",
-        "opp": "CLE",
+        "date": "2026-12-01",
+        "opp": "MIA",
         "home": false,
-        "min": 11,
-        "pts": 5,
-        "reb": 3,
-        "ast": 5
+        "min": 37,
+        "pts": 29,
+        "reb": 9,
+        "ast": 7
+       },
+       {
+        "date": "2026-11-29",
+        "opp": "NYK",
+        "home": false,
+        "min": 29,
+        "pts": 26,
+        "reb": 12,
+        "ast": 7
+       },
+       {
+        "date": "2026-11-27",
+        "opp": "BOS",
+        "home": false,
+        "min": 36,
+        "pts": 24,
+        "reb": 12,
+        "ast": 3
        }
       ]
-     }
-    ]
-   }
-  },
-  {
-   "game_date": "2026-12-07",
-   "tip": "2026-12-08T00:40:00+00:00",
-   "home": "TOR",
-   "away": "CHA",
-   "home_name": "Toronto Raptors",
-   "away_name": "Charlotte Hornets",
-   "teams": {
-    "CHA": [
+     },
      {
-      "player": "Naz Reid",
-      "id": 1629675,
+      "player": "Onyeka Okongwu",
+      "id": 1630168,
       "status": null,
       "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
+       "PTS": 14.5,
+       "REB": 7.5,
+       "AST": 1.5
       },
       "avg5": {
-       "MIN": 34.4,
-       "PTS": 18.8,
-       "REB": 6.2,
+       "MIN": 30.6,
+       "PTS": 10.2,
+       "REB": 6.8,
        "AST": 2.4
       },
       "season": {
-       "MIN": 31.9,
-       "PTS": 17.6,
+       "MIN": 30.8,
+       "PTS": 13.5,
        "REB": 7.9,
        "AST": 2.4
       },
       "games": [
        {
-        "date": "2026-12-02",
-        "opp": "BOS",
-        "home": false,
-        "min": 32,
-        "pts": 9,
-        "reb": 3,
-        "ast": 1
-       },
-       {
-        "date": "2026-11-30",
-        "opp": "WAS",
+        "date": "2026-12-04",
+        "opp": "PHI",
         "home": true,
-        "min": 29,
-        "pts": 16,
-        "reb": 10,
-        "ast": 4
-       },
-       {
-        "date": "2026-11-28",
-        "opp": "BKN",
-        "home": true,
-        "min": 38,
-        "pts": 27,
+        "min": 28,
+        "pts": 10,
         "reb": 4,
         "ast": 2
        },
        {
-        "date": "2026-11-25",
-        "opp": "CHI",
+        "date": "2026-12-02",
+        "opp": "IND",
         "home": true,
-        "min": 35,
-        "pts": 18,
-        "reb": 8,
+        "min": 31,
+        "pts": 11,
+        "reb": 3,
+        "ast": 1
+       },
+       {
+        "date": "2026-12-01",
+        "opp": "MIA",
+        "home": false,
+        "min": 34,
+        "pts": 15,
+        "reb": 10,
         "ast": 2
        },
        {
-        "date": "2026-11-23",
-        "opp": "MEM",
-        "home": true,
-        "min": 38,
-        "pts": 24,
-        "reb": 6,
-        "ast": 3
-       }
-      ]
-     },
-     {
-      "player": "Moussa Diabaté",
-      "id": 1631217,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 32.8,
-       "PTS": 12.4,
-       "REB": 11.0,
-       "AST": 3.2
-      },
-      "season": {
-       "MIN": 30.5,
-       "PTS": 9.8,
-       "REB": 10.5,
-       "AST": 2.4
-      },
-      "games": [
+        "date": "2026-11-29",
+        "opp": "NYK",
+        "home": false,
+        "min": 27,
+        "pts": 11,
+        "reb": 8,
+        "ast": 5
+       },
        {
-        "date": "2026-12-02",
+        "date": "2026-11-27",
         "opp": "BOS",
         "home": false,
-        "min": 31,
-        "pts": 10,
+        "min": 33,
+        "pts": 4,
         "reb": 9,
-        "ast": 3
-       },
-       {
-        "date": "2026-11-30",
-        "opp": "WAS",
-        "home": true,
-        "min": 30,
-        "pts": 7,
-        "reb": 7,
-        "ast": 6
-       },
-       {
-        "date": "2026-11-25",
-        "opp": "CHI",
-        "home": true,
-        "min": 38,
-        "pts": 14,
-        "reb": 14,
-        "ast": 2
-       },
-       {
-        "date": "2026-11-23",
-        "opp": "MEM",
-        "home": true,
-        "min": 35,
-        "pts": 10,
-        "reb": 10,
-        "ast": 3
-       },
-       {
-        "date": "2026-11-20",
-        "opp": "ATL",
-        "home": false,
-        "min": 30,
-        "pts": 21,
-        "reb": 15,
         "ast": 2
        }
       ]
      },
      {
-      "player": "Brandon Miller",
-      "id": 1641706,
+      "player": "Nickeil Alexander-Walker",
+      "id": 1629638,
       "status": null,
       "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
+       "PTS": 19.5,
+       "REB": 3.5,
+       "AST": 1.5
       },
       "avg5": {
-       "MIN": 33.8,
-       "PTS": 19.0,
+       "MIN": 30.6,
+       "PTS": 17.2,
        "REB": 2.6,
-       "AST": 3.6
+       "AST": 2.6
       },
       "season": {
-       "MIN": 31.6,
-       "PTS": 19.6,
-       "REB": 4.2,
+       "MIN": 31.4,
+       "PTS": 20.4,
+       "REB": 3.3,
        "AST": 2.8
       },
       "games": [
        {
-        "date": "2026-12-02",
-        "opp": "BOS",
-        "home": false,
-        "min": 35,
-        "pts": 12,
+        "date": "2026-12-04",
+        "opp": "PHI",
+        "home": true,
+        "min": 31,
+        "pts": 21,
         "reb": 3,
-        "ast": 3
+        "ast": 2
        },
        {
-        "date": "2026-11-30",
-        "opp": "WAS",
+        "date": "2026-12-02",
+        "opp": "IND",
         "home": true,
         "min": 32,
-        "pts": 24,
-        "reb": 3,
-        "ast": 6
-       },
-       {
-        "date": "2026-11-28",
-        "opp": "BKN",
-        "home": true,
-        "min": 33,
-        "pts": 4,
-        "reb": 1,
+        "pts": 9,
+        "reb": 2,
         "ast": 3
        },
        {
-        "date": "2026-11-25",
-        "opp": "CHI",
-        "home": true,
-        "min": 34,
-        "pts": 35,
-        "reb": 3,
-        "ast": 1
+        "date": "2026-12-01",
+        "opp": "MIA",
+        "home": false,
+        "min": 31,
+        "pts": 17,
+        "reb": 2,
+        "ast": 3
        },
        {
-        "date": "2026-11-23",
-        "opp": "MEM",
-        "home": true,
-        "min": 35,
+        "date": "2026-11-29",
+        "opp": "NYK",
+        "home": false,
+        "min": 27,
+        "pts": 19,
+        "reb": 2,
+        "ast": 2
+       },
+       {
+        "date": "2026-11-27",
+        "opp": "BOS",
+        "home": false,
+        "min": 32,
         "pts": 20,
-        "reb": 3,
-        "ast": 5
+        "reb": 4,
+        "ast": 3
        }
       ]
      },
      {
-      "player": "Grayson Allen",
-      "id": 1628960,
+      "player": "Kingston Flemings",
+      "id": 1643412,
       "status": null,
       "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
+       "PTS": 9.5,
+       "REB": 3.5,
+       "AST": 3.5
       },
       "avg5": {
-       "MIN": 27.6,
-       "PTS": 12.6,
-       "REB": 4.4,
-       "AST": 3.6
+       "MIN": 26.4,
+       "PTS": 4.6,
+       "REB": 4.0,
+       "AST": 5.0
       },
       "season": {
-       "MIN": 27.0,
-       "PTS": 14.4,
-       "REB": 3.3,
-       "AST": 3.2
+       "MIN": 23.2,
+       "PTS": 7.0,
+       "REB": 3.1,
+       "AST": 4.4
       },
       "games": [
        {
+        "date": "2026-12-04",
+        "opp": "PHI",
+        "home": true,
+        "min": 31,
+        "pts": 4,
+        "reb": 6,
+        "ast": 9
+       },
+       {
         "date": "2026-12-02",
-        "opp": "BOS",
-        "home": false,
-        "min": 27,
-        "pts": 10,
-        "reb": 9,
-        "ast": 3
-       },
-       {
-        "date": "2026-11-30",
-        "opp": "WAS",
+        "opp": "IND",
         "home": true,
-        "min": 26,
-        "pts": 11,
-        "reb": 3,
-        "ast": 3
-       },
-       {
-        "date": "2026-11-28",
-        "opp": "BKN",
-        "home": true,
-        "min": 26,
-        "pts": 16,
-        "reb": 1,
-        "ast": 2
-       },
-       {
-        "date": "2026-11-15",
-        "opp": "LAC",
-        "home": false,
         "min": 25,
-        "pts": 12,
+        "pts": 11,
         "reb": 5,
         "ast": 4
        },
        {
-        "date": "2026-11-12",
-        "opp": "PHX",
+        "date": "2026-12-01",
+        "opp": "MIA",
         "home": false,
-        "min": 34,
-        "pts": 14,
+        "min": 21,
+        "pts": 2,
         "reb": 4,
-        "ast": 6
+        "ast": 3
+       },
+       {
+        "date": "2026-11-29",
+        "opp": "NYK",
+        "home": false,
+        "min": 30,
+        "pts": 4,
+        "reb": 2,
+        "ast": 7
+       },
+       {
+        "date": "2026-11-27",
+        "opp": "BOS",
+        "home": false,
+        "min": 25,
+        "pts": 2,
+        "reb": 3,
+        "ast": 2
        }
       ]
      },
      {
-      "player": "Sion James",
-      "id": 1642883,
+      "player": "Aaron Wiggins",
+      "id": 1630598,
       "status": null,
       "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
+       "PTS": 14.5,
+       "REB": 3.5,
+       "AST": 1.5
       },
       "avg5": {
-       "MIN": 21.4,
-       "PTS": 3.8,
-       "REB": 3.8,
+       "MIN": 24.2,
+       "PTS": 14.2,
+       "REB": 3.0,
        "AST": 2.2
       },
       "season": {
-       "MIN": 25.9,
-       "PTS": 5.3,
-       "REB": 3.8,
-       "AST": 2.8
+       "MIN": 25.5,
+       "PTS": 14.0,
+       "REB": 3.5,
+       "AST": 2.3
       },
       "games": [
        {
+        "date": "2026-12-04",
+        "opp": "PHI",
+        "home": true,
+        "min": 31,
+        "pts": 18,
+        "reb": 7,
+        "ast": 3
+       },
+       {
         "date": "2026-12-02",
+        "opp": "IND",
+        "home": true,
+        "min": 26,
+        "pts": 16,
+        "reb": 4,
+        "ast": 1
+       },
+       {
+        "date": "2026-12-01",
+        "opp": "MIA",
+        "home": false,
+        "min": 21,
+        "pts": 11,
+        "reb": 3,
+        "ast": 1
+       },
+       {
+        "date": "2026-11-29",
+        "opp": "NYK",
+        "home": false,
+        "min": 22,
+        "pts": 15,
+        "reb": 1,
+        "ast": 4
+       },
+       {
+        "date": "2026-11-27",
         "opp": "BOS",
         "home": false,
-        "min": 13,
-        "pts": 6,
+        "min": 21,
+        "pts": 11,
+        "reb": 0,
+        "ast": 2
+       }
+      ]
+     },
+     {
+      "player": "Luguentz Dort",
+      "id": 1629652,
+      "status": "out",
+      "lines": {
+       "PTS": null,
+       "REB": null,
+       "AST": null
+      },
+      "avg5": {
+       "MIN": 23.4,
+       "PTS": 11.4,
+       "REB": 2.4,
+       "AST": 0.8
+      },
+      "season": {
+       "MIN": 24.5,
+       "PTS": 9.8,
+       "REB": 3.0,
+       "AST": 1.3
+      },
+      "games": [
+       {
+        "date": "2026-12-04",
+        "opp": "PHI",
+        "home": true,
+        "min": 4,
+        "pts": 3,
+        "reb": 0,
+        "ast": 0
+       },
+       {
+        "date": "2026-12-02",
+        "opp": "IND",
+        "home": true,
+        "min": 24,
+        "pts": 7,
+        "reb": 0,
+        "ast": 1
+       },
+       {
+        "date": "2026-12-01",
+        "opp": "MIA",
+        "home": false,
+        "min": 32,
+        "pts": 17,
+        "reb": 4,
+        "ast": 1
+       },
+       {
+        "date": "2026-11-29",
+        "opp": "NYK",
+        "home": false,
+        "min": 28,
+        "pts": 16,
         "reb": 6,
         "ast": 1
        },
        {
-        "date": "2026-11-30",
-        "opp": "WAS",
-        "home": true,
-        "min": 17,
-        "pts": 1,
+        "date": "2026-11-27",
+        "opp": "BOS",
+        "home": false,
+        "min": 29,
+        "pts": 14,
         "reb": 2,
-        "ast": 0
+        "ast": 1
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "game_date": "2026-12-08",
+   "tip": "2026-12-09T02:40:00+00:00",
+   "home": "MEM",
+   "away": "SAS",
+   "home_name": "Memphis Grizzlies",
+   "away_name": "San Antonio Spurs",
+   "teams": {
+    "SAS": [
+     {
+      "player": "Stephon Castle",
+      "id": 1642264,
+      "status": null,
+      "lines": {
+       "PTS": 14.5,
+       "REB": 5.5,
+       "AST": 5.5
+      },
+      "avg5": {
+       "MIN": 34.2,
+       "PTS": 20.8,
+       "REB": 6.8,
+       "AST": 7.8
+      },
+      "season": {
+       "MIN": 30.8,
+       "PTS": 17.5,
+       "REB": 5.6,
+       "AST": 6.5
+      },
+      "games": [
+       {
+        "date": "2026-12-04",
+        "opp": "DAL",
+        "home": false,
+        "min": 34,
+        "pts": 14,
+        "reb": 9,
+        "ast": 4
        },
        {
-        "date": "2026-11-28",
-        "opp": "BKN",
+        "date": "2026-11-30",
+        "opp": "MIL",
+        "home": false,
+        "min": 36,
+        "pts": 27,
+        "reb": 11,
+        "ast": 8
+       },
+       {
+        "date": "2026-11-29",
+        "opp": "BOS",
         "home": true,
-        "min": 23,
-        "pts": 2,
-        "reb": 2,
-        "ast": 4
+        "min": 31,
+        "pts": 17,
+        "reb": 4,
+        "ast": 9
+       },
+       {
+        "date": "2026-11-27",
+        "opp": "LAL",
+        "home": true,
+        "min": 36,
+        "pts": 26,
+        "reb": 4,
+        "ast": 9
        },
        {
         "date": "2026-11-25",
-        "opp": "CHI",
-        "home": true,
-        "min": 26,
-        "pts": 5,
-        "reb": 5,
-        "ast": 2
-       },
-       {
-        "date": "2026-11-23",
-        "opp": "MEM",
-        "home": true,
-        "min": 28,
-        "pts": 5,
-        "reb": 4,
-        "ast": 4
+        "opp": "POR",
+        "home": false,
+        "min": 34,
+        "pts": 20,
+        "reb": 6,
+        "ast": 9
        }
       ]
      },
      {
-      "player": "Coby White",
-      "id": 1629632,
+      "player": "Victor Wembanyama",
+      "id": 1641705,
       "status": null,
       "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
+       "PTS": 29.5,
+       "REB": 11.5,
+       "AST": 3.5
       },
       "avg5": {
-       "MIN": 29.0,
-       "PTS": 25.2,
-       "REB": 3.2,
-       "AST": 3.6
+       "MIN": 34.4,
+       "PTS": 36.6,
+       "REB": 11.8,
+       "AST": 3.0
       },
       "season": {
-       "MIN": 23.6,
-       "PTS": 17.4,
-       "REB": 2.6,
-       "AST": 3.8
+       "MIN": 31.2,
+       "PTS": 31.4,
+       "REB": 12.2,
+       "AST": 3.1
       },
       "games": [
        {
-        "date": "2026-12-02",
-        "opp": "BOS",
+        "date": "2026-12-04",
+        "opp": "DAL",
         "home": false,
-        "min": 30,
-        "pts": 25,
-        "reb": 3,
-        "ast": 4
+        "min": 36,
+        "pts": 40,
+        "reb": 6,
+        "ast": 2
        },
        {
-        "date": "2026-11-30",
-        "opp": "WAS",
+        "date": "2026-12-02",
+        "opp": "TOR",
+        "home": true,
+        "min": 35,
+        "pts": 34,
+        "reb": 11,
+        "ast": 5
+       },
+       {
+        "date": "2026-11-29",
+        "opp": "BOS",
         "home": true,
         "min": 31,
-        "pts": 32,
+        "pts": 40,
+        "reb": 10,
+        "ast": 3
+       },
+       {
+        "date": "2026-11-27",
+        "opp": "LAL",
+        "home": true,
+        "min": 35,
+        "pts": 25,
+        "reb": 16,
+        "ast": 2
+       },
+       {
+        "date": "2026-11-25",
+        "opp": "POR",
+        "home": false,
+        "min": 35,
+        "pts": 44,
+        "reb": 16,
+        "ast": 3
+       }
+      ]
+     },
+     {
+      "player": "Devin Vassell",
+      "id": 1630170,
+      "status": null,
+      "lines": {
+       "PTS": 9.5,
+       "REB": 3.5,
+       "AST": 1.5
+      },
+      "avg5": {
+       "MIN": 31.6,
+       "PTS": 10.8,
+       "REB": 3.2,
+       "AST": 4.0
+      },
+      "season": {
+       "MIN": 31.0,
+       "PTS": 11.7,
+       "REB": 3.8,
+       "AST": 3.0
+      },
+      "games": [
+       {
+        "date": "2026-12-04",
+        "opp": "DAL",
+        "home": false,
+        "min": 32,
+        "pts": 7,
         "reb": 2,
         "ast": 2
        },
        {
-        "date": "2026-11-28",
-        "opp": "BKN",
+        "date": "2026-12-02",
+        "opp": "TOR",
         "home": true,
-        "min": 31,
-        "pts": 37,
+        "min": 32,
+        "pts": 17,
+        "reb": 3,
+        "ast": 3
+       },
+       {
+        "date": "2026-11-30",
+        "opp": "MIL",
+        "home": false,
+        "min": 36,
+        "pts": 17,
+        "reb": 4,
+        "ast": 9
+       },
+       {
+        "date": "2026-11-29",
+        "opp": "BOS",
+        "home": true,
+        "min": 23,
+        "pts": 8,
+        "reb": 2,
+        "ast": 3
+       },
+       {
+        "date": "2026-11-27",
+        "opp": "LAL",
+        "home": true,
+        "min": 35,
+        "pts": 5,
+        "reb": 5,
+        "ast": 3
+       }
+      ]
+     },
+     {
+      "player": "Dylan Harper",
+      "id": 1642844,
+      "status": null,
+      "lines": {
+       "PTS": 19.5,
+       "REB": 5.5,
+       "AST": 3.5
+      },
+      "avg5": {
+       "MIN": 30.4,
+       "PTS": 23.4,
+       "REB": 4.0,
+       "AST": 3.8
+      },
+      "season": {
+       "MIN": 31.2,
+       "PTS": 19.6,
+       "REB": 5.1,
+       "AST": 4.5
+      },
+      "games": [
+       {
+        "date": "2026-12-04",
+        "opp": "DAL",
+        "home": false,
+        "min": 36,
+        "pts": 31,
         "reb": 3,
         "ast": 4
        },
        {
-        "date": "2026-11-25",
-        "opp": "CHI",
+        "date": "2026-12-02",
+        "opp": "TOR",
         "home": true,
-        "min": 25,
-        "pts": 11,
+        "min": 30,
+        "pts": 31,
+        "reb": 4,
+        "ast": 4
+       },
+       {
+        "date": "2026-11-29",
+        "opp": "BOS",
+        "home": true,
+        "min": 27,
+        "pts": 21,
         "reb": 5,
         "ast": 6
        },
        {
-        "date": "2026-11-23",
-        "opp": "MEM",
+        "date": "2026-11-27",
+        "opp": "LAL",
         "home": true,
-        "min": 28,
-        "pts": 21,
-        "reb": 3,
+        "min": 24,
+        "pts": 14,
+        "reb": 4,
+        "ast": 3
+       },
+       {
+        "date": "2026-11-17",
+        "opp": "DET",
+        "home": true,
+        "min": 35,
+        "pts": 20,
+        "reb": 4,
         "ast": 2
        }
       ]
      },
      {
-      "player": "Grant Williams",
-      "id": 1629684,
+      "player": "De'Aaron Fox",
+      "id": 1628368,
       "status": null,
       "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
+       "PTS": 14.5,
+       "REB": 3.5,
+       "AST": 5.5
       },
       "avg5": {
-       "MIN": 22.6,
-       "PTS": 8.2,
-       "REB": 3.4,
-       "AST": 0.4
+       "MIN": 31.4,
+       "PTS": 13.8,
+       "REB": 4.4,
+       "AST": 5.6
       },
       "season": {
-       "MIN": 21.3,
-       "PTS": 9.0,
-       "REB": 3.0,
-       "AST": 0.6
+       "MIN": 29.6,
+       "PTS": 12.7,
+       "REB": 4.0,
+       "AST": 5.7
       },
       "games": [
        {
-        "date": "2026-12-02",
-        "opp": "BOS",
+        "date": "2026-12-04",
+        "opp": "DAL",
         "home": false,
-        "min": 23,
-        "pts": 13,
-        "reb": 4,
-        "ast": 1
+        "min": 34,
+        "pts": 19,
+        "reb": 10,
+        "ast": 13
+       },
+       {
+        "date": "2026-12-02",
+        "opp": "TOR",
+        "home": true,
+        "min": 33,
+        "pts": 19,
+        "reb": 3,
+        "ast": 5
        },
        {
         "date": "2026-11-30",
-        "opp": "WAS",
-        "home": true,
-        "min": 23,
-        "pts": 9,
+        "opp": "MIL",
+        "home": false,
+        "min": 34,
+        "pts": 17,
         "reb": 4,
+        "ast": 5
+       },
+       {
+        "date": "2026-11-29",
+        "opp": "BOS",
+        "home": true,
+        "min": 26,
+        "pts": 2,
+        "reb": 0,
+        "ast": 3
+       },
+       {
+        "date": "2026-11-27",
+        "opp": "LAL",
+        "home": true,
+        "min": 30,
+        "pts": 12,
+        "reb": 5,
+        "ast": 2
+       }
+      ]
+     },
+     {
+      "player": "Julian Champagnie",
+      "id": 1630577,
+      "status": null,
+      "lines": {
+       "PTS": 9.5,
+       "REB": 3.5,
+       "AST": 1.5
+      },
+      "avg5": {
+       "MIN": 29.0,
+       "PTS": 10.8,
+       "REB": 5.2,
+       "AST": 2.2
+      },
+      "season": {
+       "MIN": 27.5,
+       "PTS": 11.0,
+       "REB": 4.5,
+       "AST": 1.7
+      },
+      "games": [
+       {
+        "date": "2026-12-04",
+        "opp": "DAL",
+        "home": false,
+        "min": 21,
+        "pts": 6,
+        "reb": 2,
+        "ast": 2
+       },
+       {
+        "date": "2026-12-02",
+        "opp": "TOR",
+        "home": true,
+        "min": 28,
+        "pts": 0,
+        "reb": 5,
+        "ast": 2
+       },
+       {
+        "date": "2026-11-30",
+        "opp": "MIL",
+        "home": false,
+        "min": 35,
+        "pts": 27,
+        "reb": 5,
+        "ast": 4
+       },
+       {
+        "date": "2026-11-29",
+        "opp": "BOS",
+        "home": true,
+        "min": 30,
+        "pts": 14,
+        "reb": 10,
         "ast": 0
        },
        {
-        "date": "2026-11-28",
-        "opp": "BKN",
+        "date": "2026-11-27",
+        "opp": "LAL",
         "home": true,
-        "min": 22,
+        "min": 31,
         "pts": 7,
         "reb": 4,
+        "ast": 3
+       }
+      ]
+     },
+     {
+      "player": "Keldon Johnson",
+      "id": 1629640,
+      "status": null,
+      "lines": {
+       "PTS": 4.5,
+       "REB": 3.5,
+       "AST": 1.5
+      },
+      "avg5": {
+       "MIN": 20.0,
+       "PTS": 7.6,
+       "REB": 3.6,
+       "AST": 1.2
+      },
+      "season": {
+       "MIN": 23.6,
+       "PTS": 8.4,
+       "REB": 5.3,
+       "AST": 2.2
+      },
+      "games": [
+       {
+        "date": "2026-12-04",
+        "opp": "DAL",
+        "home": false,
+        "min": 21,
+        "pts": 8,
+        "reb": 5,
         "ast": 1
        },
        {
-        "date": "2026-11-25",
-        "opp": "CHI",
+        "date": "2026-12-02",
+        "opp": "TOR",
         "home": true,
-        "min": 15,
-        "pts": 0,
-        "reb": 1,
-        "ast": 0
+        "min": 18,
+        "pts": 2,
+        "reb": 3,
+        "ast": 2
        },
        {
-        "date": "2026-11-17",
-        "opp": "LAL",
+        "date": "2026-11-30",
+        "opp": "MIL",
         "home": false,
-        "min": 30,
-        "pts": 12,
+        "min": 21,
+        "pts": 16,
+        "reb": 4,
+        "ast": 2
+       },
+       {
+        "date": "2026-11-29",
+        "opp": "BOS",
+        "home": true,
+        "min": 21,
+        "pts": 9,
+        "reb": 2,
+        "ast": 1
+       },
+       {
+        "date": "2026-11-27",
+        "opp": "LAL",
+        "home": true,
+        "min": 19,
+        "pts": 3,
         "reb": 4,
         "ast": 0
        }
       ]
      }
     ],
-    "TOR": [
+    "MEM": [
      {
-      "player": "Scottie Barnes",
-      "id": 1630567,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 37.4,
-       "PTS": 34.8,
-       "REB": 5.0,
-       "AST": 6.2
-      },
-      "season": {
-       "MIN": 34.9,
-       "PTS": 27.5,
-       "REB": 6.6,
-       "AST": 5.2
-      },
-      "games": [
-       {
-        "date": "2026-12-01",
-        "opp": "HOU",
-        "home": false,
-        "min": 38,
-        "pts": 39,
-        "reb": 4,
-        "ast": 9
-       },
-       {
-        "date": "2026-11-29",
-        "opp": "DEN",
-        "home": true,
-        "min": 38,
-        "pts": 41,
-        "reb": 10,
-        "ast": 4
-       },
-       {
-        "date": "2026-11-27",
-        "opp": "BKN",
-        "home": true,
-        "min": 36,
-        "pts": 34,
-        "reb": 1,
-        "ast": 5
-       },
-       {
-        "date": "2026-11-23",
-        "opp": "MIL",
-        "home": true,
-        "min": 38,
-        "pts": 31,
-        "reb": 5,
-        "ast": 8
-       },
-       {
-        "date": "2026-11-20",
-        "opp": "DET",
-        "home": false,
-        "min": 37,
-        "pts": 29,
-        "reb": 5,
-        "ast": 5
-       }
-      ]
-     },
-     {
-      "player": "Immanuel Quickley",
-      "id": 1630193,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 33.8,
-       "PTS": 17.6,
-       "REB": 4.0,
-       "AST": 10.6
-      },
-      "season": {
-       "MIN": 32.5,
-       "PTS": 17.7,
-       "REB": 3.7,
-       "AST": 7.1
-      },
-      "games": [
-       {
-        "date": "2026-12-01",
-        "opp": "HOU",
-        "home": false,
-        "min": 33,
-        "pts": 15,
-        "reb": 3,
-        "ast": 9
-       },
-       {
-        "date": "2026-11-29",
-        "opp": "DEN",
-        "home": true,
-        "min": 33,
-        "pts": 18,
-        "reb": 1,
-        "ast": 14
-       },
-       {
-        "date": "2026-11-27",
-        "opp": "BKN",
-        "home": true,
-        "min": 38,
-        "pts": 24,
-        "reb": 10,
-        "ast": 14
-       },
-       {
-        "date": "2026-11-23",
-        "opp": "MIL",
-        "home": true,
-        "min": 32,
-        "pts": 13,
-        "reb": 3,
-        "ast": 6
-       },
-       {
-        "date": "2026-11-20",
-        "opp": "DET",
-        "home": false,
-        "min": 33,
-        "pts": 18,
-        "reb": 3,
-        "ast": 10
-       }
-      ]
-     },
-     {
-      "player": "Ja'Kobe Walter",
-      "id": 1642266,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 30.0,
-       "PTS": 10.6,
-       "REB": 3.4,
-       "AST": 1.6
-      },
-      "season": {
-       "MIN": 31.1,
-       "PTS": 11.6,
-       "REB": 3.8,
-       "AST": 2.0
-      },
-      "games": [
-       {
-        "date": "2026-12-02",
-        "opp": "SAS",
-        "home": false,
-        "min": 20,
-        "pts": 8,
-        "reb": 2,
-        "ast": 0
-       },
-       {
-        "date": "2026-12-01",
-        "opp": "HOU",
-        "home": false,
-        "min": 34,
-        "pts": 12,
-        "reb": 2,
-        "ast": 1
-       },
-       {
-        "date": "2026-11-29",
-        "opp": "DEN",
-        "home": true,
-        "min": 36,
-        "pts": 15,
-        "reb": 4,
-        "ast": 2
-       },
-       {
-        "date": "2026-11-27",
-        "opp": "BKN",
-        "home": true,
-        "min": 24,
-        "pts": 3,
-        "reb": 3,
-        "ast": 3
-       },
-       {
-        "date": "2026-11-23",
-        "opp": "MIL",
-        "home": true,
-        "min": 36,
-        "pts": 15,
-        "reb": 6,
-        "ast": 2
-       }
-      ]
-     },
-     {
-      "player": "Jakob Poeltl",
-      "id": 1627751,
+      "player": "Cedric Coward",
+      "id": 1642907,
       "status": null,
       "lines": {
        "PTS": null,
@@ -1694,2228 +1487,475 @@
       },
       "avg5": {
        "MIN": 29.6,
-       "PTS": 13.0,
-       "REB": 8.8,
-       "AST": 3.0
+       "PTS": 16.6,
+       "REB": 7.4,
+       "AST": 3.2
       },
       "season": {
-       "MIN": 25.4,
-       "PTS": 9.5,
-       "REB": 7.3,
-       "AST": 2.1
+       "MIN": 28.9,
+       "PTS": 15.6,
+       "REB": 8.0,
+       "AST": 3.2
       },
       "games": [
        {
-        "date": "2026-12-02",
-        "opp": "SAS",
-        "home": false,
-        "min": 30,
-        "pts": 16,
-        "reb": 10,
-        "ast": 5
-       },
-       {
-        "date": "2026-12-01",
-        "opp": "HOU",
+        "date": "2026-12-05",
+        "opp": "POR",
         "home": false,
         "min": 28,
-        "pts": 11,
+        "pts": 9,
         "reb": 8,
         "ast": 2
        },
        {
-        "date": "2026-11-29",
-        "opp": "DEN",
-        "home": true,
-        "min": 27,
-        "pts": 6,
-        "reb": 7,
-        "ast": 3
-       },
-       {
-        "date": "2026-11-27",
-        "opp": "BKN",
-        "home": true,
-        "min": 35,
-        "pts": 17,
-        "reb": 9,
-        "ast": 2
-       },
-       {
-        "date": "2026-11-23",
-        "opp": "MIL",
-        "home": true,
-        "min": 28,
-        "pts": 15,
-        "reb": 10,
-        "ast": 3
-       }
-      ]
-     },
-     {
-      "player": "Collin Murray-Boyles",
-      "id": 1642867,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 21.2,
-       "PTS": 10.0,
-       "REB": 5.8,
-       "AST": 0.8
-      },
-      "season": {
-       "MIN": 23.9,
-       "PTS": 9.9,
-       "REB": 5.1,
-       "AST": 1.6
-      },
-      "games": [
-       {
-        "date": "2026-12-01",
-        "opp": "HOU",
-        "home": false,
-        "min": 25,
-        "pts": 6,
-        "reb": 5,
-        "ast": 1
-       },
-       {
-        "date": "2026-11-29",
-        "opp": "DEN",
-        "home": true,
-        "min": 27,
-        "pts": 18,
-        "reb": 5,
-        "ast": 0
-       },
-       {
-        "date": "2026-11-27",
-        "opp": "BKN",
-        "home": true,
-        "min": 25,
-        "pts": 19,
-        "reb": 7,
-        "ast": 1
-       },
-       {
-        "date": "2026-11-23",
-        "opp": "MIL",
-        "home": true,
-        "min": 24,
-        "pts": 6,
-        "reb": 10,
-        "ast": 1
-       },
-       {
-        "date": "2026-11-18",
-        "opp": "WAS",
-        "home": true,
-        "min": 5,
-        "pts": 1,
-        "reb": 2,
-        "ast": 1
-       }
-      ]
-     },
-     {
-      "player": "Allen Graves",
-      "id": 1643512,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 30.6,
-       "PTS": 12.0,
-       "REB": 5.8,
-       "AST": 1.0
-      },
-      "season": {
-       "MIN": 19.5,
-       "PTS": 7.1,
-       "REB": 3.9,
-       "AST": 0.9
-      },
-      "games": [
-       {
         "date": "2026-12-02",
-        "opp": "SAS",
+        "opp": "DET",
         "home": false,
-        "min": 37,
-        "pts": 25,
-        "reb": 8,
+        "min": 32,
+        "pts": 12,
+        "reb": 10,
         "ast": 3
        },
        {
         "date": "2026-12-01",
-        "opp": "HOU",
+        "opp": "PHI",
         "home": false,
         "min": 29,
-        "pts": 12,
-        "reb": 7,
-        "ast": 0
-       },
-       {
-        "date": "2026-11-29",
-        "opp": "DEN",
-        "home": true,
-        "min": 23,
-        "pts": 7,
-        "reb": 3,
-        "ast": 1
-       },
-       {
-        "date": "2026-11-27",
-        "opp": "BKN",
-        "home": true,
-        "min": 33,
-        "pts": 9,
-        "reb": 9,
-        "ast": 1
-       },
-       {
-        "date": "2026-11-23",
-        "opp": "MIL",
-        "home": true,
-        "min": 31,
-        "pts": 7,
-        "reb": 2,
-        "ast": 0
-       }
-      ]
-     },
-     {
-      "player": "Jamal Shead",
-      "id": 1642347,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 24.0,
-       "PTS": 10.4,
-       "REB": 1.6,
-       "AST": 6.2
-      },
-      "season": {
-       "MIN": 23.4,
-       "PTS": 8.3,
-       "REB": 1.8,
-       "AST": 6.3
-      },
-      "games": [
-       {
-        "date": "2026-12-02",
-        "opp": "SAS",
-        "home": false,
-        "min": 37,
-        "pts": 23,
-        "reb": 1,
-        "ast": 9
-       },
-       {
-        "date": "2026-12-01",
-        "opp": "HOU",
-        "home": false,
-        "min": 19,
-        "pts": 10,
-        "reb": 0,
-        "ast": 3
-       },
-       {
-        "date": "2026-11-29",
-        "opp": "DEN",
-        "home": true,
-        "min": 20,
-        "pts": 4,
-        "reb": 3,
-        "ast": 6
-       },
-       {
-        "date": "2026-11-27",
-        "opp": "BKN",
-        "home": true,
-        "min": 18,
-        "pts": 4,
-        "reb": 2,
-        "ast": 7
-       },
-       {
-        "date": "2026-11-23",
-        "opp": "MIL",
-        "home": true,
-        "min": 26,
-        "pts": 11,
-        "reb": 2,
-        "ast": 6
-       }
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "game_date": "2026-12-07",
-   "tip": "2026-12-08T01:10:00+00:00",
-   "home": "CHI",
-   "away": "BKN",
-   "home_name": "Chicago Bulls",
-   "away_name": "Brooklyn Nets",
-   "teams": {
-    "BKN": [
-     {
-      "player": "Julius Randle",
-      "id": 203944,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 35.4,
-       "PTS": 23.0,
-       "REB": 6.0,
-       "AST": 4.4
-      },
-      "season": {
-       "MIN": 33.6,
-       "PTS": 21.9,
-       "REB": 5.9,
-       "AST": 4.6
-      },
-      "games": [
-       {
-        "date": "2026-12-02",
-        "opp": "OKC",
-        "home": false,
-        "min": 37,
-        "pts": 18,
-        "reb": 5,
-        "ast": 7
-       },
-       {
-        "date": "2026-11-30",
-        "opp": "OKC",
-        "home": true,
-        "min": 35,
-        "pts": 20,
-        "reb": 5,
-        "ast": 4
-       },
-       {
-        "date": "2026-11-28",
-        "opp": "CHA",
-        "home": false,
-        "min": 35,
-        "pts": 28,
-        "reb": 6,
-        "ast": 3
-       },
-       {
-        "date": "2026-11-27",
-        "opp": "TOR",
-        "home": false,
-        "min": 31,
-        "pts": 21,
-        "reb": 5,
-        "ast": 5
-       },
-       {
-        "date": "2026-11-25",
-        "opp": "MIL",
-        "home": false,
-        "min": 39,
-        "pts": 28,
-        "reb": 9,
-        "ast": 3
-       }
-      ]
-     },
-     {
-      "player": "Michael Porter Jr.",
-      "id": 1629008,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 36.2,
-       "PTS": 22.2,
-       "REB": 6.8,
-       "AST": 2.8
-      },
-      "season": {
-       "MIN": 33.5,
-       "PTS": 20.2,
-       "REB": 6.8,
-       "AST": 1.9
-      },
-      "games": [
-       {
-        "date": "2026-12-02",
-        "opp": "OKC",
-        "home": false,
-        "min": 41,
-        "pts": 35,
-        "reb": 6,
-        "ast": 2
-       },
-       {
-        "date": "2026-11-30",
-        "opp": "OKC",
-        "home": true,
-        "min": 38,
         "pts": 24,
-        "reb": 8,
-        "ast": 5
+        "reb": 3,
+        "ast": 4
        },
        {
-        "date": "2026-11-28",
-        "opp": "CHA",
-        "home": false,
-        "min": 37,
-        "pts": 23,
-        "reb": 7,
-        "ast": 3
+        "date": "2026-11-29",
+        "opp": "LAL",
+        "home": true,
+        "min": 31,
+        "pts": 16,
+        "reb": 13,
+        "ast": 4
        },
        {
         "date": "2026-11-27",
-        "opp": "TOR",
+        "opp": "MIN",
         "home": false,
-        "min": 31,
-        "pts": 17,
-        "reb": 2,
-        "ast": 0
-       },
-       {
-        "date": "2026-11-25",
-        "opp": "MIL",
-        "home": false,
-        "min": 34,
-        "pts": 12,
-        "reb": 11,
-        "ast": 4
+        "min": 28,
+        "pts": 22,
+        "reb": 3,
+        "ast": 3
        }
       ]
      },
      {
-      "player": "Day'Ron Sharpe",
-      "id": 1630549,
+      "player": "Ty Jerome",
+      "id": 1629660,
       "status": null,
       "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
+       "PTS": 19.5,
+       "REB": 3.5,
+       "AST": 3.5
       },
       "avg5": {
        "MIN": 27.2,
-       "PTS": 12.0,
-       "REB": 7.8,
-       "AST": 4.0
-      },
-      "season": {
-       "MIN": 24.7,
-       "PTS": 9.6,
-       "REB": 7.4,
-       "AST": 4.0
-      },
-      "games": [
-       {
-        "date": "2026-12-02",
-        "opp": "OKC",
-        "home": false,
-        "min": 28,
-        "pts": 8,
-        "reb": 3,
-        "ast": 8
-       },
-       {
-        "date": "2026-11-30",
-        "opp": "OKC",
-        "home": true,
-        "min": 28,
-        "pts": 15,
-        "reb": 6,
-        "ast": 0
-       },
-       {
-        "date": "2026-11-28",
-        "opp": "CHA",
-        "home": false,
-        "min": 29,
-        "pts": 19,
-        "reb": 12,
-        "ast": 5
-       },
-       {
-        "date": "2026-11-27",
-        "opp": "TOR",
-        "home": false,
-        "min": 20,
-        "pts": 7,
-        "reb": 4,
-        "ast": 2
-       },
-       {
-        "date": "2026-11-25",
-        "opp": "MIL",
-        "home": false,
-        "min": 31,
-        "pts": 11,
-        "reb": 14,
-        "ast": 5
-       }
-      ]
-     },
-     {
-      "player": "Mikel Brown Jr.",
-      "id": 1643414,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 26.8,
-       "PTS": 13.8,
-       "REB": 2.4,
-       "AST": 3.6
-      },
-      "season": {
-       "MIN": 24.4,
-       "PTS": 12.8,
-       "REB": 2.1,
-       "AST": 3.7
-      },
-      "games": [
-       {
-        "date": "2026-12-02",
-        "opp": "OKC",
-        "home": false,
-        "min": 29,
-        "pts": 24,
-        "reb": 6,
-        "ast": 3
-       },
-       {
-        "date": "2026-11-30",
-        "opp": "OKC",
-        "home": true,
-        "min": 31,
-        "pts": 9,
-        "reb": 2,
-        "ast": 6
-       },
-       {
-        "date": "2026-11-28",
-        "opp": "CHA",
-        "home": false,
-        "min": 26,
-        "pts": 9,
-        "reb": 0,
-        "ast": 5
-       },
-       {
-        "date": "2026-11-27",
-        "opp": "TOR",
-        "home": false,
-        "min": 25,
-        "pts": 21,
-        "reb": 2,
-        "ast": 2
-       },
-       {
-        "date": "2026-11-25",
-        "opp": "MIL",
-        "home": false,
-        "min": 23,
-        "pts": 6,
-        "reb": 2,
-        "ast": 2
-       }
-      ]
-     },
-     {
-      "player": "Noah Clowney",
-      "id": 1641730,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 24.0,
-       "PTS": 11.6,
-       "REB": 4.0,
-       "AST": 2.0
-      },
-      "season": {
-       "MIN": 22.0,
-       "PTS": 8.0,
-       "REB": 4.0,
-       "AST": 1.3
-      },
-      "games": [
-       {
-        "date": "2026-12-02",
-        "opp": "OKC",
-        "home": false,
-        "min": 27,
-        "pts": 12,
-        "reb": 6,
-        "ast": 2
-       },
-       {
-        "date": "2026-11-30",
-        "opp": "OKC",
-        "home": true,
-        "min": 21,
-        "pts": 15,
-        "reb": 2,
-        "ast": 2
-       },
-       {
-        "date": "2026-11-28",
-        "opp": "CHA",
-        "home": false,
-        "min": 24,
-        "pts": 8,
-        "reb": 4,
-        "ast": 2
-       },
-       {
-        "date": "2026-11-27",
-        "opp": "TOR",
-        "home": false,
-        "min": 21,
-        "pts": 6,
-        "reb": 3,
-        "ast": 3
-       },
-       {
-        "date": "2026-11-25",
-        "opp": "MIL",
-        "home": false,
-        "min": 27,
-        "pts": 17,
-        "reb": 5,
-        "ast": 1
-       }
-      ]
-     },
-     {
-      "player": "Ben Saraf",
-      "id": 1642879,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 21.6,
-       "PTS": 11.0,
-       "REB": 2.8,
-       "AST": 3.0
-      },
-      "season": {
-       "MIN": 6.5,
-       "PTS": 3.0,
-       "REB": 1.5,
-       "AST": 1.0
-      },
-      "games": [
-       {
-        "date": "2026-11-27",
-        "opp": "TOR",
-        "home": false,
-        "min": 9,
-        "pts": 4,
-        "reb": 2,
-        "ast": 2
-       },
-       {
-        "date": "2026-10-25",
-        "opp": "IND",
-        "home": true,
-        "min": 4,
-        "pts": 2,
-        "reb": 1,
-        "ast": 0
-       },
-       {
-        "date": "2026-04-12",
-        "opp": "TOR",
-        "home": false,
-        "min": 26,
-        "pts": 15,
-        "reb": 3,
-        "ast": 4
-       },
-       {
-        "date": "2026-04-10",
-        "opp": "MIL",
-        "home": false,
-        "min": 41,
-        "pts": 15,
-        "reb": 3,
-        "ast": 3
-       },
-       {
-        "date": "2026-04-09",
-        "opp": "IND",
-        "home": true,
-        "min": 28,
-        "pts": 19,
-        "reb": 5,
-        "ast": 6
-       }
-      ]
-     },
-     {
-      "player": "Egor Dëmin",
-      "id": 1642856,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 20.4,
-       "PTS": 10.0,
-       "REB": 1.8,
-       "AST": 3.4
-      },
-      "season": {
-       "MIN": 22.8,
-       "PTS": 10.7,
-       "REB": 2.2,
-       "AST": 3.0
-      },
-      "games": [
-       {
-        "date": "2026-12-02",
-        "opp": "OKC",
-        "home": false,
-        "min": 18,
-        "pts": 3,
-        "reb": 1,
-        "ast": 6
-       },
-       {
-        "date": "2026-11-30",
-        "opp": "OKC",
-        "home": true,
-        "min": 20,
-        "pts": 9,
-        "reb": 2,
-        "ast": 3
-       },
-       {
-        "date": "2026-11-28",
-        "opp": "CHA",
-        "home": false,
-        "min": 22,
-        "pts": 16,
-        "reb": 2,
-        "ast": 3
-       },
-       {
-        "date": "2026-11-27",
-        "opp": "TOR",
-        "home": false,
-        "min": 17,
-        "pts": 7,
-        "reb": 1,
-        "ast": 1
-       },
-       {
-        "date": "2026-11-25",
-        "opp": "MIL",
-        "home": false,
-        "min": 25,
-        "pts": 15,
-        "reb": 3,
-        "ast": 4
-       }
-      ]
-     }
-    ],
-    "CHI": [
-     {
-      "player": "Matas Buzelis",
-      "id": 1641824,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 31.6,
-       "PTS": 20.6,
-       "REB": 5.4,
-       "AST": 1.2
-      },
-      "season": {
-       "MIN": 28.8,
-       "PTS": 16.4,
-       "REB": 4.9,
-       "AST": 1.8
-      },
-      "games": [
-       {
-        "date": "2026-12-03",
-        "opp": "CLE",
-        "home": true,
-        "min": 30,
-        "pts": 16,
-        "reb": 4,
-        "ast": 3
-       },
-       {
-        "date": "2026-12-01",
-        "opp": "NYK",
-        "home": true,
-        "min": 32,
-        "pts": 26,
-        "reb": 5,
-        "ast": 3
-       },
-       {
-        "date": "2026-11-28",
-        "opp": "IND",
-        "home": true,
-        "min": 35,
-        "pts": 22,
-        "reb": 7,
-        "ast": 0
-       },
-       {
-        "date": "2026-11-25",
-        "opp": "CHA",
-        "home": false,
-        "min": 34,
-        "pts": 24,
-        "reb": 5,
-        "ast": 0
-       },
-       {
-        "date": "2026-11-23",
-        "opp": "CLE",
-        "home": true,
-        "min": 27,
-        "pts": 15,
-        "reb": 6,
-        "ast": 0
-       }
-      ]
-     },
-     {
-      "player": "Josh Giddey",
-      "id": 1630581,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 30.8,
-       "PTS": 11.4,
-       "REB": 7.6,
-       "AST": 11.4
-      },
-      "season": {
-       "MIN": 28.6,
-       "PTS": 10.3,
-       "REB": 6.3,
-       "AST": 9.2
-      },
-      "games": [
-       {
-        "date": "2026-12-03",
-        "opp": "CLE",
-        "home": true,
-        "min": 26,
-        "pts": 12,
-        "reb": 7,
-        "ast": 5
-       },
-       {
-        "date": "2026-12-01",
-        "opp": "NYK",
-        "home": true,
-        "min": 31,
-        "pts": 6,
-        "reb": 4,
-        "ast": 12
-       },
-       {
-        "date": "2026-11-25",
-        "opp": "CHA",
-        "home": false,
-        "min": 34,
-        "pts": 12,
-        "reb": 11,
-        "ast": 7
-       },
-       {
-        "date": "2026-11-23",
-        "opp": "CLE",
-        "home": true,
-        "min": 22,
-        "pts": 4,
-        "reb": 2,
-        "ast": 11
-       },
-       {
-        "date": "2026-11-22",
-        "opp": "DEN",
-        "home": true,
-        "min": 41,
-        "pts": 23,
-        "reb": 14,
-        "ast": 22
-       }
-      ]
-     },
-     {
-      "player": "Jalen Smith",
-      "id": 1630188,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 29.2,
-       "PTS": 17.0,
-       "REB": 6.6,
-       "AST": 3.2
-      },
-      "season": {
-       "MIN": 25.9,
-       "PTS": 14.4,
-       "REB": 7.6,
-       "AST": 2.4
-      },
-      "games": [
-       {
-        "date": "2026-12-03",
-        "opp": "CLE",
-        "home": true,
-        "min": 26,
-        "pts": 13,
-        "reb": 10,
-        "ast": 4
-       },
-       {
-        "date": "2026-12-01",
-        "opp": "NYK",
-        "home": true,
-        "min": 31,
-        "pts": 26,
-        "reb": 1,
-        "ast": 4
-       },
-       {
-        "date": "2026-11-28",
-        "opp": "IND",
-        "home": true,
-        "min": 30,
-        "pts": 9,
-        "reb": 12,
-        "ast": 3
-       },
-       {
-        "date": "2026-11-23",
-        "opp": "CLE",
-        "home": true,
-        "min": 25,
-        "pts": 11,
-        "reb": 6,
-        "ast": 4
-       },
-       {
-        "date": "2026-11-22",
-        "opp": "DEN",
-        "home": true,
-        "min": 34,
-        "pts": 26,
-        "reb": 4,
-        "ast": 1
-       }
-      ]
-     },
-     {
-      "player": "Isaac Okoro",
-      "id": 1630171,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 25.4,
-       "PTS": 6.6,
-       "REB": 2.8,
-       "AST": 1.8
-      },
-      "season": {
-       "MIN": 24.7,
-       "PTS": 7.3,
-       "REB": 2.6,
-       "AST": 1.8
-      },
-      "games": [
-       {
-        "date": "2026-12-03",
-        "opp": "CLE",
-        "home": true,
-        "min": 18,
-        "pts": 5,
-        "reb": 0,
-        "ast": 3
-       },
-       {
-        "date": "2026-12-01",
-        "opp": "NYK",
-        "home": true,
-        "min": 27,
-        "pts": 2,
-        "reb": 5,
-        "ast": 2
-       },
-       {
-        "date": "2026-11-28",
-        "opp": "IND",
-        "home": true,
-        "min": 24,
-        "pts": 4,
-        "reb": 2,
-        "ast": 1
-       },
-       {
-        "date": "2026-11-25",
-        "opp": "CHA",
-        "home": false,
-        "min": 31,
-        "pts": 10,
-        "reb": 3,
-        "ast": 0
-       },
-       {
-        "date": "2026-11-23",
-        "opp": "CLE",
-        "home": true,
-        "min": 27,
-        "pts": 12,
-        "reb": 4,
-        "ast": 3
-       }
-      ]
-     },
-     {
-      "player": "Buddy Hield",
-      "id": 1627741,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 26.6,
-       "PTS": 13.6,
-       "REB": 4.8,
-       "AST": 2.6
-      },
-      "season": {
-       "MIN": 20.2,
-       "PTS": 10.8,
-       "REB": 3.2,
-       "AST": 2.2
-      },
-      "games": [
-       {
-        "date": "2026-12-03",
-        "opp": "CLE",
-        "home": true,
-        "min": 30,
-        "pts": 17,
-        "reb": 8,
-        "ast": 1
-       },
-       {
-        "date": "2026-12-01",
-        "opp": "NYK",
-        "home": true,
-        "min": 17,
-        "pts": 6,
-        "reb": 1,
-        "ast": 0
-       },
-       {
-        "date": "2026-11-28",
-        "opp": "IND",
-        "home": true,
-        "min": 32,
-        "pts": 19,
-        "reb": 6,
-        "ast": 8
-       },
-       {
-        "date": "2026-11-25",
-        "opp": "CHA",
-        "home": false,
-        "min": 27,
-        "pts": 9,
-        "reb": 4,
-        "ast": 4
-       },
-       {
-        "date": "2026-11-23",
-        "opp": "CLE",
-        "home": true,
-        "min": 27,
-        "pts": 17,
-        "reb": 5,
-        "ast": 0
-       }
-      ]
-     },
-     {
-      "player": "Tre Jones",
-      "id": 1630200,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 24.4,
-       "PTS": 14.8,
-       "REB": 3.4,
-       "AST": 6.6
-      },
-      "season": {
-       "MIN": 20.2,
-       "PTS": 11.8,
-       "REB": 2.4,
-       "AST": 4.4
-      },
-      "games": [
-       {
-        "date": "2026-12-03",
-        "opp": "CLE",
-        "home": true,
-        "min": 19,
-        "pts": 13,
-        "reb": 4,
-        "ast": 1
-       },
-       {
-        "date": "2026-12-01",
-        "opp": "NYK",
-        "home": true,
-        "min": 20,
-        "pts": 16,
-        "reb": 3,
-        "ast": 7
-       },
-       {
-        "date": "2026-11-28",
-        "opp": "IND",
-        "home": true,
-        "min": 36,
-        "pts": 19,
-        "reb": 2,
-        "ast": 8
-       },
-       {
-        "date": "2026-11-25",
-        "opp": "CHA",
-        "home": false,
-        "min": 20,
-        "pts": 10,
-        "reb": 4,
-        "ast": 8
-       },
-       {
-        "date": "2026-11-23",
-        "opp": "CLE",
-        "home": true,
-        "min": 27,
-        "pts": 16,
-        "reb": 4,
-        "ast": 9
-       }
-      ]
-     },
-     {
-      "player": "Nic Claxton",
-      "id": 1629651,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 20.8,
-       "PTS": 6.2,
-       "REB": 3.6,
-       "AST": 0.8
-      },
-      "season": {
-       "MIN": 20.7,
-       "PTS": 7.9,
-       "REB": 4.3,
-       "AST": 1.3
-      },
-      "games": [
-       {
-        "date": "2026-12-03",
-        "opp": "CLE",
-        "home": true,
-        "min": 17,
-        "pts": 4,
-        "reb": 5,
-        "ast": 0
-       },
-       {
-        "date": "2026-12-01",
-        "opp": "NYK",
-        "home": true,
-        "min": 17,
-        "pts": 4,
-        "reb": 3,
-        "ast": 3
-       },
-       {
-        "date": "2026-11-28",
-        "opp": "IND",
-        "home": true,
-        "min": 18,
-        "pts": 7,
-        "reb": 2,
-        "ast": 1
-       },
-       {
-        "date": "2026-11-25",
-        "opp": "CHA",
-        "home": false,
-        "min": 29,
-        "pts": 10,
-        "reb": 2,
-        "ast": 0
-       },
-       {
-        "date": "2026-11-23",
-        "opp": "CLE",
-        "home": true,
-        "min": 23,
-        "pts": 6,
-        "reb": 6,
-        "ast": 0
-       }
-      ]
-     }
-    ]
-   }
-  },
-  {
-   "game_date": "2026-12-07",
-   "tip": "2026-12-08T01:10:00+00:00",
-   "home": "NOP",
-   "away": "GSW",
-   "home_name": "New Orleans Pelicans",
-   "away_name": "Golden State Warriors",
-   "teams": {
-    "GSW": [
-     {
-      "player": "Brandin Podziemski",
-      "id": 1641764,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 35.0,
-       "PTS": 18.4,
-       "REB": 3.6,
-       "AST": 3.8
-      },
-      "season": {
-       "MIN": 32.8,
-       "PTS": 16.5,
-       "REB": 4.4,
-       "AST": 3.7
-      },
-      "games": [
-       {
-        "date": "2026-12-01",
-        "opp": "UTA",
-        "home": true,
-        "min": 36,
-        "pts": 21,
-        "reb": 3,
-        "ast": 5
-       },
-       {
-        "date": "2026-11-29",
-        "opp": "LAC",
-        "home": true,
-        "min": 34,
-        "pts": 24,
-        "reb": 2,
-        "ast": 2
-       },
-       {
-        "date": "2026-11-27",
-        "opp": "POR",
-        "home": false,
-        "min": 35,
-        "pts": 16,
-        "reb": 4,
-        "ast": 4
-       },
-       {
-        "date": "2026-11-25",
-        "opp": "SAC",
-        "home": true,
-        "min": 32,
-        "pts": 13,
-        "reb": 2,
-        "ast": 6
-       },
-       {
-        "date": "2026-11-22",
-        "opp": "BOS",
-        "home": true,
-        "min": 38,
-        "pts": 18,
-        "reb": 7,
-        "ast": 2
-       }
-      ]
-     },
-     {
-      "player": "Yaxel Lendeborg",
-      "id": 1642865,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 33.4,
-       "PTS": 18.6,
-       "REB": 7.8,
-       "AST": 3.2
-      },
-      "season": {
-       "MIN": 32.0,
-       "PTS": 19.4,
-       "REB": 7.4,
-       "AST": 3.6
-      },
-      "games": [
-       {
-        "date": "2026-12-01",
-        "opp": "UTA",
-        "home": true,
-        "min": 34,
-        "pts": 22,
-        "reb": 8,
-        "ast": 3
-       },
-       {
-        "date": "2026-11-29",
-        "opp": "LAC",
-        "home": true,
-        "min": 38,
-        "pts": 26,
-        "reb": 8,
-        "ast": 6
-       },
-       {
-        "date": "2026-11-27",
-        "opp": "POR",
-        "home": false,
-        "min": 30,
-        "pts": 18,
-        "reb": 7,
-        "ast": 2
-       },
-       {
-        "date": "2026-11-25",
-        "opp": "SAC",
-        "home": true,
-        "min": 31,
-        "pts": 15,
-        "reb": 8,
-        "ast": 2
-       },
-       {
-        "date": "2026-11-22",
-        "opp": "BOS",
-        "home": true,
-        "min": 34,
-        "pts": 12,
-        "reb": 8,
-        "ast": 3
-       }
-      ]
-     },
-     {
-      "player": "De'Anthony Melton",
-      "id": 1629001,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 27.0,
-       "PTS": 11.8,
-       "REB": 4.2,
-       "AST": 5.8
-      },
-      "season": {
-       "MIN": 23.2,
-       "PTS": 9.8,
-       "REB": 3.9,
-       "AST": 3.2
-      },
-      "games": [
-       {
-        "date": "2026-12-01",
-        "opp": "UTA",
-        "home": true,
-        "min": 24,
-        "pts": 13,
-        "reb": 1,
-        "ast": 3
-       },
-       {
-        "date": "2026-11-29",
-        "opp": "LAC",
-        "home": true,
-        "min": 30,
-        "pts": 3,
-        "reb": 6,
-        "ast": 9
-       },
-       {
-        "date": "2026-11-27",
-        "opp": "POR",
-        "home": false,
-        "min": 27,
-        "pts": 17,
-        "reb": 7,
-        "ast": 3
-       },
-       {
-        "date": "2026-11-25",
-        "opp": "SAC",
-        "home": true,
-        "min": 27,
-        "pts": 24,
-        "reb": 4,
-        "ast": 7
-       },
-       {
-        "date": "2026-11-22",
-        "opp": "BOS",
-        "home": true,
-        "min": 27,
-        "pts": 2,
-        "reb": 3,
-        "ast": 7
-       }
-      ]
-     },
-     {
-      "player": "Draymond Green",
-      "id": 203110,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 26.0,
-       "PTS": 6.2,
-       "REB": 4.0,
-       "AST": 3.8
-      },
-      "season": {
-       "MIN": 25.7,
-       "PTS": 4.0,
-       "REB": 4.5,
-       "AST": 5.8
-      },
-      "games": [
-       {
-        "date": "2026-12-01",
-        "opp": "UTA",
-        "home": true,
-        "min": 24,
-        "pts": 7,
-        "reb": 0,
-        "ast": 1
-       },
-       {
-        "date": "2026-11-29",
-        "opp": "LAC",
-        "home": true,
-        "min": 26,
-        "pts": 6,
-        "reb": 5,
-        "ast": 2
-       },
-       {
-        "date": "2026-11-27",
-        "opp": "POR",
-        "home": false,
-        "min": 27,
-        "pts": 3,
-        "reb": 5,
-        "ast": 2
-       },
-       {
-        "date": "2026-11-25",
-        "opp": "SAC",
-        "home": true,
-        "min": 26,
-        "pts": 6,
-        "reb": 4,
-        "ast": 11
-       },
-       {
-        "date": "2026-11-22",
-        "opp": "BOS",
-        "home": true,
-        "min": 27,
-        "pts": 9,
-        "reb": 6,
-        "ast": 3
-       }
-      ]
-     },
-     {
-      "player": "Charles Bassey",
-      "id": 1629646,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 23.2,
-       "PTS": 11.8,
-       "REB": 7.8,
-       "AST": 1.8
-      },
-      "season": {
-       "MIN": 17.1,
-       "PTS": 9.3,
-       "REB": 6.4,
-       "AST": 0.9
-      },
-      "games": [
-       {
-        "date": "2026-12-01",
-        "opp": "UTA",
-        "home": true,
-        "min": 22,
-        "pts": 7,
-        "reb": 6,
-        "ast": 3
-       },
-       {
-        "date": "2026-11-29",
-        "opp": "LAC",
-        "home": true,
-        "min": 23,
-        "pts": 17,
-        "reb": 12,
-        "ast": 0
-       },
-       {
-        "date": "2026-11-27",
-        "opp": "POR",
-        "home": false,
-        "min": 23,
-        "pts": 12,
-        "reb": 5,
-        "ast": 2
-       },
-       {
-        "date": "2026-11-25",
-        "opp": "SAC",
-        "home": true,
-        "min": 22,
-        "pts": 10,
-        "reb": 7,
-        "ast": 1
-       },
-       {
-        "date": "2026-11-22",
-        "opp": "BOS",
-        "home": true,
-        "min": 26,
-        "pts": 13,
-        "reb": 9,
-        "ast": 3
-       }
-      ]
-     },
-     {
-      "player": "Will Richard",
-      "id": 1642954,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 15.4,
-       "PTS": 2.2,
-       "REB": 2.4,
-       "AST": 1.6
-      },
-      "season": {
-       "MIN": 18.7,
-       "PTS": 6.2,
-       "REB": 2.3,
-       "AST": 1.1
-      },
-      "games": [
-       {
-        "date": "2026-12-01",
-        "opp": "UTA",
-        "home": true,
-        "min": 12,
-        "pts": 0,
-        "reb": 4,
-        "ast": 2
-       },
-       {
-        "date": "2026-11-29",
-        "opp": "LAC",
-        "home": true,
-        "min": 9,
-        "pts": 3,
-        "reb": 2,
-        "ast": 1
-       },
-       {
-        "date": "2026-11-27",
-        "opp": "POR",
-        "home": false,
-        "min": 22,
-        "pts": 2,
-        "reb": 2,
-        "ast": 2
-       },
-       {
-        "date": "2026-11-25",
-        "opp": "SAC",
-        "home": true,
-        "min": 17,
-        "pts": 3,
-        "reb": 2,
-        "ast": 1
-       },
-       {
-        "date": "2026-11-22",
-        "opp": "BOS",
-        "home": true,
-        "min": 17,
-        "pts": 3,
-        "reb": 2,
-        "ast": 2
-       }
-      ]
-     },
-     {
-      "player": "Gui Santos",
-      "id": 1630611,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 19.4,
-       "PTS": 10.6,
+       "PTS": 14.6,
        "REB": 3.0,
-       "AST": 1.8
+       "AST": 3.6
       },
       "season": {
-       "MIN": 19.1,
-       "PTS": 7.5,
-       "REB": 3.9,
-       "AST": 1.7
+       "MIN": 29.2,
+       "PTS": 21.9,
+       "REB": 3.4,
+       "AST": 4.8
       },
       "games": [
        {
-        "date": "2026-12-01",
-        "opp": "UTA",
-        "home": true,
-        "min": 25,
-        "pts": 9,
-        "reb": 5,
+        "date": "2026-12-05",
+        "opp": "POR",
+        "home": false,
+        "min": 27,
+        "pts": 15,
+        "reb": 3,
         "ast": 3
+       },
+       {
+        "date": "2026-12-02",
+        "opp": "DET",
+        "home": false,
+        "min": 28,
+        "pts": 17,
+        "reb": 4,
+        "ast": 4
+       },
+       {
+        "date": "2026-12-01",
+        "opp": "PHI",
+        "home": false,
+        "min": 27,
+        "pts": 12,
+        "reb": 4,
+        "ast": 4
        },
        {
         "date": "2026-11-29",
-        "opp": "LAC",
-        "home": true,
-        "min": 17,
-        "pts": 4,
-        "reb": 0,
-        "ast": 2
-       },
-       {
-        "date": "2026-11-27",
-        "opp": "POR",
-        "home": false,
-        "min": 8,
-        "pts": 5,
-        "reb": 2,
-        "ast": 0
-       },
-       {
-        "date": "2026-11-25",
-        "opp": "SAC",
-        "home": true,
-        "min": 24,
-        "pts": 22,
-        "reb": 3,
-        "ast": 1
-       },
-       {
-        "date": "2026-11-22",
-        "opp": "BOS",
-        "home": true,
-        "min": 23,
-        "pts": 13,
-        "reb": 5,
-        "ast": 3
-       }
-      ]
-     }
-    ],
-    "NOP": [
-     {
-      "player": "Saddiq Bey",
-      "id": 1630180,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 31.4,
-       "PTS": 13.4,
-       "REB": 4.8,
-       "AST": 2.8
-      },
-      "season": {
-       "MIN": 30.4,
-       "PTS": 15.4,
-       "REB": 4.6,
-       "AST": 2.6
-      },
-      "games": [
-       {
-        "date": "2026-12-02",
         "opp": "LAL",
         "home": true,
-        "min": 32,
-        "pts": 20,
-        "reb": 4,
-        "ast": 3
-       },
-       {
-        "date": "2026-11-30",
-        "opp": "SAC",
-        "home": false,
-        "min": 29,
-        "pts": 12,
+        "min": 27,
+        "pts": 11,
         "reb": 3,
-        "ast": 0
-       },
-       {
-        "date": "2026-11-29",
-        "opp": "POR",
-        "home": false,
-        "min": 31,
-        "pts": 6,
-        "reb": 7,
-        "ast": 5
+        "ast": 4
        },
        {
         "date": "2026-11-27",
-        "opp": "LAC",
+        "opp": "MIN",
         "home": false,
-        "min": 25,
-        "pts": 8,
-        "reb": 6,
-        "ast": 3
-       },
-       {
-        "date": "2026-11-23",
-        "opp": "PHX",
-        "home": true,
-        "min": 40,
-        "pts": 21,
-        "reb": 4,
+        "min": 27,
+        "pts": 18,
+        "reb": 1,
         "ast": 3
        }
       ]
      },
      {
-      "player": "Jeremiah Fears",
-      "id": 1642847,
+      "player": "Cam Spencer",
+      "id": 1642285,
       "status": null,
       "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
+       "PTS": 14.5,
+       "REB": 3.5,
+       "AST": 5.5
       },
       "avg5": {
-       "MIN": 35.2,
-       "PTS": 14.0,
-       "REB": 4.0,
-       "AST": 7.2
+       "MIN": 28.2,
+       "PTS": 15.4,
+       "REB": 4.4,
+       "AST": 5.8
       },
       "season": {
-       "MIN": 31.3,
-       "PTS": 16.1,
-       "REB": 4.7,
+       "MIN": 24.0,
+       "PTS": 12.8,
+       "REB": 3.2,
        "AST": 5.7
       },
       "games": [
        {
-        "date": "2026-12-02",
-        "opp": "LAL",
-        "home": true,
-        "min": 34,
-        "pts": 20,
-        "reb": 7,
-        "ast": 10
-       },
-       {
-        "date": "2026-11-30",
-        "opp": "SAC",
-        "home": false,
-        "min": 37,
-        "pts": 21,
-        "reb": 3,
-        "ast": 6
-       },
-       {
-        "date": "2026-11-29",
-        "opp": "POR",
-        "home": false,
-        "min": 37,
-        "pts": 11,
-        "reb": 2,
-        "ast": 5
-       },
-       {
-        "date": "2026-11-27",
-        "opp": "LAC",
-        "home": false,
-        "min": 28,
-        "pts": 11,
-        "reb": 1,
-        "ast": 4
-       },
-       {
-        "date": "2026-11-23",
-        "opp": "PHX",
-        "home": true,
-        "min": 40,
-        "pts": 7,
-        "reb": 7,
-        "ast": 11
-       }
-      ]
-     },
-     {
-      "player": "Trey Murphy III",
-      "id": 1630530,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 33.6,
-       "PTS": 20.4,
-       "REB": 5.2,
-       "AST": 1.8
-      },
-      "season": {
-       "MIN": 33.1,
-       "PTS": 17.3,
-       "REB": 4.9,
-       "AST": 2.9
-      },
-      "games": [
-       {
-        "date": "2026-12-02",
-        "opp": "LAL",
-        "home": true,
-        "min": 35,
-        "pts": 21,
-        "reb": 6,
-        "ast": 3
-       },
-       {
-        "date": "2026-11-29",
-        "opp": "POR",
-        "home": false,
-        "min": 35,
-        "pts": 30,
-        "reb": 5,
-        "ast": 3
-       },
-       {
-        "date": "2026-11-27",
-        "opp": "LAC",
-        "home": false,
-        "min": 34,
-        "pts": 25,
-        "reb": 2,
-        "ast": 0
-       },
-       {
-        "date": "2026-11-23",
-        "opp": "PHX",
-        "home": true,
-        "min": 35,
-        "pts": 9,
-        "reb": 9,
-        "ast": 2
-       },
-       {
-        "date": "2026-11-20",
-        "opp": "OKC",
-        "home": false,
-        "min": 29,
-        "pts": 17,
-        "reb": 4,
-        "ast": 1
-       }
-      ]
-     },
-     {
-      "player": "Zion Williamson",
-      "id": 1629627,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 36.2,
-       "PTS": 24.8,
-       "REB": 6.8,
-       "AST": 4.4
-      },
-      "season": {
-       "MIN": 33.1,
-       "PTS": 22.4,
-       "REB": 5.8,
-       "AST": 3.0
-      },
-      "games": [
-       {
-        "date": "2026-12-02",
-        "opp": "LAL",
-        "home": true,
-        "min": 35,
-        "pts": 18,
-        "reb": 5,
-        "ast": 5
-       },
-       {
-        "date": "2026-11-30",
-        "opp": "SAC",
-        "home": false,
-        "min": 38,
-        "pts": 34,
-        "reb": 12,
-        "ast": 5
-       },
-       {
-        "date": "2026-11-27",
-        "opp": "LAC",
-        "home": false,
-        "min": 31,
-        "pts": 25,
-        "reb": 7,
-        "ast": 5
-       },
-       {
-        "date": "2026-11-23",
-        "opp": "PHX",
-        "home": true,
-        "min": 40,
-        "pts": 25,
-        "reb": 4,
-        "ast": 0
-       },
-       {
-        "date": "2026-11-20",
-        "opp": "OKC",
-        "home": false,
-        "min": 37,
-        "pts": 22,
-        "reb": 6,
-        "ast": 7
-       }
-      ]
-     },
-     {
-      "player": "Herbert Jones",
-      "id": 1630529,
-      "status": null,
-      "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
-      },
-      "avg5": {
-       "MIN": 29.0,
-       "PTS": 6.4,
-       "REB": 4.0,
-       "AST": 2.8
-      },
-      "season": {
-       "MIN": 25.5,
-       "PTS": 6.4,
-       "REB": 3.0,
-       "AST": 1.8
-      },
-      "games": [
-       {
-        "date": "2026-11-29",
+        "date": "2026-12-05",
         "opp": "POR",
         "home": false,
         "min": 32,
-        "pts": 2,
+        "pts": 24,
         "reb": 5,
-        "ast": 2
+        "ast": 7
+       },
+       {
+        "date": "2026-12-02",
+        "opp": "DET",
+        "home": false,
+        "min": 28,
+        "pts": 10,
+        "reb": 7,
+        "ast": 5
+       },
+       {
+        "date": "2026-12-01",
+        "opp": "PHI",
+        "home": false,
+        "min": 27,
+        "pts": 21,
+        "reb": 0,
+        "ast": 7
+       },
+       {
+        "date": "2026-11-29",
+        "opp": "LAL",
+        "home": true,
+        "min": 26,
+        "pts": 6,
+        "reb": 4,
+        "ast": 6
        },
        {
         "date": "2026-11-27",
-        "opp": "LAC",
+        "opp": "MIN",
         "home": false,
-        "min": 34,
-        "pts": 7,
+        "min": 28,
+        "pts": 16,
         "reb": 6,
-        "ast": 3
-       },
-       {
-        "date": "2026-11-23",
-        "opp": "PHX",
-        "home": true,
-        "min": 21,
-        "pts": 7,
-        "reb": 3,
         "ast": 4
-       },
-       {
-        "date": "2026-11-21",
-        "opp": "SAS",
-        "home": false,
-        "min": 25,
-        "pts": 2,
-        "reb": 4,
-        "ast": 2
-       },
-       {
-        "date": "2026-11-20",
-        "opp": "OKC",
-        "home": false,
-        "min": 33,
-        "pts": 14,
-        "reb": 2,
-        "ast": 3
        }
       ]
      },
      {
-      "player": "Jordan Poole",
-      "id": 1629673,
+      "player": "Jaylen Wells",
+      "id": 1642377,
       "status": null,
       "lines": {
-       "PTS": null,
-       "REB": null,
-       "AST": null
+       "PTS": 9.5,
+       "REB": 3.5,
+       "AST": 1.5
       },
       "avg5": {
-       "MIN": 22.4,
-       "PTS": 16.6,
-       "REB": 1.6,
-       "AST": 2.0
+       "MIN": 25.6,
+       "PTS": 9.4,
+       "REB": 4.0,
+       "AST": 1.2
       },
       "season": {
-       "MIN": 22.4,
-       "PTS": 12.9,
-       "REB": 1.7,
-       "AST": 2.8
+       "MIN": 26.2,
+       "PTS": 11.0,
+       "REB": 3.4,
+       "AST": 1.2
       },
       "games": [
        {
+        "date": "2026-12-05",
+        "opp": "POR",
+        "home": false,
+        "min": 26,
+        "pts": 9,
+        "reb": 6,
+        "ast": 1
+       },
+       {
         "date": "2026-12-02",
-        "opp": "LAL",
-        "home": true,
-        "min": 19,
-        "pts": 6,
-        "reb": 0,
+        "opp": "DET",
+        "home": false,
+        "min": 23,
+        "pts": 10,
+        "reb": 3,
         "ast": 2
        },
        {
-        "date": "2026-11-30",
-        "opp": "SAC",
+        "date": "2026-12-01",
+        "opp": "PHI",
         "home": false,
-        "min": 19,
+        "min": 27,
+        "pts": 5,
+        "reb": 4,
+        "ast": 0
+       },
+       {
+        "date": "2026-11-29",
+        "opp": "LAL",
+        "home": true,
+        "min": 27,
+        "pts": 13,
+        "reb": 4,
+        "ast": 1
+       },
+       {
+        "date": "2026-11-27",
+        "opp": "MIN",
+        "home": false,
+        "min": 25,
         "pts": 10,
-        "reb": 2,
+        "reb": 3,
+        "ast": 2
+       }
+      ]
+     },
+     {
+      "player": "Kris Murray",
+      "id": 1631200,
+      "status": null,
+      "lines": {
+       "PTS": 9.5,
+       "REB": 3.5,
+       "AST": 1.5
+      },
+      "avg5": {
+       "MIN": 29.8,
+       "PTS": 8.0,
+       "REB": 5.6,
+       "AST": 2.4
+      },
+      "season": {
+       "MIN": 17.3,
+       "PTS": 4.0,
+       "REB": 2.6,
+       "AST": 1.2
+      },
+      "games": [
+       {
+        "date": "2026-12-05",
+        "opp": "POR",
+        "home": false,
+        "min": 27,
+        "pts": 9,
+        "reb": 7,
+        "ast": 4
+       },
+       {
+        "date": "2026-12-02",
+        "opp": "DET",
+        "home": false,
+        "min": 30,
+        "pts": 3,
+        "reb": 7,
+        "ast": 0
+       },
+       {
+        "date": "2026-12-01",
+        "opp": "PHI",
+        "home": false,
+        "min": 30,
+        "pts": 7,
+        "reb": 7,
         "ast": 3
        },
        {
         "date": "2026-11-29",
+        "opp": "LAL",
+        "home": true,
+        "min": 33,
+        "pts": 15,
+        "reb": 1,
+        "ast": 3
+       },
+       {
+        "date": "2026-11-27",
+        "opp": "MIN",
+        "home": false,
+        "min": 29,
+        "pts": 6,
+        "reb": 6,
+        "ast": 2
+       }
+      ]
+     },
+     {
+      "player": "Taylor Hendricks",
+      "id": 1641707,
+      "status": null,
+      "lines": {
+       "PTS": 9.5,
+       "REB": 3.5,
+       "AST": 3.5
+      },
+      "avg5": {
+       "MIN": 21.2,
+       "PTS": 10.8,
+       "REB": 4.2,
+       "AST": 0.4
+      },
+      "season": {
+       "MIN": 17.6,
+       "PTS": 8.6,
+       "REB": 3.6,
+       "AST": 0.8
+      },
+      "games": [
+       {
+        "date": "2026-12-05",
         "opp": "POR",
         "home": false,
-        "min": 24,
-        "pts": 23,
-        "reb": 1,
+        "min": 18,
+        "pts": 8,
+        "reb": 5,
+        "ast": 0
+       },
+       {
+        "date": "2026-12-02",
+        "opp": "DET",
+        "home": false,
+        "min": 22,
+        "pts": 12,
+        "reb": 4,
+        "ast": 0
+       },
+       {
+        "date": "2026-12-01",
+        "opp": "PHI",
+        "home": false,
+        "min": 23,
+        "pts": 13,
+        "reb": 6,
+        "ast": 2
+       },
+       {
+        "date": "2026-11-29",
+        "opp": "LAL",
+        "home": true,
+        "min": 23,
+        "pts": 14,
+        "reb": 3,
         "ast": 0
        },
        {
         "date": "2026-11-27",
-        "opp": "LAC",
+        "opp": "MIN",
         "home": false,
-        "min": 23,
-        "pts": 16,
-        "reb": 5,
-        "ast": 2
-       },
-       {
-        "date": "2026-11-23",
-        "opp": "PHX",
-        "home": true,
-        "min": 27,
-        "pts": 28,
-        "reb": 0,
-        "ast": 3
+        "min": 20,
+        "pts": 7,
+        "reb": 3,
+        "ast": 0
        }
       ]
      },
      {
-      "player": "Derik Queen",
-      "id": 1642852,
+      "player": "Zach Edey",
+      "id": 1641744,
       "status": null,
       "lines": {
-       "PTS": null,
-       "REB": null,
+       "PTS": 9.5,
+       "REB": 7.5,
        "AST": null
       },
       "avg5": {
-       "MIN": 21.4,
-       "PTS": 12.6,
-       "REB": 8.6,
-       "AST": 1.8
+       "MIN": 17.6,
+       "PTS": 7.4,
+       "REB": 6.6,
+       "AST": 0.8
       },
       "season": {
-       "MIN": 22.0,
-       "PTS": 12.2,
-       "REB": 7.3,
-       "AST": 2.0
+       "MIN": 20.1,
+       "PTS": 8.6,
+       "REB": 6.9,
+       "AST": 0.8
       },
       "games": [
        {
-        "date": "2026-12-02",
-        "opp": "LAL",
-        "home": true,
-        "min": 20,
-        "pts": 12,
-        "reb": 10,
-        "ast": 1
-       },
-       {
-        "date": "2026-11-30",
-        "opp": "SAC",
-        "home": false,
-        "min": 19,
-        "pts": 7,
-        "reb": 4,
-        "ast": 3
-       },
-       {
-        "date": "2026-11-29",
+        "date": "2026-12-05",
         "opp": "POR",
         "home": false,
-        "min": 31,
-        "pts": 22,
-        "reb": 12,
+        "min": 22,
+        "pts": 9,
+        "reb": 7,
         "ast": 1
+       },
+       {
+        "date": "2026-12-02",
+        "opp": "DET",
+        "home": false,
+        "min": 22,
+        "pts": 8,
+        "reb": 5,
+        "ast": 0
        },
        {
         "date": "2026-11-27",
-        "opp": "LAC",
+        "opp": "MIN",
         "home": false,
-        "min": 16,
-        "pts": 11,
-        "reb": 8,
+        "min": 12,
+        "pts": 5,
+        "reb": 6,
+        "ast": 0
+       },
+       {
+        "date": "2026-11-25",
+        "opp": "LAC",
+        "home": true,
+        "min": 9,
+        "pts": 7,
+        "reb": 4,
         "ast": 2
        },
        {
         "date": "2026-11-23",
-        "opp": "PHX",
-        "home": true,
-        "min": 21,
-        "pts": 11,
-        "reb": 9,
-        "ast": 2
+        "opp": "CHA",
+        "home": false,
+        "min": 23,
+        "pts": 8,
+        "reb": 11,
+        "ast": 1
        }
       ]
      }
