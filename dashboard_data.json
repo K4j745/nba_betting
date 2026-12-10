@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10T09:52:40.125058",
+  "generated_at": "2026-12-10T23:39:32.328512",
   "game_date": "2026-12-10",
   "today_coupon": null,
-  "no_games_reason": "nba_data_stale",
-  "status_message": "Logi NBA są nieaktualne (laptop nie zsynchronizował danych) — kursy zapisane, kupon pominięty.",
+  "no_games_reason": "no_props_today",
+  "status_message": "Brak meczów / propsów na dziś (API nie zwróciło zakładów na punkty zawodników).",
   "kpi": {
     "win_rate": 0.3393,
     "roi_30d": -0.3552,
