@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-13T09:13:47.824080",
+  "generated_at": "2026-12-13T22:25:07.334861",
   "game_date": "2026-12-13",
   "today_coupon": null,
-  "no_games_reason": "nba_data_stale",
-  "status_message": "Logi NBA są nieaktualne (laptop nie zsynchronizował danych) — kursy zapisane, kupon pominięty.",
+  "no_games_reason": "no_props_today",
+  "status_message": "Brak meczów / propsów na dziś (API nie zwróciło zakładów na punkty zawodników).",
   "kpi": {
-    "win_rate": 0.3393,
-    "roi_30d": -0.3015,
-    "pnl_total": -215.6,
-    "total_picks": 56,
-    "total_wins": 19
+    "win_rate": 0.3906,
+    "roi_30d": -0.1406,
+    "pnl_total": -185.0,
+    "total_picks": 64,
+    "total_wins": 25
   },
   "bankroll_curve": [
     {
@@ -235,27 +235,163 @@
     {
       "date": "2026-12-06",
       "cumulative_pnl": -215.6
+    },
+    {
+      "date": "2026-12-12",
+      "cumulative_pnl": -206.8
+    },
+    {
+      "date": "2026-12-12",
+      "cumulative_pnl": -198.5
+    },
+    {
+      "date": "2026-12-12",
+      "cumulative_pnl": -190.5
+    },
+    {
+      "date": "2026-12-12",
+      "cumulative_pnl": -182.6
+    },
+    {
+      "date": "2026-12-12",
+      "cumulative_pnl": -173.9
+    },
+    {
+      "date": "2026-12-12",
+      "cumulative_pnl": -183.9
+    },
+    {
+      "date": "2026-12-12",
+      "cumulative_pnl": -193.9
+    },
+    {
+      "date": "2026-12-12",
+      "cumulative_pnl": -185.0
     }
   ],
   "win_rate_by_team": [],
   "calibration": {
     "prob_pred": [
-      0.235,
-      0.336,
-      0.371,
-      0.633,
-      0.701
+      0.24,
+      0.332,
+      0.361,
+      0.557,
+      0.691
     ],
     "prob_true": [
+      0.615,
+      0.462,
       0.667,
-      0.636,
-      0.636,
-      0.25,
-      0.4
+      0.231,
+      0.462
     ],
-    "n_samples": 56
+    "n_samples": 64
   },
   "bet_history": [
+    {
+      "date": "2026-12-12",
+      "player": "Peyton Watson",
+      "game": "Golden State Warriors @ Cleveland Cavaliers",
+      "bet": "under",
+      "line": 11.5,
+      "odds": 1.89,
+      "p_over": 0.438,
+      "confidence": 56,
+      "actual_pts": 7.0,
+      "result": "WIN",
+      "profit": 8.9
+    },
+    {
+      "date": "2026-12-12",
+      "player": "OG Anunoby",
+      "game": "New York Knicks @ Miami Heat",
+      "bet": "under",
+      "line": 16.5,
+      "odds": 1.79,
+      "p_over": 0.364,
+      "confidence": 64,
+      "actual_pts": 21.0,
+      "result": "LOSS",
+      "profit": -10.0
+    },
+    {
+      "date": "2026-12-12",
+      "player": "Scoot Henderson",
+      "game": "Atlanta Hawks @ Portland Trail Blazers",
+      "bet": "under",
+      "line": 14.5,
+      "odds": 1.85,
+      "p_over": 0.362,
+      "confidence": 64,
+      "actual_pts": 19.0,
+      "result": "LOSS",
+      "profit": -10.0
+    },
+    {
+      "date": "2026-12-12",
+      "player": "Coby White",
+      "game": "Charlotte Hornets @ Washington Wizards",
+      "bet": "under",
+      "line": 20.5,
+      "odds": 1.87,
+      "p_over": 0.356,
+      "confidence": 64,
+      "actual_pts": 16.0,
+      "result": "WIN",
+      "profit": 8.7
+    },
+    {
+      "date": "2026-12-12",
+      "player": "Ousmane Dieng",
+      "game": "Milwaukee Bucks @ Memphis Grizzlies",
+      "bet": "under",
+      "line": 8.5,
+      "odds": 1.79,
+      "p_over": 0.324,
+      "confidence": 68,
+      "actual_pts": 2.0,
+      "result": "WIN",
+      "profit": 7.9
+    },
+    {
+      "date": "2026-12-12",
+      "player": "Nikola Jokić",
+      "game": "Denver Nuggets @ Utah Jazz",
+      "bet": "under",
+      "line": 25.5,
+      "odds": 1.8,
+      "p_over": 0.325,
+      "confidence": 68,
+      "actual_pts": 19.0,
+      "result": "WIN",
+      "profit": 8.0
+    },
+    {
+      "date": "2026-12-12",
+      "player": "Goga Bitadze",
+      "game": "Orlando Magic @ Philadelphia 76ers",
+      "bet": "under",
+      "line": 7.5,
+      "odds": 1.83,
+      "p_over": 0.321,
+      "confidence": 68,
+      "actual_pts": 6.0,
+      "result": "WIN",
+      "profit": 8.3
+    },
+    {
+      "date": "2026-12-12",
+      "player": "Jaden McDaniels",
+      "game": "Minnesota Timberwolves @ Phoenix Suns",
+      "bet": "under",
+      "line": 17.5,
+      "odds": 1.88,
+      "p_over": 0.293,
+      "confidence": 71,
+      "actual_pts": 11.0,
+      "result": "WIN",
+      "profit": 8.8
+    },
     {
       "date": "2026-12-06",
       "player": "Bones Hyland",
@@ -1474,9 +1610,9 @@
           ],
           "reasoning": "model 5.0 zb. vs linia 5.5 (kalshi), ewm 5.2, min 31.5, opp_reb_allowed 43.2, EV +11.4%",
           "date": "2026-12-12",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 3.0,
+          "result": "WIN",
+          "profit": 0.786
         },
         {
           "game": "Charlotte Hornets @ Washington Wizards",
@@ -1498,9 +1634,9 @@
           ],
           "reasoning": "model 3.3 zb. vs linia 3.5 (kalshi), ewm 3.0, min 28.1, opp_reb_allowed 45.8, EV +14.4%",
           "date": "2026-12-12",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 2.0,
+          "result": "WIN",
+          "profit": 0.923
         },
         {
           "game": "New York Knicks @ Miami Heat",
@@ -1522,9 +1658,9 @@
           ],
           "reasoning": "model 2.1 zb. vs linia 1.5 (kalshi), ewm 2.3, min 24.9, opp_reb_allowed 43.0, EV +14.7%",
           "date": "2026-12-12",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 1.0,
+          "result": "WIN",
+          "profit": 1.564
         },
         {
           "game": "Golden State Warriors @ Cleveland Cavaliers",
@@ -1546,9 +1682,9 @@
           ],
           "reasoning": "model 4.0 zb. vs linia 3.5 (kalshi), ewm 4.3, min 27.3, opp_reb_allowed 42.9, EV +19.1%",
           "date": "2026-12-12",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 4.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Atlanta Hawks @ Portland Trail Blazers",
@@ -1570,9 +1706,9 @@
           ],
           "reasoning": "model 3.0 zb. vs linia 3.5 (kalshi), ewm 3.3, min 15.5, opp_reb_allowed 43.4, EV +20.2%",
           "date": "2026-12-12",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 8.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Minnesota Timberwolves @ Phoenix Suns",
@@ -1618,9 +1754,9 @@
           ],
           "reasoning": "model 6.3 zb. vs linia 5.5 (kalshi), ewm 6.2, min 25.2, opp_reb_allowed 42.3, EV +25.6%",
           "date": "2026-12-12",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 1.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Orlando Magic @ Philadelphia 76ers",
@@ -1642,9 +1778,9 @@
           ],
           "reasoning": "model 3.7 zb. vs linia 5.5 (kalshi), ewm 4.7, min 18.2, opp_reb_allowed 39.4, EV +38.1%",
           "date": "2026-12-12",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 2.0,
+          "result": "WIN",
+          "profit": 0.724
         },
         {
           "game": "Boston Celtics @ Atlanta Hawks",
@@ -3856,10 +3992,10 @@
         }
       ],
       "kpi": {
-        "picks": 104,
-        "wins": 45,
-        "pnl": -13.89,
-        "roi": -0.1336
+        "picks": 111,
+        "wins": 49,
+        "pnl": -12.9,
+        "roi": -0.1162
       }
     },
     "AST": {
@@ -3999,9 +4135,9 @@
           ],
           "reasoning": "model 6.5 as. vs linia 7.5 (kalshi), ewm 6.7, min 36.3, opp_ast_allowed 29.1, EV +11.9%",
           "date": "2026-12-12",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 8.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "New York Knicks @ Miami Heat",
@@ -4023,9 +4159,9 @@
           ],
           "reasoning": "model 4.7 as. vs linia 3.5 (kalshi), ewm 4.7, min 34.4, opp_ast_allowed 26.8, EV +12.7%",
           "date": "2026-12-12",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 1.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Golden State Warriors @ Cleveland Cavaliers",
@@ -4047,9 +4183,9 @@
           ],
           "reasoning": "model 3.8 as. vs linia 5.5 (kalshi), ewm 4.0, min 27.2, opp_ast_allowed 29.5, EV +15.8%",
           "date": "2026-12-12",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 2.0,
+          "result": "WIN",
+          "profit": 0.449
         },
         {
           "game": "Charlotte Hornets @ Washington Wizards",
@@ -4071,9 +4207,9 @@
           ],
           "reasoning": "model 3.3 as. vs linia 1.5 (kalshi), ewm 3.6, min 26.6, opp_ast_allowed 30.5, EV +16.3%",
           "date": "2026-12-12",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 2.0,
+          "result": "WIN",
+          "profit": 0.408
         },
         {
           "game": "Atlanta Hawks @ Portland Trail Blazers",
@@ -4095,9 +4231,9 @@
           ],
           "reasoning": "model 4.6 as. vs linia 5.5 (kalshi), ewm 5.4, min 34.9, opp_ast_allowed 21.9, EV +36.1%",
           "date": "2026-12-12",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 3.0,
+          "result": "WIN",
+          "profit": 1.0
         },
         {
           "game": "Milwaukee Bucks @ Memphis Grizzlies",
@@ -4119,9 +4255,9 @@
           ],
           "reasoning": "model 6.2 as. vs linia 7.5 (kalshi), ewm 6.0, min 28.0, opp_ast_allowed 28.0, EV +40.1%",
           "date": "2026-12-12",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 8.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Minnesota Timberwolves @ Phoenix Suns",
@@ -4143,9 +4279,9 @@
           ],
           "reasoning": "model 3.1 as. vs linia 3.5 (kalshi), ewm 3.5, min 21.6, opp_ast_allowed 26.2, EV +47.0%",
           "date": "2026-12-12",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 6.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Orlando Magic @ Philadelphia 76ers",
@@ -4167,9 +4303,9 @@
           ],
           "reasoning": "model 4.9 as. vs linia 3.5 (kalshi), ewm 4.8, min 31.3, opp_ast_allowed 28.5, EV +49.4%",
           "date": "2026-12-12",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 6.0,
+          "result": "WIN",
+          "profit": 1.174
         },
         {
           "game": "San Antonio Spurs @ Memphis Grizzlies",
@@ -6381,10 +6517,10 @@
         }
       ],
       "kpi": {
-        "picks": 100,
-        "wins": 58,
-        "pnl": 14.28,
-        "roi": 0.1428
+        "picks": 108,
+        "wins": 62,
+        "pnl": 13.31,
+        "roi": 0.1232
       }
     },
     "FG3M": {
@@ -6524,9 +6660,9 @@
           ],
           "reasoning": "model 2.0 3pt vs linia 1.5 (kalshi), ewm 2.1, min 28.6, opp_fg3a_allowed 37.5, EV +6.3%",
           "date": "2026-12-12",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 2.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Charlotte Hornets @ Washington Wizards",
@@ -6548,9 +6684,9 @@
           ],
           "reasoning": "model 1.0 3pt vs linia 0.5 (kalshi), ewm 1.1, min 23.2, opp_fg3a_allowed 37.4, EV +12.9%",
           "date": "2026-12-12",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 1.0,
+          "result": "WIN",
+          "profit": 0.786
         },
         {
           "game": "Orlando Magic @ Philadelphia 76ers",
@@ -6572,9 +6708,9 @@
           ],
           "reasoning": "model 1.5 3pt vs linia 0.5 (kalshi), ewm 1.1, min 31.3, opp_fg3a_allowed 37.5, EV +13.6%",
           "date": "2026-12-12",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 2.0,
+          "result": "WIN",
+          "profit": 0.493
         },
         {
           "game": "New York Knicks @ Miami Heat",
@@ -6596,9 +6732,9 @@
           ],
           "reasoning": "model 1.7 3pt vs linia 1.5 (kalshi), ewm 2.2, min 23.5, opp_fg3a_allowed 38.6, EV +15.9%",
           "date": "2026-12-12",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 4.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Atlanta Hawks @ Portland Trail Blazers",
@@ -6620,9 +6756,9 @@
           ],
           "reasoning": "model 0.6 3pt vs linia 0.5 (kalshi), ewm 0.4, min 25.2, opp_fg3a_allowed 33.7, EV +17.0%",
           "date": "2026-12-12",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 0.0,
+          "result": "WIN",
+          "profit": 1.0
         },
         {
           "game": "Minnesota Timberwolves @ Phoenix Suns",
@@ -6668,9 +6804,9 @@
           ],
           "reasoning": "model 3.6 3pt vs linia 4.5 (kalshi), ewm 4.9, min 27.2, opp_fg3a_allowed 39.3, EV +19.4%",
           "date": "2026-12-12",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 3.0,
+          "result": "WIN",
+          "profit": 0.724
         },
         {
           "game": "Milwaukee Bucks @ Memphis Grizzlies",
@@ -6692,9 +6828,9 @@
           ],
           "reasoning": "model 2.1 3pt vs linia 2.5 (kalshi), ewm 2.1, min 28.0, opp_fg3a_allowed 42.0, EV +21.1%",
           "date": "2026-12-12",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 5.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Boston Celtics @ Atlanta Hawks",
@@ -8018,10 +8154,10 @@
         }
       ],
       "kpi": {
-        "picks": 53,
-        "wins": 26,
-        "pnl": 0.2,
-        "roi": 0.0039
+        "picks": 60,
+        "wins": 30,
+        "pnl": 0.21,
+        "roi": 0.0035
       }
     }
   },
@@ -14096,9 +14232,9 @@
         "ev": 0.02,
         "reasoning": "model 1.1 3pt vs linia 1.5 (kalshi), pewność 70%, EV +2.0%",
         "date": "2026-12-12",
-        "actual": null,
-        "result": null,
-        "profit": null
+        "actual": 1.0,
+        "result": "WIN",
+        "profit": 0.449
       },
       {
         "game": "Atlanta Hawks @ Portland Trail Blazers",
@@ -14114,9 +14250,9 @@
         "ev": 0.0836,
         "reasoning": "model 2.6 as. vs linia 3.5 (kalshi), pewność 73%, EV +8.4%",
         "date": "2026-12-12",
-        "actual": null,
-        "result": null,
-        "profit": null
+        "actual": 2.0,
+        "result": "WIN",
+        "profit": 0.493
       },
       {
         "game": "New York Knicks @ Miami Heat",
@@ -14132,9 +14268,9 @@
         "ev": 0.0665,
         "reasoning": "model 2.9 zb. vs linia 1.5 (kalshi), pewność 74%, EV +6.6%",
         "date": "2026-12-12",
-        "actual": null,
-        "result": null,
-        "profit": null
+        "actual": 2.0,
+        "result": "WIN",
+        "profit": 0.449
       },
       {
         "game": "Minnesota Timberwolves @ Phoenix Suns",
@@ -14168,9 +14304,9 @@
         "ev": 0.1583,
         "reasoning": "model 3.8 as. vs linia 5.5 (kalshi), pewność 80%, EV +15.8%",
         "date": "2026-12-12",
-        "actual": null,
-        "result": null,
-        "profit": null
+        "actual": 2.0,
+        "result": "WIN",
+        "profit": 0.449
       },
       {
         "game": "Milwaukee Bucks @ Memphis Grizzlies",
@@ -14186,9 +14322,9 @@
         "ev": 0.1777,
         "reasoning": "model 3.8 as. vs linia 5.5 (kalshi), pewność 80%, EV +17.8%",
         "date": "2026-12-12",
-        "actual": null,
-        "result": null,
-        "profit": null
+        "actual": 2.0,
+        "result": "WIN",
+        "profit": 0.471
       },
       {
         "game": "Orlando Magic @ Philadelphia 76ers",
@@ -14204,9 +14340,9 @@
         "ev": 0.3809,
         "reasoning": "model 3.7 zb. vs linia 5.5 (kalshi), pewność 80%, EV +38.1%",
         "date": "2026-12-12",
-        "actual": null,
-        "result": null,
-        "profit": null
+        "actual": 2.0,
+        "result": "WIN",
+        "profit": 0.724
       },
       {
         "game": "Charlotte Hornets @ Washington Wizards",
@@ -14222,9 +14358,9 @@
         "ev": 0.163,
         "reasoning": "model 3.3 as. vs linia 1.5 (kalshi), pewność 83%, EV +16.3%",
         "date": "2026-12-12",
-        "actual": null,
-        "result": null,
-        "profit": null
+        "actual": 2.0,
+        "result": "WIN",
+        "profit": 0.408
       },
       {
         "game": "San Antonio Spurs @ Boston Celtics",
@@ -15922,13 +16058,21 @@
       }
     },
     "kpi": {
-      "picks": 138,
-      "wins": 74,
-      "pnl": -12.82,
-      "roi": -0.0929
+      "picks": 145,
+      "wins": 81,
+      "pnl": -9.38,
+      "roi": -0.0647
     }
   },
   "player_ids": {
+    "Peyton Watson": 1631212,
+    "OG Anunoby": 1628384,
+    "Scoot Henderson": 1630703,
+    "Coby White": 1629632,
+    "Ousmane Dieng": 1631172,
+    "Nikola Jokić": 203999,
+    "Goga Bitadze": 1629048,
+    "Jaden McDaniels": 1630183,
     "Bones Hyland": 1630538,
     "Kyrie Irving": 202681,
     "Dominick Barlow": 1631230,
@@ -15940,7 +16084,6 @@
     "Ajay Mitchell": 1642349,
     "Luguentz Dort": 1629652,
     "De'Anthony Melton": 1629001,
-    "Scoot Henderson": 1630703,
     "Fred VanVleet": 1627832,
     "Jared McCain": 1642272,
     "Isaiah Stewart": 1630191,
@@ -15973,8 +16116,6 @@
     "Ivica Zubac": 1627826,
     "Derrick White": 1628401,
     "Ace Bailey": 1642846,
-    "Coby White": 1629632,
-    "Peyton Watson": 1631212,
     "Terrence Shannon Jr": 1630545,
     "Kris Murray": 1631200,
     "Domantas Sabonis": 1627734,
@@ -15984,7 +16125,6 @@
     "Donovan Clingan": 1642270,
     "Jarrett Allen": 1628386,
     "Hugo González": 1642864,
-    "Goga Bitadze": 1629048,
     "Walker Kessler": 1631117,
     "Isaiah Hartenstein": 1628392,
     "Maxime Raynaud": 1642875,
@@ -16046,7 +16186,6 @@
     "Ryan Rollins": 1631157,
     "Rudy Gobert": 203497,
     "Herbert Jones": 1630529,
-    "Nikola Jokić": 203999,
     "Andrew Nembhard": 1629614,
     "Trae Young": 1629027,
     "Julian Champagnie": 1630577,
@@ -16055,7 +16194,6 @@
     "Josh Hart": 1628404,
     "Alperen Sengun": 1630578,
     "Julius Randle": 203944,
-    "OG Anunoby": 1628384,
     "Jaime Jaquez Jr.": 1631170,
     "Jake LaRavia": 1631222,
     "Gui Santos": 1630611,
@@ -16104,7 +16242,6 @@
     "Collin Sexton": 1629012,
     "Zion Williamson": 1629627,
     "Tre Jones": 1630200,
-    "Jaden McDaniels": 1630183,
     "Jayson Tatum": 1628369,
     "Sam Hauser": 1630573,
     "Noah Clowney": 1641730,
