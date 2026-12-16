@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T15:36:15.833978",
+  "generated_at": "2026-12-16T02:43:20.863526",
   "game_date": "2026-12-15",
   "today_coupon": {
     "date": "2026-12-15",
@@ -1764,9 +1764,9 @@
           ],
           "reasoning": "model 3.3 zb. vs linia 3.5 (kalshi), ewm 2.3, min 30.6, opp_reb_allowed 46.1, EV +10.5%",
           "date": "2026-12-14",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 8.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Washington Wizards @ Boston Celtics",
@@ -1788,9 +1788,9 @@
           ],
           "reasoning": "model 7.9 zb. vs linia 7.5 (kalshi), ewm 8.8, min 35.8, opp_reb_allowed 43.1, EV +15.0%",
           "date": "2026-12-14",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 4.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Minnesota Timberwolves @ Utah Jazz",
@@ -1812,9 +1812,9 @@
           ],
           "reasoning": "model 5.3 zb. vs linia 5.5 (kalshi), ewm 5.6, min 33.7, opp_reb_allowed 41.2, EV +15.4%",
           "date": "2026-12-14",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 3.0,
+          "result": "WIN",
+          "profit": 1.0
         },
         {
           "game": "Atlanta Hawks @ Phoenix Suns",
@@ -1836,9 +1836,9 @@
           ],
           "reasoning": "model 3.6 zb. vs linia 3.5 (kalshi), ewm 3.5, min 26.9, opp_reb_allowed 43.1, EV +19.3%",
           "date": "2026-12-14",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 1.0,
+          "result": "WIN",
+          "profit": 1.273
         },
         {
           "game": "Miami Heat @ Chicago Bulls",
@@ -1860,9 +1860,9 @@
           ],
           "reasoning": "model 4.8 zb. vs linia 5.5 (kalshi), ewm 4.7, min 29.8, opp_reb_allowed 42.7, EV +22.1%",
           "date": "2026-12-14",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 5.0,
+          "result": "WIN",
+          "profit": 0.887
         },
         {
           "game": "Toronto Raptors @ Charlotte Hornets",
@@ -1884,9 +1884,9 @@
           ],
           "reasoning": "model 3.3 zb. vs linia 3.5 (kalshi), ewm 3.5, min 31.7, opp_reb_allowed 40.5, EV +24.9%",
           "date": "2026-12-14",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 3.0,
+          "result": "WIN",
+          "profit": 1.083
         },
         {
           "game": "Golden State Warriors @ Memphis Grizzlies",
@@ -1908,9 +1908,9 @@
           ],
           "reasoning": "model 6.7 zb. vs linia 7.5 (kalshi), ewm 7.8, min 22.6, opp_reb_allowed 41.7, EV +27.8%",
           "date": "2026-12-14",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 2.0,
+          "result": "WIN",
+          "profit": 1.0
         },
         {
           "game": "Milwaukee Bucks @ Dallas Mavericks",
@@ -1932,9 +1932,9 @@
           ],
           "reasoning": "model 6.5 zb. vs linia 7.5 (kalshi), ewm 6.6, min 26.5, opp_reb_allowed 44.1, EV +30.8%",
           "date": "2026-12-14",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 11.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "New York Knicks @ Houston Rockets",
@@ -1956,9 +1956,9 @@
           ],
           "reasoning": "model 1.7 zb. vs linia 1.5 (kalshi), ewm 1.8, min 18.8, opp_reb_allowed 44.4, EV +31.6%",
           "date": "2026-12-14",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 1.0,
+          "result": "WIN",
+          "profit": 1.381
         },
         {
           "game": "Brooklyn Nets @ Detroit Pistons",
@@ -1980,9 +1980,9 @@
           ],
           "reasoning": "model 2.3 zb. vs linia 3.5 (kalshi), ewm 2.5, min 28.0, opp_reb_allowed 40.7, EV +32.5%",
           "date": "2026-12-14",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 4.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Philadelphia 76ers @ Orlando Magic",
@@ -2004,9 +2004,9 @@
           ],
           "reasoning": "model 1.3 zb. vs linia 1.5 (kalshi), ewm 1.4, min 21.7, opp_reb_allowed 39.8, EV +39.6%",
           "date": "2026-12-14",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 1.0,
+          "result": "WIN",
+          "profit": 1.128
         },
         {
           "game": "Denver Nuggets @ Utah Jazz",
@@ -4098,10 +4098,10 @@
         }
       ],
       "kpi": {
-        "picks": 111,
-        "wins": 49,
-        "pnl": -12.9,
-        "roi": -0.1162
+        "picks": 122,
+        "wins": 56,
+        "pnl": -9.15,
+        "roi": -0.075
       }
     },
     "AST": {
@@ -4342,9 +4342,9 @@
           ],
           "reasoning": "model 2.7 as. vs linia 3.5 (kalshi), ewm 2.9, min 29.0, opp_ast_allowed 24.5, EV +7.1%",
           "date": "2026-12-14",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 2.0,
+          "result": "WIN",
+          "profit": 0.515
         },
         {
           "game": "Minnesota Timberwolves @ Utah Jazz",
@@ -4366,9 +4366,9 @@
           ],
           "reasoning": "model 5.7 as. vs linia 5.5 (kalshi), ewm 5.7, min 30.1, opp_ast_allowed 25.9, EV +10.0%",
           "date": "2026-12-14",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 7.0,
+          "result": "WIN",
+          "profit": 1.222
         },
         {
           "game": "New Orleans Pelicans @ Los Angeles Lakers",
@@ -4390,9 +4390,9 @@
           ],
           "reasoning": "model 3.6 as. vs linia 3.5 (kalshi), ewm 3.0, min 30.6, opp_ast_allowed 26.4, EV +10.0%",
           "date": "2026-12-14",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 5.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Miami Heat @ Chicago Bulls",
@@ -4414,9 +4414,9 @@
           ],
           "reasoning": "model 7.9 as. vs linia 9.5 (kalshi), ewm 8.9, min 28.7, opp_ast_allowed 25.9, EV +12.2%",
           "date": "2026-12-14",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 7.0,
+          "result": "WIN",
+          "profit": 0.587
         },
         {
           "game": "Philadelphia 76ers @ Orlando Magic",
@@ -4438,9 +4438,9 @@
           ],
           "reasoning": "model 5.7 as. vs linia 5.5 (kalshi), ewm 5.0, min 30.6, opp_ast_allowed 28.4, EV +21.3%",
           "date": "2026-12-14",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 8.0,
+          "result": "WIN",
+          "profit": 1.5
         },
         {
           "game": "Brooklyn Nets @ Detroit Pistons",
@@ -4462,9 +4462,9 @@
           ],
           "reasoning": "model 4.4 as. vs linia 5.5 (kalshi), ewm 4.3, min 34.3, opp_ast_allowed 27.4, EV +23.8%",
           "date": "2026-12-14",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 3.0,
+          "result": "WIN",
+          "profit": 0.724
         },
         {
           "game": "Washington Wizards @ Boston Celtics",
@@ -4486,9 +4486,9 @@
           ],
           "reasoning": "model 4.9 as. vs linia 5.5 (kalshi), ewm 5.1, min 30.9, opp_ast_allowed 29.8, EV +25.0%",
           "date": "2026-12-14",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 9.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Atlanta Hawks @ Phoenix Suns",
@@ -4510,9 +4510,9 @@
           ],
           "reasoning": "model 4.4 as. vs linia 3.5 (kalshi), ewm 4.3, min 27.0, opp_ast_allowed 26.3, EV +30.2%",
           "date": "2026-12-14",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 4.0,
+          "result": "WIN",
+          "profit": 1.128
         },
         {
           "game": "Milwaukee Bucks @ Dallas Mavericks",
@@ -4534,9 +4534,9 @@
           ],
           "reasoning": "model 2.5 as. vs linia 3.5 (kalshi), ewm 2.3, min 20.5, opp_ast_allowed 28.6, EV +38.2%",
           "date": "2026-12-14",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 2.0,
+          "result": "WIN",
+          "profit": 0.818
         },
         {
           "game": "New York Knicks @ Houston Rockets",
@@ -4558,9 +4558,9 @@
           ],
           "reasoning": "model 2.5 as. vs linia 3.5 (kalshi), ewm 3.2, min 21.9, opp_ast_allowed 25.7, EV +38.9%",
           "date": "2026-12-14",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 4.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Golden State Warriors @ Memphis Grizzlies",
@@ -4582,9 +4582,9 @@
           ],
           "reasoning": "model 6.2 as. vs linia 7.5 (kalshi), ewm 6.2, min 28.2, opp_ast_allowed 28.1, EV +47.2%",
           "date": "2026-12-14",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 6.0,
+          "result": "WIN",
+          "profit": 1.083
         },
         {
           "game": "Denver Nuggets @ Utah Jazz",
@@ -6676,10 +6676,10 @@
         }
       ],
       "kpi": {
-        "picks": 108,
-        "wins": 62,
-        "pnl": 13.31,
-        "roi": 0.1232
+        "picks": 119,
+        "wins": 70,
+        "pnl": 17.88,
+        "roi": 0.1503
       }
     },
     "FG3M": {
@@ -6920,9 +6920,9 @@
           ],
           "reasoning": "model 1.8 3pt vs linia 1.5 (kalshi), ewm 1.8, min 31.7, opp_fg3a_allowed 36.9, EV +7.9%",
           "date": "2026-12-14",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 0.0,
+          "result": "WIN",
+          "profit": 1.326
         },
         {
           "game": "Philadelphia 76ers @ Orlando Magic",
@@ -6944,9 +6944,9 @@
           ],
           "reasoning": "model 0.7 3pt vs linia 0.5 (kalshi), ewm 0.5, min 32.1, opp_fg3a_allowed 38.6, EV +11.0%",
           "date": "2026-12-14",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 0.0,
+          "result": "WIN",
+          "profit": 1.128
         },
         {
           "game": "Washington Wizards @ Boston Celtics",
@@ -6968,9 +6968,9 @@
           ],
           "reasoning": "model 2.2 3pt vs linia 2.5 (kalshi), ewm 2.1, min 30.9, opp_fg3a_allowed 36.8, EV +11.5%",
           "date": "2026-12-14",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 3.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Miami Heat @ Chicago Bulls",
@@ -6992,9 +6992,9 @@
           ],
           "reasoning": "model 1.6 3pt vs linia 1.5 (kalshi), ewm 1.8, min 35.3, opp_fg3a_allowed 33.2, EV +11.6%",
           "date": "2026-12-14",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 2.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Milwaukee Bucks @ Dallas Mavericks",
@@ -7016,9 +7016,9 @@
           ],
           "reasoning": "model 1.0 3pt vs linia 1.5 (kalshi), ewm 0.8, min 23.9, opp_fg3a_allowed 41.3, EV +12.8%",
           "date": "2026-12-14",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 2.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "New Orleans Pelicans @ Los Angeles Lakers",
@@ -7040,9 +7040,9 @@
           ],
           "reasoning": "model 2.6 3pt vs linia 2.5 (kalshi), ewm 2.1, min 36.2, opp_fg3a_allowed 39.0, EV +14.3%",
           "date": "2026-12-14",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 1.0,
+          "result": "WIN",
+          "profit": 1.128
         },
         {
           "game": "Atlanta Hawks @ Phoenix Suns",
@@ -7064,9 +7064,9 @@
           ],
           "reasoning": "model 0.6 3pt vs linia 0.5 (kalshi), ewm 0.4, min 26.4, opp_fg3a_allowed 34.9, EV +19.6%",
           "date": "2026-12-14",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 0.0,
+          "result": "WIN",
+          "profit": 1.222
         },
         {
           "game": "Golden State Warriors @ Memphis Grizzlies",
@@ -7088,9 +7088,9 @@
           ],
           "reasoning": "model 2.0 3pt vs linia 2.5 (kalshi), ewm 2.4, min 28.2, opp_fg3a_allowed 39.6, EV +25.8%",
           "date": "2026-12-14",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 3.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "New York Knicks @ Houston Rockets",
@@ -7112,9 +7112,9 @@
           ],
           "reasoning": "model 1.2 3pt vs linia 1.5 (kalshi), ewm 0.7, min 21.9, opp_fg3a_allowed 38.7, EV +25.9%",
           "date": "2026-12-14",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 1.0,
+          "result": "WIN",
+          "profit": 0.852
         },
         {
           "game": "Brooklyn Nets @ Detroit Pistons",
@@ -7136,9 +7136,9 @@
           ],
           "reasoning": "model 2.6 3pt vs linia 3.5 (kalshi), ewm 3.1, min 28.0, opp_fg3a_allowed 37.3, EV +30.5%",
           "date": "2026-12-14",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 3.0,
+          "result": "WIN",
+          "profit": 0.818
         },
         {
           "game": "Denver Nuggets @ Utah Jazz",
@@ -8654,10 +8654,10 @@
         }
       ],
       "kpi": {
-        "picks": 60,
-        "wins": 30,
-        "pnl": 0.21,
-        "roi": 0.0035
+        "picks": 70,
+        "wins": 36,
+        "pnl": 2.68,
+        "roi": 0.0383
       }
     }
   },
@@ -10843,9 +10843,9 @@
         "ev": 0.0136,
         "reasoning": "model 1.1 3pt vs linia 0.5 (kalshi), pewność 65%, EV +1.4%",
         "date": "2026-12-14",
-        "actual": null,
-        "result": null,
-        "profit": null
+        "actual": 2.0,
+        "result": "WIN",
+        "profit": 0.562
       },
       {
         "game": "Atlanta Hawks @ Phoenix Suns",
@@ -10861,9 +10861,9 @@
         "ev": 0.0923,
         "reasoning": "model 2.5 as. vs linia 1.5 (kalshi), pewność 69%, EV +9.2%",
         "date": "2026-12-14",
-        "actual": null,
-        "result": null,
-        "profit": null
+        "actual": 3.0,
+        "result": "WIN",
+        "profit": 0.587
       },
       {
         "game": "Miami Heat @ Chicago Bulls",
@@ -10879,9 +10879,9 @@
         "ev": 0.1223,
         "reasoning": "model 7.9 as. vs linia 9.5 (kalshi), pewność 71%, EV +12.2%",
         "date": "2026-12-14",
-        "actual": null,
-        "result": null,
-        "profit": null
+        "actual": 7.0,
+        "result": "WIN",
+        "profit": 0.587
       },
       {
         "game": "Minnesota Timberwolves @ Utah Jazz",
@@ -10897,9 +10897,9 @@
         "ev": 0.0813,
         "reasoning": "model 2.6 as. vs linia 1.5 (kalshi), pewność 71%, EV +8.1%",
         "date": "2026-12-14",
-        "actual": null,
-        "result": null,
-        "profit": null
+        "actual": 1.0,
+        "result": "LOSS",
+        "profit": -1.0
       },
       {
         "game": "Philadelphia 76ers @ Orlando Magic",
@@ -10915,9 +10915,9 @@
         "ev": 0.1064,
         "reasoning": "model 1.1 as. vs linia 1.5 (kalshi), pewność 72%, EV +10.6%",
         "date": "2026-12-14",
-        "actual": null,
-        "result": null,
-        "profit": null
+        "actual": 1.0,
+        "result": "WIN",
+        "profit": 0.538
       },
       {
         "game": "Golden State Warriors @ Memphis Grizzlies",
@@ -10933,9 +10933,9 @@
         "ev": 0.0376,
         "reasoning": "model 1.0 as. vs linia 1.5 (kalshi), pewność 73%, EV +3.8%",
         "date": "2026-12-14",
-        "actual": null,
-        "result": null,
-        "profit": null
+        "actual": 2.0,
+        "result": "LOSS",
+        "profit": -1.0
       },
       {
         "game": "Brooklyn Nets @ Detroit Pistons",
@@ -10951,9 +10951,9 @@
         "ev": 0.3253,
         "reasoning": "model 2.3 zb. vs linia 3.5 (kalshi), pewność 78%, EV +32.5%",
         "date": "2026-12-14",
-        "actual": null,
-        "result": null,
-        "profit": null
+        "actual": 4.0,
+        "result": "LOSS",
+        "profit": -1.0
       },
       {
         "game": "Washington Wizards @ Boston Celtics",
@@ -10969,9 +10969,9 @@
         "ev": 0.4218,
         "reasoning": "model 16.9 pkt vs linia 22.5 (unibet), pewność 79%, EV +42.2%",
         "date": "2026-12-14",
-        "actual": null,
-        "result": null,
-        "profit": null
+        "actual": 10.0,
+        "result": "WIN",
+        "profit": 0.8
       },
       {
         "game": "New York Knicks @ Houston Rockets",
@@ -10987,9 +10987,9 @@
         "ev": 0.2161,
         "reasoning": "model 2.2 zb. vs linia 3.5 (kalshi), pewność 79%, EV +21.6%",
         "date": "2026-12-14",
-        "actual": null,
-        "result": null,
-        "profit": null
+        "actual": 5.0,
+        "result": "LOSS",
+        "profit": -1.0
       },
       {
         "game": "Milwaukee Bucks @ Dallas Mavericks",
@@ -11005,9 +11005,9 @@
         "ev": 0.448,
         "reasoning": "model 8.2 pkt vs linia 12.5 (unibet), pewność 80%, EV +44.8%",
         "date": "2026-12-14",
-        "actual": null,
-        "result": null,
-        "profit": null
+        "actual": 3.0,
+        "result": "WIN",
+        "profit": 0.81
       },
       {
         "game": "Toronto Raptors @ Charlotte Hornets",
@@ -11023,9 +11023,9 @@
         "ev": 0.2242,
         "reasoning": "model 6.7 zb. vs linia 9.5 (kalshi), pewność 83%, EV +22.4%",
         "date": "2026-12-14",
-        "actual": null,
-        "result": null,
-        "profit": null
+        "actual": 1.0,
+        "result": "WIN",
+        "profit": 0.471
       },
       {
         "game": "Denver Nuggets @ Utah Jazz",
@@ -12669,10 +12669,10 @@
       }
     },
     "kpi": {
-      "picks": 145,
-      "wins": 81,
-      "pnl": -9.38,
-      "roi": -0.0647
+      "picks": 156,
+      "wins": 88,
+      "pnl": -9.02,
+      "roi": -0.0578
     }
   },
   "player_ids": {
