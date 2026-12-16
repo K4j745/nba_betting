@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:36:02.761902",
+  "generated_at": "2026-12-16T17:40:46.577253",
   "game_date": "2026-12-16",
   "today_coupon": {
     "date": "2026-12-16",
@@ -178,11 +178,11 @@
   "no_games_reason": null,
   "status_message": "",
   "kpi": {
-    "win_rate": 0.3906,
-    "roi_30d": 0.2144,
-    "pnl_total": -185.0,
-    "total_picks": 64,
-    "total_wins": 25
+    "win_rate": 0.3939,
+    "roi_30d": 0.1845,
+    "pnl_total": -186.7,
+    "total_picks": 66,
+    "total_wins": 26
   },
   "bankroll_curve": [
     {
@@ -440,27 +440,61 @@
     {
       "date": "2026-12-12",
       "cumulative_pnl": -185.0
+    },
+    {
+      "date": "2026-12-15",
+      "cumulative_pnl": -195.0
+    },
+    {
+      "date": "2026-12-15",
+      "cumulative_pnl": -186.7
     }
   ],
   "win_rate_by_team": [],
   "calibration": {
     "prob_pred": [
-      0.24,
-      0.332,
-      0.361,
-      0.557,
+      0.246,
+      0.334,
+      0.365,
+      0.576,
       0.691
     ],
     "prob_true": [
+      0.571,
+      0.538,
       0.615,
-      0.462,
-      0.667,
-      0.231,
+      0.308,
       0.462
     ],
-    "n_samples": 64
+    "n_samples": 66
   },
   "bet_history": [
+    {
+      "date": "2026-12-15",
+      "player": "Devin Vassell",
+      "game": "San Antonio Spurs @ Cleveland Cavaliers",
+      "bet": "over",
+      "line": 11.5,
+      "odds": 1.83,
+      "p_over": 0.627,
+      "confidence": 63,
+      "actual_pts": 16.0,
+      "result": "WIN",
+      "profit": 8.3
+    },
+    {
+      "date": "2026-12-15",
+      "player": "Nikola Jokić",
+      "game": "Denver Nuggets @ Portland Trail Blazers",
+      "bet": "under",
+      "line": 25.5,
+      "odds": 1.88,
+      "p_over": 0.384,
+      "confidence": 62,
+      "actual_pts": 30.0,
+      "result": "LOSS",
+      "profit": -10.0
+    },
     {
       "date": "2026-12-12",
       "player": "Peyton Watson",
@@ -2104,9 +2138,9 @@
           ],
           "reasoning": "model 11.2 zb. vs linia 11.5 (kalshi), ewm 11.3, min 30.0, opp_reb_allowed 42.9, EV +16.4%",
           "date": "2026-12-15",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 8.0,
+          "result": "WIN",
+          "profit": 1.083
         },
         {
           "game": "San Antonio Spurs @ Cleveland Cavaliers",
@@ -2128,9 +2162,9 @@
           ],
           "reasoning": "model 5.3 zb. vs linia 3.5 (kalshi), ewm 6.1, min 32.7, opp_reb_allowed 41.5, EV +37.5%",
           "date": "2026-12-15",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 6.0,
+          "result": "WIN",
+          "profit": 0.887
         },
         {
           "game": "New Orleans Pelicans @ Los Angeles Lakers",
@@ -4318,10 +4352,10 @@
         }
       ],
       "kpi": {
-        "picks": 122,
-        "wins": 56,
-        "pnl": -9.15,
-        "roi": -0.075
+        "picks": 124,
+        "wins": 58,
+        "pnl": -7.18,
+        "roi": -0.0579
       }
     },
     "AST": {
@@ -4738,9 +4772,9 @@
           ],
           "reasoning": "model 1.3 as. vs linia 1.5 (kalshi), ewm 1.6, min 18.1, opp_ast_allowed 22.6, EV +16.7%",
           "date": "2026-12-15",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 4.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "San Antonio Spurs @ Cleveland Cavaliers",
@@ -4762,9 +4796,9 @@
           ],
           "reasoning": "model 5.0 as. vs linia 3.5 (kalshi), ewm 3.5, min 34.5, opp_ast_allowed 29.6, EV +50.5%",
           "date": "2026-12-15",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 1.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Toronto Raptors @ Charlotte Hornets",
@@ -6976,10 +7010,10 @@
         }
       ],
       "kpi": {
-        "picks": 119,
+        "picks": 121,
         "wins": 70,
-        "pnl": 17.88,
-        "roi": 0.1503
+        "pnl": 15.88,
+        "roi": 0.1313
       }
     },
     "FG3M": {
@@ -7572,9 +7606,9 @@
           ],
           "reasoning": "model 1.2 3pt vs linia 0.5 (kalshi), ewm 1.2, min 32.7, opp_fg3a_allowed 38.6, EV +14.9%",
           "date": "2026-12-15",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 1.0,
+          "result": "WIN",
+          "profit": 0.639
         },
         {
           "game": "Denver Nuggets @ Portland Trail Blazers",
@@ -7596,9 +7630,9 @@
           ],
           "reasoning": "model 1.3 3pt vs linia 1.5 (kalshi), ewm 1.3, min 36.0, opp_fg3a_allowed 34.8, EV +21.4%",
           "date": "2026-12-15",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 1.0,
+          "result": "WIN",
+          "profit": 0.961
         },
         {
           "game": "Toronto Raptors @ Charlotte Hornets",
@@ -9354,10 +9388,10 @@
         }
       ],
       "kpi": {
-        "picks": 70,
-        "wins": 36,
-        "pnl": 2.68,
-        "roi": 0.0383
+        "picks": 72,
+        "wins": 38,
+        "pnl": 4.28,
+        "roi": 0.0595
       }
     }
   },
@@ -22435,9 +22469,9 @@
         "ev": 0.0074,
         "reasoning": "model 2.7 zb. vs linia 3.5 (kalshi), pewność 70%, EV +0.7%",
         "date": "2026-12-15",
-        "actual": null,
-        "result": null,
-        "profit": null
+        "actual": 1.0,
+        "result": "WIN",
+        "profit": 0.429
       },
       {
         "game": "San Antonio Spurs @ Cleveland Cavaliers",
@@ -22453,9 +22487,9 @@
         "ev": 0.0822,
         "reasoning": "model 5.4 as. vs linia 3.5 (kalshi), pewność 76%, EV +8.2%",
         "date": "2026-12-15",
-        "actual": null,
-        "result": null,
-        "profit": null
+        "actual": 7.0,
+        "result": "WIN",
+        "profit": 0.429
       },
       {
         "game": "New Orleans Pelicans @ Los Angeles Lakers",
@@ -24261,10 +24295,10 @@
       }
     },
     "kpi": {
-      "picks": 156,
-      "wins": 88,
-      "pnl": -9.02,
-      "roi": -0.0578
+      "picks": 158,
+      "wins": 90,
+      "pnl": -8.16,
+      "roi": -0.0517
     }
   },
   "player_ids": {
@@ -24276,12 +24310,13 @@
     "Daniel Gafford": 1629655,
     "Austin Reaves": 1630559,
     "Andrew Nembhard": 1629614,
+    "Devin Vassell": 1630170,
+    "Nikola Jokić": 203999,
     "Peyton Watson": 1631212,
     "OG Anunoby": 1628384,
     "Scoot Henderson": 1630703,
     "Coby White": 1629632,
     "Ousmane Dieng": 1631172,
-    "Nikola Jokić": 203999,
     "Goga Bitadze": 1629048,
     "Jaden McDaniels": 1630183,
     "Bones Hyland": 1630538,
@@ -24432,7 +24467,6 @@
     "Danny Wolf": 1642874,
     "Max Strus": 1629622,
     "Jrue Holiday": 201950,
-    "Devin Vassell": 1630170,
     "Deni Avdija": 1630166,
     "Malik Monk": 1628370,
     "Michael Porter Jr.": 1629008,
