@@ -1,68 +1,15 @@
 {
-  "generated_at": "2026-12-17T01:55:22.888521",
-  "game_date": "2026-12-16",
-  "today_coupon": {
-    "date": "2026-12-16",
-    "model_version": "pts-2026-12-16",
-    "stat": "PTS",
-    "paper_trading": true,
-    "injury_report": true,
-    "n_out": 103,
-    "n_predictions": 32,
-    "picks": [
-      {
-        "game": "Los Angeles Lakers @ Minnesota Timberwolves",
-        "player": "Quentin Grimes",
-        "bet": "over",
-        "stat": "PTS",
-        "line": 9.5,
-        "odds": 1.87,
-        "bookmaker": "unibet",
-        "pts_predicted": 13.6,
-        "p_over": 0.742,
-        "confidence": 74,
-        "ev": 0.3875,
-        "p_market": null,
-        "top_features": [
-          "pts_ewm",
-          "min_avg_10",
-          "opp_def_rtg"
-        ],
-        "reasoning": "model 13.6 pkt vs linia 9.5 (unibet), ewm 14.5, min 30.4, opp_def_rtg 106.4, EV +38.8%"
-      },
-      {
-        "game": "Milwaukee Bucks @ Houston Rockets",
-        "player": "AJ Green",
-        "bet": "over",
-        "stat": "PTS",
-        "line": 6.5,
-        "odds": 1.87,
-        "bookmaker": "unibet",
-        "pts_predicted": 8.5,
-        "p_over": 0.65,
-        "confidence": 65,
-        "ev": 0.2155,
-        "p_market": null,
-        "top_features": [
-          "pts_ewm",
-          "min_avg_10",
-          "opp_def_rtg"
-        ],
-        "reasoning": "model 8.5 pkt vs linia 6.5 (unibet), ewm 7.5, min 14.6, opp_def_rtg 112.4, EV +21.5%"
-      }
-    ],
-    "total_picks": 2,
-    "simulated_stake_per_pick": 10.0,
-    "simulated_total_stake": 20.0
-  },
-  "no_games_reason": null,
-  "status_message": "",
+  "generated_at": "2026-12-17T13:53:40.865675",
+  "game_date": "2026-12-17",
+  "today_coupon": null,
+  "no_games_reason": "no_props_today",
+  "status_message": "Brak meczów / propsów na dziś (API nie zwróciło zakładów na punkty zawodników).",
   "kpi": {
-    "win_rate": 0.3939,
-    "roi_30d": 0.1845,
-    "pnl_total": -186.7,
-    "total_picks": 66,
-    "total_wins": 26
+    "win_rate": 0.4267,
+    "roi_30d": 0.2028,
+    "pnl_total": -164.8,
+    "total_picks": 75,
+    "total_wins": 32
   },
   "bankroll_curve": [
     {
@@ -328,27 +275,180 @@
     {
       "date": "2026-12-15",
       "cumulative_pnl": -186.7
+    },
+    {
+      "date": "2026-12-16",
+      "cumulative_pnl": -178.0
+    },
+    {
+      "date": "2026-12-16",
+      "cumulative_pnl": -169.0
+    },
+    {
+      "date": "2026-12-16",
+      "cumulative_pnl": -179.0
+    },
+    {
+      "date": "2026-12-16",
+      "cumulative_pnl": -189.0
+    },
+    {
+      "date": "2026-12-16",
+      "cumulative_pnl": -180.9
+    },
+    {
+      "date": "2026-12-16",
+      "cumulative_pnl": -190.9
+    },
+    {
+      "date": "2026-12-16",
+      "cumulative_pnl": -182.2
+    },
+    {
+      "date": "2026-12-16",
+      "cumulative_pnl": -173.5
+    },
+    {
+      "date": "2026-12-16",
+      "cumulative_pnl": -164.8
     }
   ],
   "win_rate_by_team": [],
   "calibration": {
     "prob_pred": [
       0.246,
-      0.334,
-      0.365,
-      0.576,
-      0.691
+      0.335,
+      0.368,
+      0.585,
+      0.702
     ],
     "prob_true": [
-      0.571,
-      0.538,
-      0.615,
-      0.308,
-      0.462
+      0.6,
+      0.467,
+      0.6,
+      0.267,
+      0.6
     ],
-    "n_samples": 66
+    "n_samples": 75
   },
   "bet_history": [
+    {
+      "date": "2026-12-16",
+      "player": "AJ Green",
+      "game": "Milwaukee Bucks @ Houston Rockets",
+      "bet": "over",
+      "line": 6.5,
+      "odds": 1.87,
+      "p_over": 0.65,
+      "confidence": 65,
+      "actual_pts": 8.0,
+      "result": "WIN",
+      "profit": 8.7
+    },
+    {
+      "date": "2026-12-16",
+      "player": "Quentin Grimes",
+      "game": "Los Angeles Lakers @ Minnesota Timberwolves",
+      "bet": "over",
+      "line": 9.5,
+      "odds": 1.87,
+      "p_over": 0.742,
+      "confidence": 74,
+      "actual_pts": 14.0,
+      "result": "WIN",
+      "profit": 8.7
+    },
+    {
+      "date": "2026-12-16",
+      "player": "Andrew Nembhard",
+      "game": "Golden State Warriors @ Indiana Pacers",
+      "bet": "under",
+      "line": 13.5,
+      "odds": 1.87,
+      "p_over": 0.396,
+      "confidence": 60,
+      "actual_pts": 8.0,
+      "result": "WIN",
+      "profit": 8.7
+    },
+    {
+      "date": "2026-12-16",
+      "player": "Austin Reaves",
+      "game": "Los Angeles Lakers @ Minnesota Timberwolves",
+      "bet": "under",
+      "line": 25.5,
+      "odds": 1.83,
+      "p_over": 0.378,
+      "confidence": 62,
+      "actual_pts": 35.0,
+      "result": "LOSS",
+      "profit": -10.0
+    },
+    {
+      "date": "2026-12-16",
+      "player": "Daniel Gafford",
+      "game": "Dallas Mavericks @ Brooklyn Nets",
+      "bet": "under",
+      "line": 13.5,
+      "odds": 1.81,
+      "p_over": 0.354,
+      "confidence": 65,
+      "actual_pts": 9.0,
+      "result": "WIN",
+      "profit": 8.1
+    },
+    {
+      "date": "2026-12-16",
+      "player": "Derrick Jones Jr.",
+      "game": "Los Angeles Clippers @ Charlotte Hornets",
+      "bet": "over",
+      "line": 8.5,
+      "odds": 1.85,
+      "p_over": 0.644,
+      "confidence": 64,
+      "actual_pts": 8.0,
+      "result": "LOSS",
+      "profit": -10.0
+    },
+    {
+      "date": "2026-12-16",
+      "player": "Cam Spencer",
+      "game": "Miami Heat @ Memphis Grizzlies",
+      "bet": "under",
+      "line": 17.5,
+      "odds": 1.77,
+      "p_over": 0.278,
+      "confidence": 72,
+      "actual_pts": 20.0,
+      "result": "LOSS",
+      "profit": -10.0
+    },
+    {
+      "date": "2026-12-16",
+      "player": "Jordan Goodwin",
+      "game": "Phoenix Suns @ Detroit Pistons",
+      "bet": "under",
+      "line": 8.5,
+      "odds": 1.9,
+      "p_over": 0.298,
+      "confidence": 70,
+      "actual_pts": 6.0,
+      "result": "WIN",
+      "profit": 9.0
+    },
+    {
+      "date": "2026-12-16",
+      "player": "Saddiq Bey",
+      "game": "New York Knicks @ New Orleans Pelicans",
+      "bet": "over",
+      "line": 8.5,
+      "odds": 1.87,
+      "p_over": 0.798,
+      "confidence": 80,
+      "actual_pts": 15.0,
+      "result": "WIN",
+      "profit": 8.7
+    },
     {
       "date": "2026-12-15",
       "player": "Devin Vassell",
@@ -1675,280 +1775,7 @@
           }
         ]
       },
-      "coupon": {
-        "date": "2026-12-16",
-        "model_version": "reb-2026-12-16",
-        "stat": "REB",
-        "paper_trading": true,
-        "injury_report": true,
-        "n_out": 103,
-        "n_predictions": 166,
-        "picks": [
-          {
-            "game": "Utah Jazz @ Chicago Bulls",
-            "player": "Josh Giddey",
-            "bet": "under",
-            "stat": "REB",
-            "line": 9.5,
-            "odds": 2.326,
-            "bookmaker": "kalshi",
-            "pts_predicted": 6.4,
-            "p_over": 0.143,
-            "confidence": 86,
-            "ev": 0.9924,
-            "p_market": 0.62,
-            "top_features": [
-              "reb_ewm",
-              "min_avg_10",
-              "opp_reb_allowed"
-            ],
-            "reasoning": "model 6.4 zb. vs linia 9.5 (kalshi), ewm 6.8, min 29.3, opp_reb_allowed 41.5, EV +99.2%"
-          },
-          {
-            "game": "Los Angeles Clippers @ Charlotte Hornets",
-            "player": "Grant Williams",
-            "bet": "over",
-            "stat": "REB",
-            "line": 1.5,
-            "odds": 2.326,
-            "bookmaker": "kalshi",
-            "pts_predicted": 3.0,
-            "p_over": 0.758,
-            "confidence": 76,
-            "ev": 0.7631,
-            "p_market": 0.38,
-            "top_features": [
-              "reb_ewm",
-              "min_avg_10",
-              "opp_reb_allowed"
-            ],
-            "reasoning": "model 3.0 zb. vs linia 1.5 (kalshi), ewm 2.8, min 21.2, opp_reb_allowed 45.7, EV +76.3%"
-          },
-          {
-            "game": "Washington Wizards @ Boston Celtics",
-            "player": "Baylor Scheierman",
-            "bet": "under",
-            "stat": "REB",
-            "line": 7.5,
-            "odds": 2.083,
-            "bookmaker": "kalshi",
-            "pts_predicted": 5.2,
-            "p_over": 0.179,
-            "confidence": 82,
-            "ev": 0.7101,
-            "p_market": 0.545,
-            "top_features": [
-              "reb_ewm",
-              "min_avg_10",
-              "opp_reb_allowed"
-            ],
-            "reasoning": "model 5.2 zb. vs linia 7.5 (kalshi), ewm 5.0, min 19.2, opp_reb_allowed 46.4, EV +71.0%"
-          },
-          {
-            "game": "San Antonio Spurs @ Toronto Raptors",
-            "player": "Devin Vassell",
-            "bet": "over",
-            "stat": "REB",
-            "line": 1.5,
-            "odds": 1.923,
-            "bookmaker": "kalshi",
-            "pts_predicted": 4.1,
-            "p_over": 0.882,
-            "confidence": 88,
-            "ev": 0.6958,
-            "p_market": 0.47,
-            "top_features": [
-              "reb_ewm",
-              "min_avg_10",
-              "opp_reb_allowed"
-            ],
-            "reasoning": "model 4.1 zb. vs linia 1.5 (kalshi), ewm 3.5, min 33.9, opp_reb_allowed 42.9, EV +69.6%"
-          },
-          {
-            "game": "New York Knicks @ New Orleans Pelicans",
-            "player": "Jeremiah Fears",
-            "bet": "under",
-            "stat": "REB",
-            "line": 5.5,
-            "odds": 2.273,
-            "bookmaker": "kalshi",
-            "pts_predicted": 4.2,
-            "p_over": 0.268,
-            "confidence": 73,
-            "ev": 0.6631,
-            "p_market": 0.61,
-            "top_features": [
-              "reb_ewm",
-              "min_avg_10",
-              "opp_reb_allowed"
-            ],
-            "reasoning": "model 4.2 zb. vs linia 5.5 (kalshi), ewm 3.9, min 31.2, opp_reb_allowed 45.4, EV +66.3%"
-          },
-          {
-            "game": "Golden State Warriors @ Indiana Pacers",
-            "player": "Yaxel Lendeborg",
-            "bet": "over",
-            "stat": "REB",
-            "line": 5.5,
-            "odds": 2.564,
-            "bookmaker": "kalshi",
-            "pts_predicted": 6.5,
-            "p_over": 0.603,
-            "confidence": 60,
-            "ev": 0.5458,
-            "p_market": 0.33999999999999997,
-            "top_features": [
-              "reb_ewm",
-              "min_avg_10",
-              "opp_reb_allowed"
-            ],
-            "reasoning": "model 6.5 zb. vs linia 5.5 (kalshi), ewm 7.8, min 32.8, opp_reb_allowed 42.6, EV +54.6%"
-          },
-          {
-            "game": "Phoenix Suns @ Detroit Pistons",
-            "player": "Daniss Jenkins",
-            "bet": "under",
-            "stat": "REB",
-            "line": 5.5,
-            "odds": 1.754,
-            "bookmaker": "kalshi",
-            "pts_predicted": 3.2,
-            "p_over": 0.139,
-            "confidence": 86,
-            "ev": 0.5095,
-            "p_market": 0.455,
-            "top_features": [
-              "reb_ewm",
-              "min_avg_10",
-              "opp_reb_allowed"
-            ],
-            "reasoning": "model 3.2 zb. vs linia 5.5 (kalshi), ewm 2.8, min 33.6, opp_reb_allowed 43.2, EV +51.0%"
-          },
-          {
-            "game": "Milwaukee Bucks @ Houston Rockets",
-            "player": "Fred VanVleet",
-            "bet": "under",
-            "stat": "REB",
-            "line": 3.5,
-            "odds": 2.128,
-            "bookmaker": "kalshi",
-            "pts_predicted": 2.7,
-            "p_over": 0.302,
-            "confidence": 70,
-            "ev": 0.4853,
-            "p_market": 0.5800000000000001,
-            "top_features": [
-              "reb_ewm",
-              "min_avg_10",
-              "opp_reb_allowed"
-            ],
-            "reasoning": "model 2.7 zb. vs linia 3.5 (kalshi), ewm 2.3, min 29.3, opp_reb_allowed 44.0, EV +48.5%"
-          },
-          {
-            "game": "Miami Heat @ Memphis Grizzlies",
-            "player": "Cam Spencer",
-            "bet": "under",
-            "stat": "REB",
-            "line": 3.5,
-            "odds": 2.326,
-            "bookmaker": "kalshi",
-            "pts_predicted": 3.3,
-            "p_over": 0.407,
-            "confidence": 59,
-            "ev": 0.3793,
-            "p_market": 0.62,
-            "top_features": [
-              "reb_ewm",
-              "min_avg_10",
-              "opp_reb_allowed"
-            ],
-            "reasoning": "model 3.3 zb. vs linia 3.5 (kalshi), ewm 3.3, min 28.7, opp_reb_allowed 42.8, EV +37.9%"
-          },
-          {
-            "game": "Sacramento Kings @ Oklahoma City Thunder",
-            "player": "Ajay Mitchell",
-            "bet": "under",
-            "stat": "REB",
-            "line": 5.5,
-            "odds": 1.695,
-            "bookmaker": "kalshi",
-            "pts_predicted": 3.8,
-            "p_over": 0.201,
-            "confidence": 80,
-            "ev": 0.3547,
-            "p_market": 0.445,
-            "top_features": [
-              "reb_ewm",
-              "min_avg_10",
-              "opp_reb_allowed"
-            ],
-            "reasoning": "model 3.8 zb. vs linia 5.5 (kalshi), ewm 3.6, min 32.0, opp_reb_allowed 44.5, EV +35.5%"
-          },
-          {
-            "game": "Dallas Mavericks @ Brooklyn Nets",
-            "player": "Julius Randle",
-            "bet": "over",
-            "stat": "REB",
-            "line": 5.5,
-            "odds": 2.174,
-            "bookmaker": "kalshi",
-            "pts_predicted": 6.2,
-            "p_over": 0.557,
-            "confidence": 56,
-            "ev": 0.2103,
-            "p_market": 0.425,
-            "top_features": [
-              "reb_ewm",
-              "min_avg_10",
-              "opp_reb_allowed"
-            ],
-            "reasoning": "model 6.2 zb. vs linia 5.5 (kalshi), ewm 6.8, min 35.2, opp_reb_allowed 42.8, EV +21.0%"
-          },
-          {
-            "game": "Cleveland Cavaliers @ Orlando Magic",
-            "player": "Goga Bitadze",
-            "bet": "under",
-            "stat": "REB",
-            "line": 9.5,
-            "odds": 1.538,
-            "bookmaker": "kalshi",
-            "pts_predicted": 7.2,
-            "p_over": 0.215,
-            "confidence": 78,
-            "ev": 0.2067,
-            "p_market": 0.385,
-            "top_features": [
-              "reb_ewm",
-              "min_avg_10",
-              "opp_reb_allowed"
-            ],
-            "reasoning": "model 7.2 zb. vs linia 9.5 (kalshi), ewm 6.8, min 23.0, opp_reb_allowed 41.0, EV +20.7%"
-          },
-          {
-            "game": "Los Angeles Lakers @ Minnesota Timberwolves",
-            "player": "Jaden McDaniels",
-            "bet": "over",
-            "stat": "REB",
-            "line": 5.5,
-            "odds": 1.818,
-            "bookmaker": "kalshi",
-            "pts_predicted": 6.6,
-            "p_over": 0.607,
-            "confidence": 61,
-            "ev": 0.1034,
-            "p_market": 0.525,
-            "top_features": [
-              "reb_ewm",
-              "min_avg_10",
-              "opp_reb_allowed"
-            ],
-            "reasoning": "model 6.6 zb. vs linia 5.5 (kalshi), ewm 7.3, min 34.0, opp_reb_allowed 42.7, EV +10.3%"
-          }
-        ],
-        "total_picks": 13,
-        "simulated_stake_per_pick": 10.0,
-        "simulated_total_stake": 130.0
-      },
+      "coupon": null,
       "history": [
         {
           "game": "Los Angeles Lakers @ Minnesota Timberwolves",
@@ -1970,9 +1797,9 @@
           ],
           "reasoning": "model 6.6 zb. vs linia 5.5 (kalshi), ewm 7.3, min 34.0, opp_reb_allowed 42.7, EV +10.3%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 5.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Cleveland Cavaliers @ Orlando Magic",
@@ -1994,9 +1821,9 @@
           ],
           "reasoning": "model 7.2 zb. vs linia 9.5 (kalshi), ewm 6.8, min 23.0, opp_reb_allowed 41.0, EV +20.7%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 9.0,
+          "result": "WIN",
+          "profit": 0.538
         },
         {
           "game": "Dallas Mavericks @ Brooklyn Nets",
@@ -2018,9 +1845,9 @@
           ],
           "reasoning": "model 6.2 zb. vs linia 5.5 (kalshi), ewm 6.8, min 35.2, opp_reb_allowed 42.8, EV +21.0%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 5.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Sacramento Kings @ Oklahoma City Thunder",
@@ -2042,9 +1869,9 @@
           ],
           "reasoning": "model 3.8 zb. vs linia 5.5 (kalshi), ewm 3.6, min 32.0, opp_reb_allowed 44.5, EV +35.5%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 3.0,
+          "result": "WIN",
+          "profit": 0.695
         },
         {
           "game": "Miami Heat @ Memphis Grizzlies",
@@ -2066,9 +1893,9 @@
           ],
           "reasoning": "model 3.3 zb. vs linia 3.5 (kalshi), ewm 3.3, min 28.7, opp_reb_allowed 42.8, EV +37.9%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 4.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Milwaukee Bucks @ Houston Rockets",
@@ -2090,9 +1917,9 @@
           ],
           "reasoning": "model 2.7 zb. vs linia 3.5 (kalshi), ewm 2.3, min 29.3, opp_reb_allowed 44.0, EV +48.5%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 3.0,
+          "result": "WIN",
+          "profit": 1.128
         },
         {
           "game": "Phoenix Suns @ Detroit Pistons",
@@ -2114,9 +1941,9 @@
           ],
           "reasoning": "model 3.2 zb. vs linia 5.5 (kalshi), ewm 2.8, min 33.6, opp_reb_allowed 43.2, EV +51.0%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 5.0,
+          "result": "WIN",
+          "profit": 0.754
         },
         {
           "game": "Golden State Warriors @ Indiana Pacers",
@@ -2138,9 +1965,9 @@
           ],
           "reasoning": "model 6.5 zb. vs linia 5.5 (kalshi), ewm 7.8, min 32.8, opp_reb_allowed 42.6, EV +54.6%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 5.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "New York Knicks @ New Orleans Pelicans",
@@ -2162,9 +1989,9 @@
           ],
           "reasoning": "model 4.2 zb. vs linia 5.5 (kalshi), ewm 3.9, min 31.2, opp_reb_allowed 45.4, EV +66.3%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 5.0,
+          "result": "WIN",
+          "profit": 1.273
         },
         {
           "game": "San Antonio Spurs @ Toronto Raptors",
@@ -2186,9 +2013,9 @@
           ],
           "reasoning": "model 4.1 zb. vs linia 1.5 (kalshi), ewm 3.5, min 33.9, opp_reb_allowed 42.9, EV +69.6%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 2.0,
+          "result": "WIN",
+          "profit": 0.923
         },
         {
           "game": "Washington Wizards @ Boston Celtics",
@@ -2210,9 +2037,9 @@
           ],
           "reasoning": "model 5.2 zb. vs linia 7.5 (kalshi), ewm 5.0, min 19.2, opp_reb_allowed 46.4, EV +71.0%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 7.0,
+          "result": "WIN",
+          "profit": 1.083
         },
         {
           "game": "Los Angeles Clippers @ Charlotte Hornets",
@@ -2234,9 +2061,9 @@
           ],
           "reasoning": "model 3.0 zb. vs linia 1.5 (kalshi), ewm 2.8, min 21.2, opp_reb_allowed 45.7, EV +76.3%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 2.0,
+          "result": "WIN",
+          "profit": 1.326
         },
         {
           "game": "Utah Jazz @ Chicago Bulls",
@@ -2258,9 +2085,9 @@
           ],
           "reasoning": "model 6.4 zb. vs linia 9.5 (kalshi), ewm 6.8, min 29.3, opp_reb_allowed 41.5, EV +99.2%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 10.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Denver Nuggets @ Portland Trail Blazers",
@@ -4352,10 +4179,10 @@
         }
       ],
       "kpi": {
-        "picks": 124,
-        "wins": 58,
-        "pnl": -7.18,
-        "roi": -0.0579
+        "picks": 137,
+        "wins": 66,
+        "pnl": -4.46,
+        "roi": -0.0325
       }
     },
     "AST": {
@@ -4473,260 +4300,7 @@
           }
         ]
       },
-      "coupon": {
-        "date": "2026-12-16",
-        "model_version": "ast-2026-12-16",
-        "stat": "AST",
-        "paper_trading": true,
-        "injury_report": true,
-        "n_out": 103,
-        "n_predictions": 138,
-        "picks": [
-          {
-            "game": "Cleveland Cavaliers @ Orlando Magic",
-            "player": "Anthony Black",
-            "bet": "over",
-            "stat": "AST",
-            "line": 1.5,
-            "odds": 2.083,
-            "bookmaker": "kalshi",
-            "pts_predicted": 6.0,
-            "p_over": 0.97,
-            "confidence": 97,
-            "ev": 1.021,
-            "p_market": 0.43000000000000005,
-            "top_features": [
-              "ast_ewm",
-              "min_avg_10",
-              "opp_ast_allowed"
-            ],
-            "reasoning": "model 6.0 as. vs linia 1.5 (kalshi), ewm 5.4, min 30.4, opp_ast_allowed 29.6, EV +102.1%"
-          },
-          {
-            "game": "Golden State Warriors @ Indiana Pacers",
-            "player": "T.J. McConnell",
-            "bet": "under",
-            "stat": "AST",
-            "line": 7.5,
-            "odds": 2.273,
-            "bookmaker": "kalshi",
-            "pts_predicted": 4.6,
-            "p_over": 0.117,
-            "confidence": 88,
-            "ev": 1.0078,
-            "p_market": 0.61,
-            "top_features": [
-              "ast_ewm",
-              "min_avg_10",
-              "opp_ast_allowed"
-            ],
-            "reasoning": "model 4.6 as. vs linia 7.5 (kalshi), ewm 4.5, min 15.9, opp_ast_allowed 28.5, EV +100.8%"
-          },
-          {
-            "game": "Los Angeles Clippers @ Charlotte Hornets",
-            "player": "Coby White",
-            "bet": "over",
-            "stat": "AST",
-            "line": 1.5,
-            "odds": 2.128,
-            "bookmaker": "kalshi",
-            "pts_predicted": 5.0,
-            "p_over": 0.942,
-            "confidence": 94,
-            "ev": 1.0039,
-            "p_market": 0.42000000000000004,
-            "top_features": [
-              "ast_ewm",
-              "min_avg_10",
-              "opp_ast_allowed"
-            ],
-            "reasoning": "model 5.0 as. vs linia 1.5 (kalshi), ewm 5.0, min 29.8, opp_ast_allowed 27.4, EV +100.4%"
-          },
-          {
-            "game": "San Antonio Spurs @ Toronto Raptors",
-            "player": "RJ Barrett",
-            "bet": "over",
-            "stat": "AST",
-            "line": 1.5,
-            "odds": 1.961,
-            "bookmaker": "kalshi",
-            "pts_predicted": 4.2,
-            "p_over": 0.905,
-            "confidence": 91,
-            "ev": 0.775,
-            "p_market": 0.475,
-            "top_features": [
-              "ast_ewm",
-              "min_avg_10",
-              "opp_ast_allowed"
-            ],
-            "reasoning": "model 4.2 as. vs linia 1.5 (kalshi), ewm 4.4, min 33.9, opp_ast_allowed 25.5, EV +77.5%"
-          },
-          {
-            "game": "Washington Wizards @ Boston Celtics",
-            "player": "Baylor Scheierman",
-            "bet": "over",
-            "stat": "AST",
-            "line": 1.5,
-            "odds": 2.439,
-            "bookmaker": "kalshi",
-            "pts_predicted": 2.5,
-            "p_over": 0.687,
-            "confidence": 69,
-            "ev": 0.6748,
-            "p_market": 0.36,
-            "top_features": [
-              "ast_ewm",
-              "min_avg_10",
-              "opp_ast_allowed"
-            ],
-            "reasoning": "model 2.5 as. vs linia 1.5 (kalshi), ewm 2.1, min 19.2, opp_ast_allowed 30.8, EV +67.5%"
-          },
-          {
-            "game": "New York Knicks @ New Orleans Pelicans",
-            "player": "Michael Porter Jr.",
-            "bet": "over",
-            "stat": "AST",
-            "line": 1.5,
-            "odds": 2.564,
-            "bookmaker": "kalshi",
-            "pts_predicted": 2.2,
-            "p_over": 0.639,
-            "confidence": 64,
-            "ev": 0.639,
-            "p_market": 0.33999999999999997,
-            "top_features": [
-              "ast_ewm",
-              "min_avg_10",
-              "opp_ast_allowed"
-            ],
-            "reasoning": "model 2.2 as. vs linia 1.5 (kalshi), ewm 1.9, min 35.3, opp_ast_allowed 25.5, EV +63.9%"
-          },
-          {
-            "game": "Sacramento Kings @ Oklahoma City Thunder",
-            "player": "Ajay Mitchell",
-            "bet": "over",
-            "stat": "AST",
-            "line": 3.5,
-            "odds": 2.564,
-            "bookmaker": "kalshi",
-            "pts_predicted": 4.4,
-            "p_over": 0.614,
-            "confidence": 61,
-            "ev": 0.5735,
-            "p_market": 0.355,
-            "top_features": [
-              "ast_ewm",
-              "min_avg_10",
-              "opp_ast_allowed"
-            ],
-            "reasoning": "model 4.4 as. vs linia 3.5 (kalshi), ewm 4.2, min 32.0, opp_ast_allowed 25.9, EV +57.4%"
-          },
-          {
-            "game": "Dallas Mavericks @ Brooklyn Nets",
-            "player": "Mikel Brown Jr.",
-            "bet": "over",
-            "stat": "AST",
-            "line": 3.5,
-            "odds": 2.381,
-            "bookmaker": "kalshi",
-            "pts_predicted": 4.6,
-            "p_over": 0.643,
-            "confidence": 64,
-            "ev": 0.5304,
-            "p_market": 0.375,
-            "top_features": [
-              "ast_ewm",
-              "min_avg_10",
-              "opp_ast_allowed"
-            ],
-            "reasoning": "model 4.6 as. vs linia 3.5 (kalshi), ewm 4.4, min 28.7, opp_ast_allowed 27.6, EV +53.0%"
-          },
-          {
-            "game": "Phoenix Suns @ Detroit Pistons",
-            "player": "Dillon Brooks",
-            "bet": "over",
-            "stat": "AST",
-            "line": 1.5,
-            "odds": 2.439,
-            "bookmaker": "kalshi",
-            "pts_predicted": 2.1,
-            "p_over": 0.608,
-            "confidence": 61,
-            "ev": 0.483,
-            "p_market": 0.36,
-            "top_features": [
-              "ast_ewm",
-              "min_avg_10",
-              "opp_ast_allowed"
-            ],
-            "reasoning": "model 2.1 as. vs linia 1.5 (kalshi), ewm 2.2, min 31.3, opp_ast_allowed 25.3, EV +48.3%"
-          },
-          {
-            "game": "Milwaukee Bucks @ Houston Rockets",
-            "player": "Tyler Herro",
-            "bet": "over",
-            "stat": "AST",
-            "line": 3.5,
-            "odds": 1.852,
-            "bookmaker": "kalshi",
-            "pts_predicted": 4.8,
-            "p_over": 0.68,
-            "confidence": 68,
-            "ev": 0.2596,
-            "p_market": 0.49,
-            "top_features": [
-              "ast_ewm",
-              "min_avg_10",
-              "opp_ast_allowed"
-            ],
-            "reasoning": "model 4.8 as. vs linia 3.5 (kalshi), ewm 5.0, min 34.3, opp_ast_allowed 26.1, EV +26.0%"
-          },
-          {
-            "game": "Los Angeles Lakers @ Minnesota Timberwolves",
-            "player": "Rudy Gobert",
-            "bet": "over",
-            "stat": "AST",
-            "line": 1.5,
-            "odds": 1.695,
-            "bookmaker": "kalshi",
-            "pts_predicted": 2.6,
-            "p_over": 0.708,
-            "confidence": 71,
-            "ev": 0.2,
-            "p_market": 0.565,
-            "top_features": [
-              "ast_ewm",
-              "min_avg_10",
-              "opp_ast_allowed"
-            ],
-            "reasoning": "model 2.6 as. vs linia 1.5 (kalshi), ewm 2.5, min 32.0, opp_ast_allowed 26.6, EV +20.0%"
-          },
-          {
-            "game": "Utah Jazz @ Chicago Bulls",
-            "player": "Jaren Jackson Jr.",
-            "bet": "over",
-            "stat": "AST",
-            "line": 1.5,
-            "odds": 2.083,
-            "bookmaker": "kalshi",
-            "pts_predicted": 2.0,
-            "p_over": 0.563,
-            "confidence": 56,
-            "ev": 0.1737,
-            "p_market": 0.42000000000000004,
-            "top_features": [
-              "ast_ewm",
-              "min_avg_10",
-              "opp_ast_allowed"
-            ],
-            "reasoning": "model 2.0 as. vs linia 1.5 (kalshi), ewm 2.1, min 25.8, opp_ast_allowed 26.0, EV +17.4%"
-          }
-        ],
-        "total_picks": 12,
-        "simulated_stake_per_pick": 10.0,
-        "simulated_total_stake": 120.0
-      },
+      "coupon": null,
       "history": [
         {
           "game": "Utah Jazz @ Chicago Bulls",
@@ -4748,9 +4322,9 @@
           ],
           "reasoning": "model 2.0 as. vs linia 1.5 (kalshi), ewm 2.1, min 25.8, opp_ast_allowed 26.0, EV +17.4%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 1.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Los Angeles Lakers @ Minnesota Timberwolves",
@@ -4772,9 +4346,9 @@
           ],
           "reasoning": "model 2.6 as. vs linia 1.5 (kalshi), ewm 2.5, min 32.0, opp_ast_allowed 26.6, EV +20.0%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 3.0,
+          "result": "WIN",
+          "profit": 0.695
         },
         {
           "game": "Milwaukee Bucks @ Houston Rockets",
@@ -4796,9 +4370,9 @@
           ],
           "reasoning": "model 4.8 as. vs linia 3.5 (kalshi), ewm 5.0, min 34.3, opp_ast_allowed 26.1, EV +26.0%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 1.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Phoenix Suns @ Detroit Pistons",
@@ -4820,9 +4394,9 @@
           ],
           "reasoning": "model 2.1 as. vs linia 1.5 (kalshi), ewm 2.2, min 31.3, opp_ast_allowed 25.3, EV +48.3%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 1.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Dallas Mavericks @ Brooklyn Nets",
@@ -4844,9 +4418,9 @@
           ],
           "reasoning": "model 4.6 as. vs linia 3.5 (kalshi), ewm 4.4, min 28.7, opp_ast_allowed 27.6, EV +53.0%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 1.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Sacramento Kings @ Oklahoma City Thunder",
@@ -4868,9 +4442,9 @@
           ],
           "reasoning": "model 4.4 as. vs linia 3.5 (kalshi), ewm 4.2, min 32.0, opp_ast_allowed 25.9, EV +57.4%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 5.0,
+          "result": "WIN",
+          "profit": 1.564
         },
         {
           "game": "New York Knicks @ New Orleans Pelicans",
@@ -4892,9 +4466,9 @@
           ],
           "reasoning": "model 2.2 as. vs linia 1.5 (kalshi), ewm 1.9, min 35.3, opp_ast_allowed 25.5, EV +63.9%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 1.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Washington Wizards @ Boston Celtics",
@@ -4916,9 +4490,9 @@
           ],
           "reasoning": "model 2.5 as. vs linia 1.5 (kalshi), ewm 2.1, min 19.2, opp_ast_allowed 30.8, EV +67.5%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 2.0,
+          "result": "WIN",
+          "profit": 1.439
         },
         {
           "game": "San Antonio Spurs @ Toronto Raptors",
@@ -4940,9 +4514,9 @@
           ],
           "reasoning": "model 4.2 as. vs linia 1.5 (kalshi), ewm 4.4, min 33.9, opp_ast_allowed 25.5, EV +77.5%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 2.0,
+          "result": "WIN",
+          "profit": 0.961
         },
         {
           "game": "Los Angeles Clippers @ Charlotte Hornets",
@@ -4964,9 +4538,9 @@
           ],
           "reasoning": "model 5.0 as. vs linia 1.5 (kalshi), ewm 5.0, min 29.8, opp_ast_allowed 27.4, EV +100.4%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 2.0,
+          "result": "WIN",
+          "profit": 1.128
         },
         {
           "game": "Golden State Warriors @ Indiana Pacers",
@@ -4988,9 +4562,9 @@
           ],
           "reasoning": "model 4.6 as. vs linia 7.5 (kalshi), ewm 4.5, min 15.9, opp_ast_allowed 28.5, EV +100.8%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 7.0,
+          "result": "WIN",
+          "profit": 1.273
         },
         {
           "game": "Cleveland Cavaliers @ Orlando Magic",
@@ -5012,9 +4586,9 @@
           ],
           "reasoning": "model 6.0 as. vs linia 1.5 (kalshi), ewm 5.4, min 30.4, opp_ast_allowed 29.6, EV +102.1%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 1.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Denver Nuggets @ Portland Trail Blazers",
@@ -7130,10 +6704,10 @@
         }
       ],
       "kpi": {
-        "picks": 121,
-        "wins": 70,
-        "pnl": 15.88,
-        "roi": 0.1313
+        "picks": 133,
+        "wins": 76,
+        "pnl": 16.94,
+        "roi": 0.1274
       }
     },
     "FG3M": {
@@ -7251,220 +6825,7 @@
           }
         ]
       },
-      "coupon": {
-        "date": "2026-12-16",
-        "model_version": "fg3m-2026-12-16",
-        "stat": "FG3M",
-        "paper_trading": true,
-        "injury_report": true,
-        "n_out": 103,
-        "n_predictions": 138,
-        "picks": [
-          {
-            "game": "Cleveland Cavaliers @ Orlando Magic",
-            "player": "Anthony Black",
-            "bet": "over",
-            "stat": "FG3M",
-            "line": 0.5,
-            "odds": 2.5,
-            "bookmaker": "kalshi",
-            "pts_predicted": 1.8,
-            "p_over": 0.818,
-            "confidence": 82,
-            "ev": 1.0443,
-            "p_market": 0.375,
-            "top_features": [
-              "fg3m_ewm",
-              "min_avg_10",
-              "opp_fg3a_allowed"
-            ],
-            "reasoning": "model 1.8 3pt vs linia 0.5 (kalshi), ewm 1.7, min 30.4, opp_fg3a_allowed 37.7, EV +104.4%"
-          },
-          {
-            "game": "Miami Heat @ Memphis Grizzlies",
-            "player": "Klay Thompson",
-            "bet": "under",
-            "stat": "FG3M",
-            "line": 4.5,
-            "odds": 2.5,
-            "bookmaker": "kalshi",
-            "pts_predicted": 3.2,
-            "p_over": 0.247,
-            "confidence": 75,
-            "ev": 0.8825,
-            "p_market": 0.635,
-            "top_features": [
-              "fg3m_ewm",
-              "min_avg_10",
-              "opp_fg3a_allowed"
-            ],
-            "reasoning": "model 3.2 3pt vs linia 4.5 (kalshi), ewm 3.4, min 25.4, opp_fg3a_allowed 37.8, EV +88.2%"
-          },
-          {
-            "game": "San Antonio Spurs @ Toronto Raptors",
-            "player": "Ja'Kobe Walter",
-            "bet": "under",
-            "stat": "FG3M",
-            "line": 3.5,
-            "odds": 2.128,
-            "bookmaker": "kalshi",
-            "pts_predicted": 1.9,
-            "p_over": 0.137,
-            "confidence": 86,
-            "ev": 0.8358,
-            "p_market": 0.565,
-            "top_features": [
-              "fg3m_ewm",
-              "min_avg_10",
-              "opp_fg3a_allowed"
-            ],
-            "reasoning": "model 1.9 3pt vs linia 3.5 (kalshi), ewm 1.7, min 31.2, opp_fg3a_allowed 37.3, EV +83.6%"
-          },
-          {
-            "game": "Washington Wizards @ Boston Celtics",
-            "player": "Sam Hauser",
-            "bet": "under",
-            "stat": "FG3M",
-            "line": 3.5,
-            "odds": 2.5,
-            "bookmaker": "kalshi",
-            "pts_predicted": 2.6,
-            "p_over": 0.28,
-            "confidence": 72,
-            "ev": 0.8008,
-            "p_market": 0.625,
-            "top_features": [
-              "fg3m_ewm",
-              "min_avg_10",
-              "opp_fg3a_allowed"
-            ],
-            "reasoning": "model 2.6 3pt vs linia 3.5 (kalshi), ewm 2.4, min 20.9, opp_fg3a_allowed 38.1, EV +80.1%"
-          },
-          {
-            "game": "Dallas Mavericks @ Brooklyn Nets",
-            "player": "Egor Dëmin",
-            "bet": "under",
-            "stat": "FG3M",
-            "line": 3.5,
-            "odds": 2.083,
-            "bookmaker": "kalshi",
-            "pts_predicted": 2.0,
-            "p_over": 0.158,
-            "confidence": 84,
-            "ev": 0.7541,
-            "p_market": 0.565,
-            "top_features": [
-              "fg3m_ewm",
-              "min_avg_10",
-              "opp_fg3a_allowed"
-            ],
-            "reasoning": "model 2.0 3pt vs linia 3.5 (kalshi), ewm 1.5, min 20.8, opp_fg3a_allowed 40.0, EV +75.4%"
-          },
-          {
-            "game": "Sacramento Kings @ Oklahoma City Thunder",
-            "player": "Kenrich Williams",
-            "bet": "over",
-            "stat": "FG3M",
-            "line": 0.5,
-            "odds": 1.961,
-            "bookmaker": "kalshi",
-            "pts_predicted": 1.8,
-            "p_over": 0.817,
-            "confidence": 82,
-            "ev": 0.6015,
-            "p_market": 0.48,
-            "top_features": [
-              "fg3m_ewm",
-              "min_avg_10",
-              "opp_fg3a_allowed"
-            ],
-            "reasoning": "model 1.8 3pt vs linia 0.5 (kalshi), ewm 1.9, min 24.7, opp_fg3a_allowed 37.7, EV +60.1%"
-          },
-          {
-            "game": "Utah Jazz @ Chicago Bulls",
-            "player": "Norman Powell",
-            "bet": "over",
-            "stat": "FG3M",
-            "line": 1.5,
-            "odds": 2.381,
-            "bookmaker": "kalshi",
-            "pts_predicted": 2.4,
-            "p_over": 0.658,
-            "confidence": 66,
-            "ev": 0.5666,
-            "p_market": 0.385,
-            "top_features": [
-              "fg3m_ewm",
-              "min_avg_10",
-              "opp_fg3a_allowed"
-            ],
-            "reasoning": "model 2.4 3pt vs linia 1.5 (kalshi), ewm 2.4, min 29.5, opp_fg3a_allowed 36.9, EV +56.7%"
-          },
-          {
-            "game": "Los Angeles Lakers @ Minnesota Timberwolves",
-            "player": "Quentin Grimes",
-            "bet": "over",
-            "stat": "FG3M",
-            "line": 1.5,
-            "odds": 2.439,
-            "bookmaker": "kalshi",
-            "pts_predicted": 2.0,
-            "p_over": 0.566,
-            "confidence": 57,
-            "ev": 0.3803,
-            "p_market": 0.385,
-            "top_features": [
-              "fg3m_ewm",
-              "min_avg_10",
-              "opp_fg3a_allowed"
-            ],
-            "reasoning": "model 2.0 3pt vs linia 1.5 (kalshi), ewm 2.4, min 30.4, opp_fg3a_allowed 32.4, EV +38.0%"
-          },
-          {
-            "game": "New York Knicks @ New Orleans Pelicans",
-            "player": "Mikal Bridges",
-            "bet": "over",
-            "stat": "FG3M",
-            "line": 0.5,
-            "odds": 1.515,
-            "bookmaker": "kalshi",
-            "pts_predicted": 2.1,
-            "p_over": 0.863,
-            "confidence": 86,
-            "ev": 0.3076,
-            "p_market": 0.635,
-            "top_features": [
-              "fg3m_ewm",
-              "min_avg_10",
-              "opp_fg3a_allowed"
-            ],
-            "reasoning": "model 2.1 3pt vs linia 0.5 (kalshi), ewm 2.4, min 34.6, opp_fg3a_allowed 37.9, EV +30.8%"
-          },
-          {
-            "game": "Milwaukee Bucks @ Houston Rockets",
-            "player": "Marcus Smart",
-            "bet": "over",
-            "stat": "FG3M",
-            "line": 1.5,
-            "odds": 2.564,
-            "bookmaker": "kalshi",
-            "pts_predicted": 1.5,
-            "p_over": 0.447,
-            "confidence": 45,
-            "ev": 0.1449,
-            "p_market": 0.365,
-            "top_features": [
-              "fg3m_ewm",
-              "min_avg_10",
-              "opp_fg3a_allowed"
-            ],
-            "reasoning": "model 1.5 3pt vs linia 1.5 (kalshi), ewm 0.8, min 24.0, opp_fg3a_allowed 41.4, EV +14.5%"
-          }
-        ],
-        "total_picks": 10,
-        "simulated_stake_per_pick": 10.0,
-        "simulated_total_stake": 100.0
-      },
+      "coupon": null,
       "history": [
         {
           "game": "Milwaukee Bucks @ Houston Rockets",
@@ -7486,9 +6847,9 @@
           ],
           "reasoning": "model 1.5 3pt vs linia 1.5 (kalshi), ewm 0.8, min 24.0, opp_fg3a_allowed 41.4, EV +14.5%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 2.0,
+          "result": "WIN",
+          "profit": 1.564
         },
         {
           "game": "New York Knicks @ New Orleans Pelicans",
@@ -7510,9 +6871,9 @@
           ],
           "reasoning": "model 2.1 3pt vs linia 0.5 (kalshi), ewm 2.4, min 34.6, opp_fg3a_allowed 37.9, EV +30.8%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 1.0,
+          "result": "WIN",
+          "profit": 0.515
         },
         {
           "game": "Los Angeles Lakers @ Minnesota Timberwolves",
@@ -7534,9 +6895,9 @@
           ],
           "reasoning": "model 2.0 3pt vs linia 1.5 (kalshi), ewm 2.4, min 30.4, opp_fg3a_allowed 32.4, EV +38.0%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 3.0,
+          "result": "WIN",
+          "profit": 1.439
         },
         {
           "game": "Utah Jazz @ Chicago Bulls",
@@ -7558,9 +6919,9 @@
           ],
           "reasoning": "model 2.4 3pt vs linia 1.5 (kalshi), ewm 2.4, min 29.5, opp_fg3a_allowed 36.9, EV +56.7%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 2.0,
+          "result": "WIN",
+          "profit": 1.381
         },
         {
           "game": "Sacramento Kings @ Oklahoma City Thunder",
@@ -7582,9 +6943,9 @@
           ],
           "reasoning": "model 1.8 3pt vs linia 0.5 (kalshi), ewm 1.9, min 24.7, opp_fg3a_allowed 37.7, EV +60.1%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 0.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Dallas Mavericks @ Brooklyn Nets",
@@ -7606,9 +6967,9 @@
           ],
           "reasoning": "model 2.0 3pt vs linia 3.5 (kalshi), ewm 1.5, min 20.8, opp_fg3a_allowed 40.0, EV +75.4%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 4.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Washington Wizards @ Boston Celtics",
@@ -7630,9 +6991,9 @@
           ],
           "reasoning": "model 2.6 3pt vs linia 3.5 (kalshi), ewm 2.4, min 20.9, opp_fg3a_allowed 38.1, EV +80.1%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 3.0,
+          "result": "WIN",
+          "profit": 1.5
         },
         {
           "game": "San Antonio Spurs @ Toronto Raptors",
@@ -7654,9 +7015,9 @@
           ],
           "reasoning": "model 1.9 3pt vs linia 3.5 (kalshi), ewm 1.7, min 31.2, opp_fg3a_allowed 37.3, EV +83.6%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 3.0,
+          "result": "WIN",
+          "profit": 1.128
         },
         {
           "game": "Miami Heat @ Memphis Grizzlies",
@@ -7678,9 +7039,9 @@
           ],
           "reasoning": "model 3.2 3pt vs linia 4.5 (kalshi), ewm 3.4, min 25.4, opp_fg3a_allowed 37.8, EV +88.2%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 3.0,
+          "result": "WIN",
+          "profit": 1.5
         },
         {
           "game": "Cleveland Cavaliers @ Orlando Magic",
@@ -7702,9 +7063,9 @@
           ],
           "reasoning": "model 1.8 3pt vs linia 0.5 (kalshi), ewm 1.7, min 30.4, opp_fg3a_allowed 37.7, EV +104.4%",
           "date": "2026-12-16",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 0.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "San Antonio Spurs @ Cleveland Cavaliers",
@@ -9508,10 +8869,10 @@
         }
       ],
       "kpi": {
-        "picks": 72,
-        "wins": 38,
-        "pnl": 4.28,
-        "roi": 0.0595
+        "picks": 82,
+        "wins": 45,
+        "pnl": 10.31,
+        "roi": 0.1257
       }
     }
   },
@@ -9684,986 +9045,6 @@
     "generated": "2026-12-17T01:54:37.622579+00:00",
     "injury_report": true,
     "games": [
-      {
-        "game_date": "2026-12-16",
-        "tip": "2026-12-17T02:41:00+00:00",
-        "home": "MIN",
-        "away": "LAL",
-        "home_name": "Minnesota Timberwolves",
-        "away_name": "Los Angeles Lakers",
-        "teams": {
-          "LAL": [
-            {
-              "player": "Luka Dončić",
-              "id": 1629029,
-              "status": null,
-              "lines": {
-                "PTS": 29.5,
-                "REB": 7.5,
-                "AST": 7.5
-              },
-              "avg5": {
-                "MIN": 37.4,
-                "PTS": 33.4,
-                "REB": 7.2,
-                "AST": 8.4
-              },
-              "season": {
-                "MIN": 36.4,
-                "PTS": 35.9,
-                "REB": 6.8,
-                "AST": 7.9
-              },
-              "games": [
-                {
-                  "date": "2026-12-06",
-                  "opp": "OKC",
-                  "home": false,
-                  "min": 37,
-                  "pts": 27,
-                  "reb": 10,
-                  "ast": 8
-                },
-                {
-                  "date": "2026-12-02",
-                  "opp": "NOP",
-                  "home": false,
-                  "min": 38,
-                  "pts": 45,
-                  "reb": 12,
-                  "ast": 11
-                },
-                {
-                  "date": "2026-11-30",
-                  "opp": "HOU",
-                  "home": false,
-                  "min": 37,
-                  "pts": 26,
-                  "reb": 1,
-                  "ast": 9
-                },
-                {
-                  "date": "2026-11-29",
-                  "opp": "MEM",
-                  "home": false,
-                  "min": 36,
-                  "pts": 38,
-                  "reb": 7,
-                  "ast": 6
-                },
-                {
-                  "date": "2026-11-27",
-                  "opp": "SAS",
-                  "home": false,
-                  "min": 39,
-                  "pts": 31,
-                  "reb": 6,
-                  "ast": 8
-                }
-              ]
-            },
-            {
-              "player": "Austin Reaves",
-              "id": 1630559,
-              "status": null,
-              "lines": {
-                "PTS": 24.5,
-                "REB": 3.5,
-                "AST": 5.5
-              },
-              "avg5": {
-                "MIN": 37.6,
-                "PTS": 25.6,
-                "REB": 3.0,
-                "AST": 6.2
-              },
-              "season": {
-                "MIN": 36.0,
-                "PTS": 24.8,
-                "REB": 3.7,
-                "AST": 4.9
-              },
-              "games": [
-                {
-                  "date": "2026-12-14",
-                  "opp": "NOP",
-                  "home": true,
-                  "min": 36,
-                  "pts": 31,
-                  "reb": 3,
-                  "ast": 10
-                },
-                {
-                  "date": "2026-12-10",
-                  "opp": "UTA",
-                  "home": true,
-                  "min": 35,
-                  "pts": 34,
-                  "reb": 3,
-                  "ast": 7
-                },
-                {
-                  "date": "2026-12-06",
-                  "opp": "OKC",
-                  "home": false,
-                  "min": 39,
-                  "pts": 26,
-                  "reb": 5,
-                  "ast": 6
-                },
-                {
-                  "date": "2026-12-02",
-                  "opp": "NOP",
-                  "home": false,
-                  "min": 38,
-                  "pts": 19,
-                  "reb": 4,
-                  "ast": 4
-                },
-                {
-                  "date": "2026-11-30",
-                  "opp": "HOU",
-                  "home": false,
-                  "min": 40,
-                  "pts": 18,
-                  "reb": 0,
-                  "ast": 4
-                }
-              ]
-            },
-            {
-              "player": "Walker Kessler",
-              "id": 1631117,
-              "status": null,
-              "lines": {
-                "PTS": 9.5,
-                "REB": 11.5,
-                "AST": 1.5
-              },
-              "avg5": {
-                "MIN": 33.2,
-                "PTS": 9.8,
-                "REB": 11.0,
-                "AST": 2.6
-              },
-              "season": {
-                "MIN": 31.9,
-                "PTS": 12.8,
-                "REB": 11.1,
-                "AST": 2.0
-              },
-              "games": [
-                {
-                  "date": "2026-12-14",
-                  "opp": "NOP",
-                  "home": true,
-                  "min": 34,
-                  "pts": 10,
-                  "reb": 10,
-                  "ast": 2
-                },
-                {
-                  "date": "2026-12-10",
-                  "opp": "UTA",
-                  "home": true,
-                  "min": 35,
-                  "pts": 12,
-                  "reb": 12,
-                  "ast": 4
-                },
-                {
-                  "date": "2026-12-06",
-                  "opp": "OKC",
-                  "home": false,
-                  "min": 33,
-                  "pts": 6,
-                  "reb": 11,
-                  "ast": 6
-                },
-                {
-                  "date": "2026-12-02",
-                  "opp": "NOP",
-                  "home": false,
-                  "min": 32,
-                  "pts": 11,
-                  "reb": 10,
-                  "ast": 0
-                },
-                {
-                  "date": "2026-11-30",
-                  "opp": "HOU",
-                  "home": false,
-                  "min": 32,
-                  "pts": 10,
-                  "reb": 12,
-                  "ast": 1
-                }
-              ]
-            },
-            {
-              "player": "Quentin Grimes",
-              "id": 1629656,
-              "status": null,
-              "lines": {
-                "PTS": 9.5,
-                "REB": 1.5,
-                "AST": 1.5
-              },
-              "avg5": {
-                "MIN": 30.8,
-                "PTS": 15.4,
-                "REB": 2.8,
-                "AST": 3.6
-              },
-              "season": {
-                "MIN": 29.1,
-                "PTS": 12.7,
-                "REB": 3.0,
-                "AST": 3.0
-              },
-              "games": [
-                {
-                  "date": "2026-12-14",
-                  "opp": "NOP",
-                  "home": true,
-                  "min": 40,
-                  "pts": 19,
-                  "reb": 8,
-                  "ast": 5
-                },
-                {
-                  "date": "2026-12-10",
-                  "opp": "UTA",
-                  "home": true,
-                  "min": 39,
-                  "pts": 24,
-                  "reb": 2,
-                  "ast": 3
-                },
-                {
-                  "date": "2026-12-06",
-                  "opp": "OKC",
-                  "home": false,
-                  "min": 21,
-                  "pts": 14,
-                  "reb": 1,
-                  "ast": 2
-                },
-                {
-                  "date": "2026-12-02",
-                  "opp": "NOP",
-                  "home": false,
-                  "min": 32,
-                  "pts": 14,
-                  "reb": 2,
-                  "ast": 4
-                },
-                {
-                  "date": "2026-11-30",
-                  "opp": "HOU",
-                  "home": false,
-                  "min": 22,
-                  "pts": 6,
-                  "reb": 1,
-                  "ast": 4
-                }
-              ]
-            },
-            {
-              "player": "Jake LaRavia",
-              "id": 1631222,
-              "status": null,
-              "lines": {
-                "PTS": 4.5,
-                "REB": 3.5,
-                "AST": 1.5
-              },
-              "avg5": {
-                "MIN": 23.6,
-                "PTS": 7.0,
-                "REB": 5.0,
-                "AST": 2.2
-              },
-              "season": {
-                "MIN": 25.8,
-                "PTS": 6.6,
-                "REB": 4.5,
-                "AST": 2.0
-              },
-              "games": [
-                {
-                  "date": "2026-12-14",
-                  "opp": "NOP",
-                  "home": true,
-                  "min": 29,
-                  "pts": 15,
-                  "reb": 8,
-                  "ast": 3
-                },
-                {
-                  "date": "2026-12-10",
-                  "opp": "UTA",
-                  "home": true,
-                  "min": 24,
-                  "pts": 2,
-                  "reb": 4,
-                  "ast": 3
-                },
-                {
-                  "date": "2026-12-06",
-                  "opp": "OKC",
-                  "home": false,
-                  "min": 21,
-                  "pts": 11,
-                  "reb": 2,
-                  "ast": 1
-                },
-                {
-                  "date": "2026-12-02",
-                  "opp": "NOP",
-                  "home": false,
-                  "min": 19,
-                  "pts": 2,
-                  "reb": 4,
-                  "ast": 2
-                },
-                {
-                  "date": "2026-11-30",
-                  "opp": "HOU",
-                  "home": false,
-                  "min": 25,
-                  "pts": 5,
-                  "reb": 7,
-                  "ast": 2
-                }
-              ]
-            },
-            {
-              "player": "Matisse Thybulle",
-              "id": 1629680,
-              "status": null,
-              "lines": {
-                "PTS": 4.5,
-                "REB": 1.5,
-                "AST": null
-              },
-              "avg5": {
-                "MIN": 22.2,
-                "PTS": 7.6,
-                "REB": 3.0,
-                "AST": 1.0
-              },
-              "season": {
-                "MIN": 24.1,
-                "PTS": 7.3,
-                "REB": 2.5,
-                "AST": 1.0
-              },
-              "games": [
-                {
-                  "date": "2026-12-14",
-                  "opp": "NOP",
-                  "home": true,
-                  "min": 27,
-                  "pts": 9,
-                  "reb": 2,
-                  "ast": 0
-                },
-                {
-                  "date": "2026-12-10",
-                  "opp": "UTA",
-                  "home": true,
-                  "min": 26,
-                  "pts": 10,
-                  "reb": 5,
-                  "ast": 3
-                },
-                {
-                  "date": "2026-12-06",
-                  "opp": "OKC",
-                  "home": false,
-                  "min": 25,
-                  "pts": 3,
-                  "reb": 3,
-                  "ast": 2
-                },
-                {
-                  "date": "2026-12-02",
-                  "opp": "NOP",
-                  "home": false,
-                  "min": 11,
-                  "pts": 2,
-                  "reb": 1,
-                  "ast": 0
-                },
-                {
-                  "date": "2026-11-30",
-                  "opp": "HOU",
-                  "home": false,
-                  "min": 22,
-                  "pts": 14,
-                  "reb": 4,
-                  "ast": 0
-                }
-              ]
-            },
-            {
-              "player": "Ziaire Williams",
-              "id": 1630533,
-              "status": null,
-              "lines": {
-                "PTS": 4.5,
-                "REB": 1.5,
-                "AST": 1.5
-              },
-              "avg5": {
-                "MIN": 21.2,
-                "PTS": 10.6,
-                "REB": 3.4,
-                "AST": 1.2
-              },
-              "season": {
-                "MIN": 22.3,
-                "PTS": 8.9,
-                "REB": 2.6,
-                "AST": 1.5
-              },
-              "games": [
-                {
-                  "date": "2026-12-14",
-                  "opp": "NOP",
-                  "home": true,
-                  "min": 17,
-                  "pts": 4,
-                  "reb": 3,
-                  "ast": 3
-                },
-                {
-                  "date": "2026-12-10",
-                  "opp": "UTA",
-                  "home": true,
-                  "min": 21,
-                  "pts": 5,
-                  "reb": 2,
-                  "ast": 0
-                },
-                {
-                  "date": "2026-12-06",
-                  "opp": "OKC",
-                  "home": false,
-                  "min": 26,
-                  "pts": 17,
-                  "reb": 3,
-                  "ast": 2
-                },
-                {
-                  "date": "2026-12-02",
-                  "opp": "NOP",
-                  "home": false,
-                  "min": 25,
-                  "pts": 20,
-                  "reb": 4,
-                  "ast": 1
-                },
-                {
-                  "date": "2026-11-30",
-                  "opp": "HOU",
-                  "home": false,
-                  "min": 17,
-                  "pts": 7,
-                  "reb": 5,
-                  "ast": 0
-                }
-              ]
-            }
-          ],
-          "MIN": [
-            {
-              "player": "Ayo Dosunmu",
-              "id": 1630245,
-              "status": null,
-              "lines": {
-                "PTS": 19.5,
-                "REB": 3.5,
-                "AST": 3.5
-              },
-              "avg5": {
-                "MIN": 34.0,
-                "PTS": 16.4,
-                "REB": 3.0,
-                "AST": 3.4
-              },
-              "season": {
-                "MIN": 32.8,
-                "PTS": 18.2,
-                "REB": 4.1,
-                "AST": 3.6
-              },
-              "games": [
-                {
-                  "date": "2026-12-14",
-                  "opp": "UTA",
-                  "home": false,
-                  "min": 36,
-                  "pts": 18,
-                  "reb": 4,
-                  "ast": 2
-                },
-                {
-                  "date": "2026-12-12",
-                  "opp": "PHX",
-                  "home": false,
-                  "min": 36,
-                  "pts": 23,
-                  "reb": 2,
-                  "ast": 8
-                },
-                {
-                  "date": "2026-12-10",
-                  "opp": "SAC",
-                  "home": false,
-                  "min": 35,
-                  "pts": 21,
-                  "reb": 5,
-                  "ast": 2
-                },
-                {
-                  "date": "2026-12-06",
-                  "opp": "LAC",
-                  "home": true,
-                  "min": 34,
-                  "pts": 10,
-                  "reb": 2,
-                  "ast": 3
-                },
-                {
-                  "date": "2026-12-02",
-                  "opp": "LAC",
-                  "home": false,
-                  "min": 29,
-                  "pts": 10,
-                  "reb": 2,
-                  "ast": 2
-                }
-              ]
-            },
-            {
-              "player": "Jaden McDaniels",
-              "id": 1630183,
-              "status": null,
-              "lines": {
-                "PTS": 19.5,
-                "REB": 5.5,
-                "AST": 3.5
-              },
-              "avg5": {
-                "MIN": 35.0,
-                "PTS": 13.4,
-                "REB": 8.2,
-                "AST": 5.4
-              },
-              "season": {
-                "MIN": 33.9,
-                "PTS": 17.3,
-                "REB": 6.7,
-                "AST": 4.0
-              },
-              "games": [
-                {
-                  "date": "2026-12-14",
-                  "opp": "UTA",
-                  "home": false,
-                  "min": 39,
-                  "pts": 21,
-                  "reb": 13,
-                  "ast": 7
-                },
-                {
-                  "date": "2026-12-12",
-                  "opp": "PHX",
-                  "home": false,
-                  "min": 30,
-                  "pts": 11,
-                  "reb": 4,
-                  "ast": 4
-                },
-                {
-                  "date": "2026-12-10",
-                  "opp": "SAC",
-                  "home": false,
-                  "min": 39,
-                  "pts": 7,
-                  "reb": 5,
-                  "ast": 7
-                },
-                {
-                  "date": "2026-12-02",
-                  "opp": "LAC",
-                  "home": false,
-                  "min": 37,
-                  "pts": 11,
-                  "reb": 12,
-                  "ast": 7
-                },
-                {
-                  "date": "2026-12-01",
-                  "opp": "POR",
-                  "home": false,
-                  "min": 30,
-                  "pts": 17,
-                  "reb": 7,
-                  "ast": 2
-                }
-              ]
-            },
-            {
-              "player": "Jonathan Kuminga",
-              "id": 1630228,
-              "status": null,
-              "lines": {
-                "PTS": 14.5,
-                "REB": 5.5,
-                "AST": 1.5
-              },
-              "avg5": {
-                "MIN": 32.8,
-                "PTS": 15.6,
-                "REB": 5.4,
-                "AST": 2.4
-              },
-              "season": {
-                "MIN": 31.8,
-                "PTS": 14.0,
-                "REB": 5.5,
-                "AST": 2.7
-              },
-              "games": [
-                {
-                  "date": "2026-12-14",
-                  "opp": "UTA",
-                  "home": false,
-                  "min": 29,
-                  "pts": 7,
-                  "reb": 3,
-                  "ast": 1
-                },
-                {
-                  "date": "2026-12-12",
-                  "opp": "PHX",
-                  "home": false,
-                  "min": 35,
-                  "pts": 25,
-                  "reb": 6,
-                  "ast": 2
-                },
-                {
-                  "date": "2026-12-10",
-                  "opp": "SAC",
-                  "home": false,
-                  "min": 28,
-                  "pts": 9,
-                  "reb": 4,
-                  "ast": 2
-                },
-                {
-                  "date": "2026-12-06",
-                  "opp": "LAC",
-                  "home": true,
-                  "min": 38,
-                  "pts": 21,
-                  "reb": 5,
-                  "ast": 3
-                },
-                {
-                  "date": "2026-12-02",
-                  "opp": "LAC",
-                  "home": false,
-                  "min": 34,
-                  "pts": 16,
-                  "reb": 9,
-                  "ast": 4
-                }
-              ]
-            },
-            {
-              "player": "Rudy Gobert",
-              "id": 203497,
-              "status": null,
-              "lines": {
-                "PTS": 9.5,
-                "REB": 11.5,
-                "AST": 1.5
-              },
-              "avg5": {
-                "MIN": 33.6,
-                "PTS": 10.8,
-                "REB": 10.6,
-                "AST": 2.8
-              },
-              "season": {
-                "MIN": 30.4,
-                "PTS": 8.8,
-                "REB": 10.2,
-                "AST": 2.0
-              },
-              "games": [
-                {
-                  "date": "2026-12-14",
-                  "opp": "UTA",
-                  "home": false,
-                  "min": 36,
-                  "pts": 9,
-                  "reb": 12,
-                  "ast": 2
-                },
-                {
-                  "date": "2026-12-12",
-                  "opp": "PHX",
-                  "home": false,
-                  "min": 35,
-                  "pts": 12,
-                  "reb": 9,
-                  "ast": 6
-                },
-                {
-                  "date": "2026-12-10",
-                  "opp": "SAC",
-                  "home": false,
-                  "min": 36,
-                  "pts": 11,
-                  "reb": 13,
-                  "ast": 1
-                },
-                {
-                  "date": "2026-12-06",
-                  "opp": "LAC",
-                  "home": true,
-                  "min": 32,
-                  "pts": 9,
-                  "reb": 7,
-                  "ast": 2
-                },
-                {
-                  "date": "2026-12-01",
-                  "opp": "POR",
-                  "home": false,
-                  "min": 29,
-                  "pts": 13,
-                  "reb": 12,
-                  "ast": 3
-                }
-              ]
-            },
-            {
-              "player": "LaMelo Ball",
-              "id": 1630163,
-              "status": null,
-              "lines": {
-                "PTS": 19.5,
-                "REB": 5.5,
-                "AST": 7.5
-              },
-              "avg5": {
-                "MIN": 31.2,
-                "PTS": 18.4,
-                "REB": 5.2,
-                "AST": 6.6
-              },
-              "season": {
-                "MIN": 28.6,
-                "PTS": 17.9,
-                "REB": 4.3,
-                "AST": 5.8
-              },
-              "games": [
-                {
-                  "date": "2026-12-14",
-                  "opp": "UTA",
-                  "home": false,
-                  "min": 30,
-                  "pts": 29,
-                  "reb": 4,
-                  "ast": 7
-                },
-                {
-                  "date": "2026-11-25",
-                  "opp": "OKC",
-                  "home": false,
-                  "min": 29,
-                  "pts": 19,
-                  "reb": 7,
-                  "ast": 8
-                },
-                {
-                  "date": "2026-11-23",
-                  "opp": "BKN",
-                  "home": true,
-                  "min": 30,
-                  "pts": 17,
-                  "reb": 2,
-                  "ast": 3
-                },
-                {
-                  "date": "2026-11-21",
-                  "opp": "MEM",
-                  "home": true,
-                  "min": 32,
-                  "pts": 12,
-                  "reb": 5,
-                  "ast": 7
-                },
-                {
-                  "date": "2026-11-19",
-                  "opp": "NYK",
-                  "home": true,
-                  "min": 35,
-                  "pts": 15,
-                  "reb": 8,
-                  "ast": 8
-                }
-              ]
-            },
-            {
-              "player": "Terrence Shannon Jr",
-              "id": 1630545,
-              "status": "out",
-              "lines": {
-                "PTS": null,
-                "REB": null,
-                "AST": null
-              },
-              "avg5": {
-                "MIN": 29.8,
-                "PTS": 16.2,
-                "REB": 1.8,
-                "AST": 2.8
-              },
-              "season": {
-                "MIN": 24.7,
-                "PTS": 13.6,
-                "REB": 3.0,
-                "AST": 3.0
-              },
-              "games": [
-                {
-                  "date": "2026-12-10",
-                  "opp": "SAC",
-                  "home": false,
-                  "min": 24,
-                  "pts": 13,
-                  "reb": 0,
-                  "ast": 2
-                },
-                {
-                  "date": "2026-12-06",
-                  "opp": "LAC",
-                  "home": true,
-                  "min": 36,
-                  "pts": 18,
-                  "reb": 2,
-                  "ast": 5
-                },
-                {
-                  "date": "2026-12-02",
-                  "opp": "LAC",
-                  "home": false,
-                  "min": 30,
-                  "pts": 21,
-                  "reb": 2,
-                  "ast": 1
-                },
-                {
-                  "date": "2026-12-01",
-                  "opp": "POR",
-                  "home": false,
-                  "min": 29,
-                  "pts": 17,
-                  "reb": 1,
-                  "ast": 2
-                },
-                {
-                  "date": "2026-11-29",
-                  "opp": "SAC",
-                  "home": false,
-                  "min": 30,
-                  "pts": 12,
-                  "reb": 4,
-                  "ast": 4
-                }
-              ]
-            },
-            {
-              "player": "Bones Hyland",
-              "id": 1630538,
-              "status": "out",
-              "lines": {
-                "PTS": null,
-                "REB": null,
-                "AST": null
-              },
-              "avg5": {
-                "MIN": 27.4,
-                "PTS": 23.6,
-                "REB": 4.6,
-                "AST": 3.8
-              },
-              "season": {
-                "MIN": 17.9,
-                "PTS": 12.9,
-                "REB": 2.3,
-                "AST": 3.4
-              },
-              "games": [
-                {
-                  "date": "2026-12-14",
-                  "opp": "UTA",
-                  "home": false,
-                  "min": 25,
-                  "pts": 20,
-                  "reb": 8,
-                  "ast": 5
-                },
-                {
-                  "date": "2026-12-12",
-                  "opp": "PHX",
-                  "home": false,
-                  "min": 34,
-                  "pts": 28,
-                  "reb": 5,
-                  "ast": 6
-                },
-                {
-                  "date": "2026-12-10",
-                  "opp": "SAC",
-                  "home": false,
-                  "min": 25,
-                  "pts": 21,
-                  "reb": 3,
-                  "ast": 1
-                },
-                {
-                  "date": "2026-12-06",
-                  "opp": "LAC",
-                  "home": true,
-                  "min": 28,
-                  "pts": 17,
-                  "reb": 5,
-                  "ast": 4
-                },
-                {
-                  "date": "2026-12-02",
-                  "opp": "LAC",
-                  "home": false,
-                  "min": 25,
-                  "pts": 32,
-                  "reb": 2,
-                  "ast": 3
-                }
-              ]
-            }
-          ]
-        }
-      },
       {
         "game_date": "2026-12-17",
         "tip": "2026-12-18T00:10:00+00:00",
@@ -12627,161 +11008,28 @@
     ]
   },
   "daily": {
-    "date": "2026-12-16",
-    "picks": [
+    "date": "2026-12-17",
+    "picks": [],
+    "n_candidates": 0,
+    "rule": "jeden typ na mecz: spośród linii z EV ≥ 0% i kursem 1.4–3.0 największa pewność modelu",
+    "history": [
       {
-        "game": "Cleveland Cavaliers @ Orlando Magic",
-        "player": "Anthony Black",
-        "player_id": 1641710,
-        "stat": "AST",
-        "bet": "over",
-        "line": 1.5,
-        "odds": 2.083,
-        "bookmaker": "kalshi",
-        "mu": 6.0,
-        "confidence": 0.97,
-        "ev": 1.0209,
-        "reasoning": "model 6.0 as. vs linia 1.5 (kalshi), pewność 97%, EV +102.1%"
-      },
-      {
-        "game": "Los Angeles Clippers @ Charlotte Hornets",
-        "player": "Coby White",
-        "player_id": 1629632,
-        "stat": "AST",
-        "bet": "over",
-        "line": 1.5,
-        "odds": 2.128,
-        "bookmaker": "kalshi",
-        "mu": 5.0,
-        "confidence": 0.942,
-        "ev": 1.0039,
-        "reasoning": "model 5.0 as. vs linia 1.5 (kalshi), pewność 94%, EV +100.4%"
-      },
-      {
-        "game": "San Antonio Spurs @ Toronto Raptors",
-        "player": "Victor Wembanyama",
-        "player_id": 1641705,
-        "stat": "REB",
-        "bet": "under",
-        "line": 15.5,
-        "odds": 2.632,
-        "bookmaker": "kalshi",
-        "mu": 10.0,
-        "confidence": 0.91,
-        "ev": 1.3954,
-        "reasoning": "model 10.0 zb. vs linia 15.5 (kalshi), pewność 91%, EV +139.5%"
-      },
-      {
-        "game": "Sacramento Kings @ Oklahoma City Thunder",
-        "player": "De'Andre Hunter",
-        "player_id": 1629631,
-        "stat": "REB",
-        "bet": "under",
-        "line": 7.5,
-        "odds": 1.429,
-        "bookmaker": "kalshi",
-        "mu": 4.2,
-        "confidence": 0.909,
-        "ev": 0.2988,
-        "reasoning": "model 4.2 zb. vs linia 7.5 (kalshi), pewność 91%, EV +29.9%"
-      },
-      {
-        "game": "Washington Wizards @ Boston Celtics",
-        "player": "Trae Young",
-        "player_id": 1629027,
-        "stat": "FG3M",
-        "bet": "over",
-        "line": 0.5,
-        "odds": 1.562,
-        "bookmaker": "kalshi",
-        "mu": 2.4,
-        "confidence": 0.886,
-        "ev": 0.3836,
-        "reasoning": "model 2.4 3pt vs linia 0.5 (kalshi), pewność 89%, EV +38.4%"
-      },
-      {
-        "game": "Golden State Warriors @ Indiana Pacers",
-        "player": "T.J. McConnell",
-        "player_id": 204456,
-        "stat": "AST",
-        "bet": "under",
-        "line": 7.5,
-        "odds": 2.273,
-        "bookmaker": "kalshi",
-        "mu": 4.6,
-        "confidence": 0.883,
-        "ev": 1.0077,
-        "reasoning": "model 4.6 as. vs linia 7.5 (kalshi), pewność 88%, EV +100.8%"
-      },
-      {
-        "game": "New York Knicks @ New Orleans Pelicans",
-        "player": "Zion Williamson",
-        "player_id": 1629627,
-        "stat": "AST",
-        "bet": "over",
-        "line": 1.5,
-        "odds": 1.587,
-        "bookmaker": "kalshi",
-        "mu": 3.8,
-        "confidence": 0.873,
-        "ev": 0.3851,
-        "reasoning": "model 3.8 as. vs linia 1.5 (kalshi), pewność 87%, EV +38.5%"
-      },
-      {
-        "game": "Phoenix Suns @ Detroit Pistons",
-        "player": "Dejounte Murray",
-        "player_id": 1627749,
-        "stat": "AST",
-        "bet": "over",
-        "line": 1.5,
-        "odds": 1.667,
-        "bookmaker": "kalshi",
-        "mu": 3.8,
-        "confidence": 0.871,
-        "ev": 0.4511,
-        "reasoning": "model 3.8 as. vs linia 1.5 (kalshi), pewność 87%, EV +45.1%"
-      },
-      {
-        "game": "Utah Jazz @ Chicago Bulls",
-        "player": "Josh Giddey",
-        "player_id": 1630581,
-        "stat": "REB",
-        "bet": "under",
-        "line": 9.5,
-        "odds": 2.326,
-        "bookmaker": "kalshi",
-        "mu": 6.4,
-        "confidence": 0.857,
-        "ev": 0.9925,
-        "reasoning": "model 6.4 zb. vs linia 9.5 (kalshi), pewność 86%, EV +99.2%"
-      },
-      {
-        "game": "Dallas Mavericks @ Brooklyn Nets",
-        "player": "Egor Dëmin",
-        "player_id": 1642856,
+        "game": "Miami Heat @ Memphis Grizzlies",
+        "player": "Klay Thompson",
+        "player_id": 202691,
         "stat": "FG3M",
         "bet": "under",
-        "line": 3.5,
-        "odds": 2.083,
+        "line": 4.5,
+        "odds": 2.5,
         "bookmaker": "kalshi",
-        "mu": 2.0,
-        "confidence": 0.842,
-        "ev": 0.7541,
-        "reasoning": "model 2.0 3pt vs linia 3.5 (kalshi), pewność 84%, EV +75.4%"
-      },
-      {
-        "game": "Milwaukee Bucks @ Houston Rockets",
-        "player": "Tari Eason",
-        "player_id": 1631106,
-        "stat": "REB",
-        "bet": "over",
-        "line": 3.5,
-        "odds": 1.493,
-        "bookmaker": "kalshi",
-        "mu": 6.2,
-        "confidence": 0.823,
-        "ev": 0.2292,
-        "reasoning": "model 6.2 zb. vs linia 3.5 (kalshi), pewność 82%, EV +22.9%"
+        "mu": 3.2,
+        "confidence": 0.753,
+        "ev": 0.8825,
+        "reasoning": "model 3.2 3pt vs linia 4.5 (kalshi), pewność 75%, EV +88.2%",
+        "date": "2026-12-16",
+        "actual": 3.0,
+        "result": "WIN",
+        "profit": 1.5
       },
       {
         "game": "Los Angeles Lakers @ Minnesota Timberwolves",
@@ -12795,28 +11043,210 @@
         "mu": 3.0,
         "confidence": 0.78,
         "ev": 0.1639,
-        "reasoning": "model 3.0 as. vs linia 1.5 (kalshi), pewność 78%, EV +16.4%"
+        "reasoning": "model 3.0 as. vs linia 1.5 (kalshi), pewność 78%, EV +16.4%",
+        "date": "2026-12-16",
+        "actual": 1.0,
+        "result": "LOSS",
+        "profit": -1.0
       },
       {
-        "game": "Miami Heat @ Memphis Grizzlies",
-        "player": "Klay Thompson",
-        "player_id": 202691,
+        "game": "Milwaukee Bucks @ Houston Rockets",
+        "player": "Tari Eason",
+        "player_id": 1631106,
+        "stat": "REB",
+        "bet": "over",
+        "line": 3.5,
+        "odds": 1.493,
+        "bookmaker": "kalshi",
+        "mu": 6.2,
+        "confidence": 0.823,
+        "ev": 0.2292,
+        "reasoning": "model 6.2 zb. vs linia 3.5 (kalshi), pewność 82%, EV +22.9%",
+        "date": "2026-12-16",
+        "actual": 5.0,
+        "result": "WIN",
+        "profit": 0.493
+      },
+      {
+        "game": "Dallas Mavericks @ Brooklyn Nets",
+        "player": "Egor Dëmin",
+        "player_id": 1642856,
         "stat": "FG3M",
         "bet": "under",
-        "line": 4.5,
-        "odds": 2.5,
+        "line": 3.5,
+        "odds": 2.083,
         "bookmaker": "kalshi",
-        "mu": 3.2,
-        "confidence": 0.753,
-        "ev": 0.8825,
-        "reasoning": "model 3.2 3pt vs linia 4.5 (kalshi), pewność 75%, EV +88.2%"
-      }
-    ],
-    "n_candidates": 948,
-    "n_games": 13,
-    "rule": "jeden typ na mecz: spośród linii z EV ≥ 0% i kursem 1.4–3.0 największa pewność modelu",
-    "paper_trading": true,
-    "history": [
+        "mu": 2.0,
+        "confidence": 0.842,
+        "ev": 0.7541,
+        "reasoning": "model 2.0 3pt vs linia 3.5 (kalshi), pewność 84%, EV +75.4%",
+        "date": "2026-12-16",
+        "actual": 4.0,
+        "result": "LOSS",
+        "profit": -1.0
+      },
+      {
+        "game": "Utah Jazz @ Chicago Bulls",
+        "player": "Josh Giddey",
+        "player_id": 1630581,
+        "stat": "REB",
+        "bet": "under",
+        "line": 9.5,
+        "odds": 2.326,
+        "bookmaker": "kalshi",
+        "mu": 6.4,
+        "confidence": 0.857,
+        "ev": 0.9925,
+        "reasoning": "model 6.4 zb. vs linia 9.5 (kalshi), pewność 86%, EV +99.2%",
+        "date": "2026-12-16",
+        "actual": 10.0,
+        "result": "LOSS",
+        "profit": -1.0
+      },
+      {
+        "game": "Phoenix Suns @ Detroit Pistons",
+        "player": "Dejounte Murray",
+        "player_id": 1627749,
+        "stat": "AST",
+        "bet": "over",
+        "line": 1.5,
+        "odds": 1.667,
+        "bookmaker": "kalshi",
+        "mu": 3.8,
+        "confidence": 0.871,
+        "ev": 0.4511,
+        "reasoning": "model 3.8 as. vs linia 1.5 (kalshi), pewność 87%, EV +45.1%",
+        "date": "2026-12-16",
+        "actual": 1.0,
+        "result": "LOSS",
+        "profit": -1.0
+      },
+      {
+        "game": "New York Knicks @ New Orleans Pelicans",
+        "player": "Zion Williamson",
+        "player_id": 1629627,
+        "stat": "AST",
+        "bet": "over",
+        "line": 1.5,
+        "odds": 1.587,
+        "bookmaker": "kalshi",
+        "mu": 3.8,
+        "confidence": 0.873,
+        "ev": 0.3851,
+        "reasoning": "model 3.8 as. vs linia 1.5 (kalshi), pewność 87%, EV +38.5%",
+        "date": "2026-12-16",
+        "actual": 2.0,
+        "result": "WIN",
+        "profit": 0.587
+      },
+      {
+        "game": "Golden State Warriors @ Indiana Pacers",
+        "player": "T.J. McConnell",
+        "player_id": 204456,
+        "stat": "AST",
+        "bet": "under",
+        "line": 7.5,
+        "odds": 2.273,
+        "bookmaker": "kalshi",
+        "mu": 4.6,
+        "confidence": 0.883,
+        "ev": 1.0077,
+        "reasoning": "model 4.6 as. vs linia 7.5 (kalshi), pewność 88%, EV +100.8%",
+        "date": "2026-12-16",
+        "actual": 7.0,
+        "result": "WIN",
+        "profit": 1.273
+      },
+      {
+        "game": "Washington Wizards @ Boston Celtics",
+        "player": "Trae Young",
+        "player_id": 1629027,
+        "stat": "FG3M",
+        "bet": "over",
+        "line": 0.5,
+        "odds": 1.562,
+        "bookmaker": "kalshi",
+        "mu": 2.4,
+        "confidence": 0.886,
+        "ev": 0.3836,
+        "reasoning": "model 2.4 3pt vs linia 0.5 (kalshi), pewność 89%, EV +38.4%",
+        "date": "2026-12-16",
+        "actual": 0.0,
+        "result": "LOSS",
+        "profit": -1.0
+      },
+      {
+        "game": "Sacramento Kings @ Oklahoma City Thunder",
+        "player": "De'Andre Hunter",
+        "player_id": 1629631,
+        "stat": "REB",
+        "bet": "under",
+        "line": 7.5,
+        "odds": 1.429,
+        "bookmaker": "kalshi",
+        "mu": 4.2,
+        "confidence": 0.909,
+        "ev": 0.2988,
+        "reasoning": "model 4.2 zb. vs linia 7.5 (kalshi), pewność 91%, EV +29.9%",
+        "date": "2026-12-16",
+        "actual": 7.0,
+        "result": "WIN",
+        "profit": 0.429
+      },
+      {
+        "game": "San Antonio Spurs @ Toronto Raptors",
+        "player": "Victor Wembanyama",
+        "player_id": 1641705,
+        "stat": "REB",
+        "bet": "under",
+        "line": 15.5,
+        "odds": 2.632,
+        "bookmaker": "kalshi",
+        "mu": 10.0,
+        "confidence": 0.91,
+        "ev": 1.3954,
+        "reasoning": "model 10.0 zb. vs linia 15.5 (kalshi), pewność 91%, EV +139.5%",
+        "date": "2026-12-16",
+        "actual": 16.0,
+        "result": "LOSS",
+        "profit": -1.0
+      },
+      {
+        "game": "Los Angeles Clippers @ Charlotte Hornets",
+        "player": "Coby White",
+        "player_id": 1629632,
+        "stat": "AST",
+        "bet": "over",
+        "line": 1.5,
+        "odds": 2.128,
+        "bookmaker": "kalshi",
+        "mu": 5.0,
+        "confidence": 0.942,
+        "ev": 1.0039,
+        "reasoning": "model 5.0 as. vs linia 1.5 (kalshi), pewność 94%, EV +100.4%",
+        "date": "2026-12-16",
+        "actual": 2.0,
+        "result": "WIN",
+        "profit": 1.128
+      },
+      {
+        "game": "Cleveland Cavaliers @ Orlando Magic",
+        "player": "Anthony Black",
+        "player_id": 1641710,
+        "stat": "AST",
+        "bet": "over",
+        "line": 1.5,
+        "odds": 2.083,
+        "bookmaker": "kalshi",
+        "mu": 6.0,
+        "confidence": 0.97,
+        "ev": 1.0209,
+        "reasoning": "model 6.0 as. vs linia 1.5 (kalshi), pewność 97%, EV +102.1%",
+        "date": "2026-12-16",
+        "actual": 1.0,
+        "result": "LOSS",
+        "profit": -1.0
+      },
       {
         "game": "Denver Nuggets @ Portland Trail Blazers",
         "player": "Julian Strawther",
@@ -14382,240 +12812,6 @@
         "actual": 5.0,
         "result": "WIN",
         "profit": 0.429
-      },
-      {
-        "game": "Phoenix Suns @ Sacramento Kings",
-        "player": "Darius Acuff Jr.",
-        "player_id": 1643411,
-        "stat": "AST",
-        "bet": "over",
-        "line": 5.5,
-        "odds": 1.538,
-        "bookmaker": "kalshi",
-        "mu": 7.1,
-        "confidence": 0.667,
-        "ev": 0.0252,
-        "reasoning": "model 7.1 as. vs linia 5.5 (kalshi), pewność 67%, EV +2.5%",
-        "date": "2026-11-18",
-        "actual": 6.0,
-        "result": "WIN",
-        "profit": 0.538
-      },
-      {
-        "game": "Boston Celtics @ Denver Nuggets",
-        "player": "Paul George",
-        "player_id": 202331,
-        "stat": "REB",
-        "bet": "over",
-        "line": 3.5,
-        "odds": 1.493,
-        "bookmaker": "kalshi",
-        "mu": 5.0,
-        "confidence": 0.699,
-        "ev": 0.0435,
-        "reasoning": "model 5.0 zb. vs linia 3.5 (kalshi), pewność 70%, EV +4.3%",
-        "date": "2026-11-18",
-        "actual": 4.0,
-        "result": "WIN",
-        "profit": 0.493
-      },
-      {
-        "game": "Utah Jazz @ Los Angeles Lakers",
-        "player": "Quentin Grimes",
-        "player_id": 1629656,
-        "stat": "PTS",
-        "bet": "under",
-        "line": 15.5,
-        "odds": 1.89,
-        "bookmaker": "unibet",
-        "mu": 11.4,
-        "confidence": 0.762,
-        "ev": 0.4411,
-        "reasoning": "model 11.4 pkt vs linia 15.5 (unibet), pewność 76%, EV +44.1%",
-        "date": "2026-11-18",
-        "actual": 20.0,
-        "result": "LOSS",
-        "profit": -1.0
-      },
-      {
-        "game": "Atlanta Hawks @ Oklahoma City Thunder",
-        "player": "Ajay Mitchell",
-        "player_id": 1642349,
-        "stat": "AST",
-        "bet": "under",
-        "line": 5.5,
-        "odds": 1.754,
-        "bookmaker": "kalshi",
-        "mu": 3.6,
-        "confidence": 0.826,
-        "ev": 0.4486,
-        "reasoning": "model 3.6 as. vs linia 5.5 (kalshi), pewność 83%, EV +44.9%",
-        "date": "2026-11-18",
-        "actual": 6.0,
-        "result": "LOSS",
-        "profit": -1.0
-      },
-      {
-        "game": "Detroit Pistons @ New Orleans Pelicans",
-        "player": "Daniss Jenkins",
-        "player_id": 1642450,
-        "stat": "AST",
-        "bet": "under",
-        "line": 9.5,
-        "odds": 2.0,
-        "bookmaker": "kalshi",
-        "mu": 6.0,
-        "confidence": 0.888,
-        "ev": 0.7758,
-        "reasoning": "model 6.0 as. vs linia 9.5 (kalshi), pewność 89%, EV +77.6%",
-        "date": "2026-11-18",
-        "actual": 9.0,
-        "result": "WIN",
-        "profit": 1.0
-      },
-      {
-        "game": "Golden State Warriors @ Dallas Mavericks",
-        "player": "Gui Santos",
-        "player_id": 1630611,
-        "stat": "AST",
-        "bet": "under",
-        "line": 5.5,
-        "odds": 2.174,
-        "bookmaker": "kalshi",
-        "mu": 2.1,
-        "confidence": 0.97,
-        "ev": 1.1077,
-        "reasoning": "model 2.1 as. vs linia 5.5 (kalshi), pewność 97%, EV +110.8%",
-        "date": "2026-11-18",
-        "actual": 6.0,
-        "result": "LOSS",
-        "profit": -1.0
-      },
-      {
-        "game": "Charlotte Hornets @ Los Angeles Lakers",
-        "player": "Ryan Kalkbrenner",
-        "player_id": 1641750,
-        "stat": "REB",
-        "bet": "over",
-        "line": 3.5,
-        "odds": 1.493,
-        "bookmaker": "kalshi",
-        "mu": 6.4,
-        "confidence": 0.835,
-        "ev": 0.2461,
-        "reasoning": "model 6.4 zb. vs linia 3.5 (kalshi), pewność 83%, EV +24.6%",
-        "date": "2026-11-17",
-        "actual": 3.0,
-        "result": "LOSS",
-        "profit": -1.0
-      },
-      {
-        "game": "Utah Jazz @ Los Angeles Clippers",
-        "player": "Mo Bamba",
-        "player_id": 1628964,
-        "stat": "REB",
-        "bet": "under",
-        "line": 9.5,
-        "odds": 1.923,
-        "bookmaker": "kalshi",
-        "mu": 6.1,
-        "confidence": 0.875,
-        "ev": 0.6822,
-        "reasoning": "model 6.1 zb. vs linia 9.5 (kalshi), pewność 87%, EV +68.2%",
-        "date": "2026-11-17",
-        "actual": 10.0,
-        "result": "LOSS",
-        "profit": -1.0
-      },
-      {
-        "game": "Portland Trail Blazers @ Minnesota Timberwolves",
-        "player": "Ayo Dosunmu",
-        "player_id": 1630245,
-        "stat": "FG3M",
-        "bet": "under",
-        "line": 4.5,
-        "odds": 1.613,
-        "bookmaker": "kalshi",
-        "mu": 1.8,
-        "confidence": 0.956,
-        "ev": 0.542,
-        "reasoning": "model 1.8 3pt vs linia 4.5 (kalshi), pewność 96%, EV +54.2%",
-        "date": "2026-11-17",
-        "actual": 7.0,
-        "result": "LOSS",
-        "profit": -1.0
-      },
-      {
-        "game": "Detroit Pistons @ San Antonio Spurs",
-        "player": "John Collins",
-        "player_id": 1628381,
-        "stat": "REB",
-        "bet": "over",
-        "line": 1.5,
-        "odds": 2.703,
-        "bookmaker": "kalshi",
-        "mu": 5.6,
-        "confidence": 0.958,
-        "ev": 1.5895,
-        "reasoning": "model 5.6 zb. vs linia 1.5 (kalshi), pewność 96%, EV +158.9%",
-        "date": "2026-11-17",
-        "actual": 1.0,
-        "result": "LOSS",
-        "profit": -1.0
-      },
-      {
-        "game": "Phoenix Suns @ Denver Nuggets",
-        "player": "Devin Booker",
-        "player_id": 1626164,
-        "stat": "AST",
-        "bet": "under",
-        "line": 9.5,
-        "odds": 1.471,
-        "bookmaker": "kalshi",
-        "mu": 5.3,
-        "confidence": 0.937,
-        "ev": 0.3777,
-        "reasoning": "model 5.3 as. vs linia 9.5 (kalshi), pewność 94%, EV +37.8%",
-        "date": "2026-11-16",
-        "actual": 8.0,
-        "result": "WIN",
-        "profit": 0.471
-      },
-      {
-        "game": "Atlanta Hawks @ Milwaukee Bucks",
-        "player": "Tyler Herro",
-        "player_id": 1629639,
-        "stat": "REB",
-        "bet": "under",
-        "line": 5.5,
-        "odds": 2.0,
-        "bookmaker": "kalshi",
-        "mu": 4.4,
-        "confidence": 0.707,
-        "ev": 0.4132,
-        "reasoning": "model 4.4 zb. vs linia 5.5 (kalshi), pewność 71%, EV +41.3%",
-        "date": "2026-11-15",
-        "actual": 5.0,
-        "result": "WIN",
-        "profit": 1.0
-      },
-      {
-        "game": "New York Knicks @ Toronto Raptors",
-        "player": "Scottie Barnes",
-        "player_id": 1630567,
-        "stat": "AST",
-        "bet": "over",
-        "line": 3.5,
-        "odds": 2.174,
-        "bookmaker": "kalshi",
-        "mu": 5.5,
-        "confidence": 0.761,
-        "ev": 0.6535,
-        "reasoning": "model 5.5 as. vs linia 3.5 (kalshi), pewność 76%, EV +65.4%",
-        "date": "2026-11-15",
-        "actual": 4.0,
-        "result": "WIN",
-        "profit": 1.174
       }
     ],
     "backtest": {
@@ -14657,15 +12853,22 @@
       }
     },
     "kpi": {
-      "picks": 158,
-      "wins": 90,
-      "pnl": -8.16,
-      "roi": -0.0517
+      "picks": 171,
+      "wins": 96,
+      "pnl": -9.75,
+      "roi": -0.057
     }
   },
   "player_ids": {
-    "Quentin Grimes": 1629656,
     "AJ Green": 1631260,
+    "Quentin Grimes": 1629656,
+    "Andrew Nembhard": 1629614,
+    "Austin Reaves": 1630559,
+    "Daniel Gafford": 1629655,
+    "Derrick Jones Jr.": 1627884,
+    "Cam Spencer": 1642285,
+    "Jordan Goodwin": 1630692,
+    "Saddiq Bey": 1630180,
     "Devin Vassell": 1630170,
     "Nikola Jokić": 203999,
     "Peyton Watson": 1631212,
@@ -14705,7 +12908,6 @@
     "Jamal Murray": 1627750,
     "Karl-Anthony Towns": 1626157,
     "Shai Gilgeous-Alexander": 1628983,
-    "Daniel Gafford": 1629655,
     "Christian Braun": 1631128,
     "Aaron Wiggins": 1630598,
     "Oso Ighodaro": 1642345,
@@ -14716,12 +12918,11 @@
     "Grayson Allen": 1628960,
     "Ivica Zubac": 1627826,
     "Derrick White": 1628401,
-    "Josh Giddey": 1630581,
-    "Grant Williams": 1629684,
-    "Baylor Scheierman": 1631248,
-    "Jeremiah Fears": 1642847,
-    "Cam Spencer": 1642285,
     "Julius Randle": 203944,
+    "Jeremiah Fears": 1642847,
+    "Baylor Scheierman": 1631248,
+    "Grant Williams": 1629684,
+    "Josh Giddey": 1630581,
     "Donovan Clingan": 1642270,
     "Tobias Harris": 202699,
     "Jonathan Kuminga": 1630228,
@@ -14772,12 +12973,12 @@
     "Cooper Flagg": 1642843,
     "DeMar DeRozan": 201942,
     "Donovan Mitchell": 1628378,
-    "T.J. McConnell": 204456,
-    "RJ Barrett": 1629628,
-    "Michael Porter Jr.": 1629008,
-    "Dillon Brooks": 1628415,
-    "Rudy Gobert": 203497,
     "Jaren Jackson Jr.": 1628991,
+    "Rudy Gobert": 203497,
+    "Dillon Brooks": 1628415,
+    "Michael Porter Jr.": 1629008,
+    "RJ Barrett": 1629628,
+    "T.J. McConnell": 204456,
     "Julian Strawther": 1631124,
     "Collin Gillespie": 1631221,
     "Naji Marshall": 1630230,
@@ -14792,11 +12993,9 @@
     "Kenrich Williams": 1629026,
     "Ryan Rollins": 1631157,
     "Herbert Jones": 1630529,
-    "Andrew Nembhard": 1629614,
     "Trae Young": 1629027,
     "Julian Champagnie": 1630577,
     "Payton Pritchard": 1630202,
-    "Derrick Jones Jr.": 1627884,
     "Josh Hart": 1628404,
     "Alperen Sengun": 1630578,
     "Jaime Jaquez Jr.": 1631170,
@@ -14806,14 +13005,12 @@
     "Cade Cunningham": 1630595,
     "Damian Lillard": 203081,
     "Amen Thompson": 1641708,
-    "Saddiq Bey": 1630180,
     "P.J. Washington": 1629023,
     "Kevin Durant": 201142,
-    "Sam Hauser": 1630573,
     "Egor Dëmin": 1642856,
+    "Sam Hauser": 1630573,
     "Joel Embiid": 203954,
     "Davion Mitchell": 1630558,
-    "Austin Reaves": 1630559,
     "Cameron Johnson": 1629661,
     "Bilal Coulibaly": 1641731,
     "Paul George": 202331,
@@ -14827,10 +13024,9 @@
     "Malik Monk": 1628370,
     "Kyshawn George": 1642273,
     "Luka Dončić": 1629029,
-    "Zion Williamson": 1629627,
-    "Dejounte Murray": 1627749,
     "Tari Eason": 1631106,
-    "Jordan Goodwin": 1630692,
+    "Dejounte Murray": 1627749,
+    "Zion Williamson": 1629627,
     "Dylan Harper": 1642844,
     "Corey Kispert": 1630557,
     "Jaylen Wells": 1642377,
@@ -14841,8 +13037,6 @@
     "Toumani Camara": 1641739,
     "Collin Sexton": 1629012,
     "Tre Jones": 1630200,
-    "John Collins": 1628381,
-    "Matisse Thybulle": 1629680,
     "Caleb Martin": 1628997,
     "Tyrese Maxey": 1630178,
     "LeBron James": 2544,
