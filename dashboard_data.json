@@ -1,187 +1,14 @@
 {
-  "generated_at": "2026-12-29T03:53:40.881603",
-  "game_date": "2026-12-28",
-  "today_coupon": {
-    "date": "2026-12-28",
-    "model_version": "pts-2026-12-28",
-    "stat": "PTS",
-    "paper_trading": true,
-    "injury_report": true,
-    "n_out": 34,
-    "n_predictions": 149,
-    "picks": [
-      {
-        "game": "Chicago Bulls @ Atlanta Hawks",
-        "player": "Jalen Wilson",
-        "bet": "under",
-        "stat": "PTS",
-        "line": 13.5,
-        "odds": 1.8,
-        "bookmaker": "williamhill",
-        "pts_predicted": 6.1,
-        "p_over": 0.055,
-        "confidence": 94,
-        "ev": 0.701,
-        "p_market": null,
-        "top_features": [
-          "pts_ewm",
-          "min_avg_10",
-          "opp_def_rtg"
-        ],
-        "reasoning": "model 6.1 pkt vs linia 13.5 (williamhill), ewm 7.9, min 19.0, opp_def_rtg 111.6, EV +70.1%"
-      },
-      {
-        "game": "Los Angeles Clippers @ Indiana Pacers",
-        "player": "Andrew Nembhard",
-        "bet": "under",
-        "stat": "PTS",
-        "line": 14.5,
-        "odds": 1.85,
-        "bookmaker": "williamhill",
-        "pts_predicted": 10.4,
-        "p_over": 0.231,
-        "confidence": 77,
-        "ev": 0.4227,
-        "p_market": null,
-        "top_features": [
-          "pts_ewm",
-          "min_avg_10",
-          "opp_def_rtg"
-        ],
-        "reasoning": "model 10.4 pkt vs linia 14.5 (williamhill), ewm 9.5, min 31.3, opp_def_rtg 113.2, EV +42.2%"
-      },
-      {
-        "game": "Miami Heat @ Dallas Mavericks",
-        "player": "Zaccharie Risacher",
-        "bet": "under",
-        "stat": "PTS",
-        "line": 12.5,
-        "odds": 1.75,
-        "bookmaker": "unibet",
-        "pts_predicted": 8.5,
-        "p_over": 0.216,
-        "confidence": 78,
-        "ev": 0.372,
-        "p_market": null,
-        "top_features": [
-          "pts_ewm",
-          "min_avg_10",
-          "opp_def_rtg"
-        ],
-        "reasoning": "model 8.5 pkt vs linia 12.5 (unibet), ewm 10.8, min 25.3, opp_def_rtg 112.5, EV +37.3%"
-      },
-      {
-        "game": "Orlando Magic @ Charlotte Hornets",
-        "player": "Nikola Vučević",
-        "bet": "under",
-        "stat": "PTS",
-        "line": 9.5,
-        "odds": 1.76,
-        "bookmaker": "unibet",
-        "pts_predicted": 6.4,
-        "p_over": 0.252,
-        "confidence": 75,
-        "ev": 0.3165,
-        "p_market": null,
-        "top_features": [
-          "pts_ewm",
-          "min_avg_10",
-          "opp_def_rtg"
-        ],
-        "reasoning": "model 6.4 pkt vs linia 9.5 (unibet), ewm 7.0, min 21.5, opp_def_rtg 113.0, EV +31.6%"
-      },
-      {
-        "game": "Milwaukee Bucks @ Oklahoma City Thunder",
-        "player": "Ousmane Dieng",
-        "bet": "under",
-        "stat": "PTS",
-        "line": 7.5,
-        "odds": 1.85,
-        "bookmaker": "unibet",
-        "pts_predicted": 5.4,
-        "p_over": 0.317,
-        "confidence": 68,
-        "ev": 0.2636,
-        "p_market": null,
-        "top_features": [
-          "pts_ewm",
-          "min_avg_10",
-          "opp_def_rtg"
-        ],
-        "reasoning": "model 5.4 pkt vs linia 7.5 (unibet), ewm 6.6, min 21.2, opp_def_rtg 114.0, EV +26.4%"
-      },
-      {
-        "game": "Minnesota Timberwolves @ Denver Nuggets",
-        "player": "Donte DiVincenzo",
-        "bet": "over",
-        "stat": "PTS",
-        "line": 9.5,
-        "odds": 1.8,
-        "bookmaker": "unibet",
-        "pts_predicted": 12.3,
-        "p_over": 0.683,
-        "confidence": 68,
-        "ev": 0.2294,
-        "p_market": null,
-        "top_features": [
-          "pts_ewm",
-          "min_avg_10",
-          "opp_def_rtg"
-        ],
-        "reasoning": "model 12.3 pkt vs linia 9.5 (unibet), ewm 10.7, min 23.6, opp_def_rtg 110.5, EV +22.9%"
-      },
-      {
-        "game": "San Antonio Spurs @ Memphis Grizzlies",
-        "player": "Dylan Harper",
-        "bet": "under",
-        "stat": "PTS",
-        "line": 19.5,
-        "odds": 1.88,
-        "bookmaker": "unibet",
-        "pts_predicted": 17.2,
-        "p_over": 0.371,
-        "confidence": 63,
-        "ev": 0.1825,
-        "p_market": null,
-        "top_features": [
-          "pts_ewm",
-          "min_avg_10",
-          "opp_def_rtg"
-        ],
-        "reasoning": "model 17.2 pkt vs linia 19.5 (unibet), ewm 19.3, min 30.2, opp_def_rtg 107.1, EV +18.3%"
-      },
-      {
-        "game": "Philadelphia 76ers @ Sacramento Kings",
-        "player": "Precious Achiuwa",
-        "bet": "under",
-        "stat": "PTS",
-        "line": 11.5,
-        "odds": 1.85,
-        "bookmaker": "williamhill",
-        "pts_predicted": 10.3,
-        "p_over": 0.417,
-        "confidence": 58,
-        "ev": 0.0785,
-        "p_market": null,
-        "top_features": [
-          "pts_ewm",
-          "min_avg_10",
-          "opp_def_rtg"
-        ],
-        "reasoning": "model 10.3 pkt vs linia 11.5 (williamhill), ewm 10.8, min 26.9, opp_def_rtg 114.2, EV +7.9%"
-      }
-    ],
-    "total_picks": 8,
-    "simulated_stake_per_pick": 10.0,
-    "simulated_total_stake": 80.0
-  },
-  "no_games_reason": null,
-  "status_message": "",
+  "generated_at": "2026-12-29T15:31:15.666983",
+  "game_date": "2026-12-29",
+  "today_coupon": null,
+  "no_games_reason": "no_props_today",
+  "status_message": "Brak meczów / propsów na dziś (API nie zwróciło zakładów na punkty zawodników).",
   "kpi": {
-    "win_rate": 0.4353,
-    "roi_30d": 0.2224,
-    "pnl_total": -172.8,
-    "total_picks": 85,
+    "win_rate": 0.4302,
+    "roi_30d": 0.1865,
+    "pnl_total": -182.8,
+    "total_picks": 86,
     "total_wins": 37
   },
   "bankroll_curve": [
@@ -524,27 +351,44 @@
     {
       "date": "2026-12-23",
       "cumulative_pnl": -172.8
+    },
+    {
+      "date": "2026-12-28",
+      "cumulative_pnl": -182.8
     }
   ],
   "win_rate_by_team": [],
   "calibration": {
     "prob_pred": [
-      0.245,
-      0.335,
-      0.371,
-      0.567,
-      0.701
+      0.248,
+      0.337,
+      0.373,
+      0.581,
+      0.703
     ],
     "prob_true": [
-      0.647,
-      0.389,
-      0.625,
-      0.235,
-      0.529
+      0.611,
+      0.412,
+      0.588,
+      0.294,
+      0.471
     ],
-    "n_samples": 85
+    "n_samples": 86
   },
   "bet_history": [
+    {
+      "date": "2026-12-28",
+      "player": "Donte DiVincenzo",
+      "game": "Minnesota Timberwolves @ Denver Nuggets",
+      "bet": "over",
+      "line": 9.5,
+      "odds": 1.8,
+      "p_over": 0.683,
+      "confidence": 68,
+      "actual_pts": 8.0,
+      "result": "LOSS",
+      "profit": -10.0
+    },
     {
       "date": "2026-12-23",
       "player": "Jamal Murray",
@@ -2118,60 +1962,7 @@
           }
         ]
       },
-      "coupon": {
-        "date": "2026-12-28",
-        "model_version": "reb-2026-12-28",
-        "stat": "REB",
-        "paper_trading": true,
-        "injury_report": true,
-        "n_out": 34,
-        "n_predictions": 35,
-        "picks": [
-          {
-            "game": "Golden State Warriors @ Phoenix Suns",
-            "player": "Brandin Podziemski",
-            "bet": "over",
-            "stat": "REB",
-            "line": 1.5,
-            "odds": 2.381,
-            "bookmaker": "kalshi",
-            "pts_predicted": 4.7,
-            "p_over": 0.925,
-            "confidence": 93,
-            "ev": 1.2031,
-            "p_market": 0.39,
-            "top_features": [
-              "reb_ewm",
-              "min_avg_10",
-              "opp_reb_allowed"
-            ],
-            "reasoning": "model 4.7 zb. vs linia 1.5 (kalshi), ewm 4.7, min 34.2, opp_reb_allowed 42.6, EV +120.3%"
-          },
-          {
-            "game": "Minnesota Timberwolves @ Denver Nuggets",
-            "player": "Julian Strawther",
-            "bet": "over",
-            "stat": "REB",
-            "line": 3.5,
-            "odds": 2.564,
-            "bookmaker": "kalshi",
-            "pts_predicted": 3.7,
-            "p_over": 0.482,
-            "confidence": 48,
-            "ev": 0.2363,
-            "p_market": 0.36,
-            "top_features": [
-              "reb_ewm",
-              "min_avg_10",
-              "opp_reb_allowed"
-            ],
-            "reasoning": "model 3.7 zb. vs linia 3.5 (kalshi), ewm 3.1, min 18.8, opp_reb_allowed 42.2, EV +23.6%"
-          }
-        ],
-        "total_picks": 2,
-        "simulated_stake_per_pick": 10.0,
-        "simulated_total_stake": 20.0
-      },
+      "coupon": null,
       "history": [
         {
           "game": "Minnesota Timberwolves @ Denver Nuggets",
@@ -2193,9 +1984,9 @@
           ],
           "reasoning": "model 3.7 zb. vs linia 3.5 (kalshi), ewm 3.1, min 18.8, opp_reb_allowed 42.2, EV +23.6%",
           "date": "2026-12-28",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 1.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Golden State Warriors @ Phoenix Suns",
@@ -2217,9 +2008,9 @@
           ],
           "reasoning": "model 4.7 zb. vs linia 1.5 (kalshi), ewm 4.7, min 34.2, opp_reb_allowed 42.6, EV +120.3%",
           "date": "2026-12-28",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 0.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Denver Nuggets @ Golden State Warriors",
@@ -4575,10 +4366,10 @@
         }
       ],
       "kpi": {
-        "picks": 181,
+        "picks": 183,
         "wins": 86,
-        "pnl": -7.15,
-        "roi": -0.0395
+        "pnl": -9.15,
+        "roi": -0.05
       }
     },
     "AST": {
@@ -4696,60 +4487,7 @@
           }
         ]
       },
-      "coupon": {
-        "date": "2026-12-28",
-        "model_version": "ast-2026-12-28",
-        "stat": "AST",
-        "paper_trading": true,
-        "injury_report": true,
-        "n_out": 34,
-        "n_predictions": 26,
-        "picks": [
-          {
-            "game": "Golden State Warriors @ Phoenix Suns",
-            "player": "Yaxel Lendeborg",
-            "bet": "over",
-            "stat": "AST",
-            "line": 1.5,
-            "odds": 1.471,
-            "bookmaker": "kalshi",
-            "pts_predicted": 6.2,
-            "p_over": 0.973,
-            "confidence": 97,
-            "ev": 0.4319,
-            "p_market": 0.65,
-            "top_features": [
-              "ast_ewm",
-              "min_avg_10",
-              "opp_ast_allowed"
-            ],
-            "reasoning": "model 6.2 as. vs linia 1.5 (kalshi), ewm 5.4, min 33.1, opp_ast_allowed 27.0, EV +43.2%"
-          },
-          {
-            "game": "Minnesota Timberwolves @ Denver Nuggets",
-            "player": "Donte DiVincenzo",
-            "bet": "over",
-            "stat": "AST",
-            "line": 3.5,
-            "odds": 2.439,
-            "bookmaker": "kalshi",
-            "pts_predicted": 3.6,
-            "p_over": 0.481,
-            "confidence": 48,
-            "ev": 0.1728,
-            "p_market": 0.38,
-            "top_features": [
-              "ast_ewm",
-              "min_avg_10",
-              "opp_ast_allowed"
-            ],
-            "reasoning": "model 3.6 as. vs linia 3.5 (kalshi), ewm 3.1, min 23.6, opp_ast_allowed 27.3, EV +17.3%"
-          }
-        ],
-        "total_picks": 2,
-        "simulated_stake_per_pick": 10.0,
-        "simulated_total_stake": 20.0
-      },
+      "coupon": null,
       "history": [
         {
           "game": "Minnesota Timberwolves @ Denver Nuggets",
@@ -4771,9 +4509,9 @@
           ],
           "reasoning": "model 3.6 as. vs linia 3.5 (kalshi), ewm 3.1, min 23.6, opp_ast_allowed 27.3, EV +17.3%",
           "date": "2026-12-28",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 3.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Golden State Warriors @ Phoenix Suns",
@@ -4795,9 +4533,9 @@
           ],
           "reasoning": "model 6.2 as. vs linia 1.5 (kalshi), ewm 5.4, min 33.1, opp_ast_allowed 27.0, EV +43.2%",
           "date": "2026-12-28",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 4.0,
+          "result": "WIN",
+          "profit": 0.471
         },
         {
           "game": "Denver Nuggets @ Golden State Warriors",
@@ -7153,10 +6891,10 @@
         }
       ],
       "kpi": {
-        "picks": 175,
-        "wins": 98,
-        "pnl": 21.31,
-        "roi": 0.1218
+        "picks": 177,
+        "wins": 99,
+        "pnl": 20.78,
+        "roi": 0.1174
       }
     },
     "FG3M": {
@@ -7274,60 +7012,7 @@
           }
         ]
       },
-      "coupon": {
-        "date": "2026-12-28",
-        "model_version": "fg3m-2026-12-28",
-        "stat": "FG3M",
-        "paper_trading": true,
-        "injury_report": true,
-        "n_out": 34,
-        "n_predictions": 25,
-        "picks": [
-          {
-            "game": "Golden State Warriors @ Phoenix Suns",
-            "player": "Devin Booker",
-            "bet": "under",
-            "stat": "FG3M",
-            "line": 5.5,
-            "odds": 1.538,
-            "bookmaker": "kalshi",
-            "pts_predicted": 2.4,
-            "p_over": 0.055,
-            "confidence": 95,
-            "ev": 0.4538,
-            "p_market": 0.38,
-            "top_features": [
-              "fg3m_ewm",
-              "min_avg_10",
-              "opp_fg3a_allowed"
-            ],
-            "reasoning": "model 2.4 3pt vs linia 5.5 (kalshi), ewm 2.6, min 35.7, opp_fg3a_allowed 37.9, EV +45.4%"
-          },
-          {
-            "game": "Minnesota Timberwolves @ Denver Nuggets",
-            "player": "Nikola Jokić",
-            "bet": "under",
-            "stat": "FG3M",
-            "line": 2.5,
-            "odds": 1.613,
-            "bookmaker": "kalshi",
-            "pts_predicted": 1.5,
-            "p_over": 0.183,
-            "confidence": 82,
-            "ev": 0.3183,
-            "p_market": 0.41000000000000003,
-            "top_features": [
-              "fg3m_ewm",
-              "min_avg_10",
-              "opp_fg3a_allowed"
-            ],
-            "reasoning": "model 1.5 3pt vs linia 2.5 (kalshi), ewm 1.2, min 33.2, opp_fg3a_allowed 33.9, EV +31.8%"
-          }
-        ],
-        "total_picks": 2,
-        "simulated_stake_per_pick": 10.0,
-        "simulated_total_stake": 20.0
-      },
+      "coupon": null,
       "history": [
         {
           "game": "Minnesota Timberwolves @ Denver Nuggets",
@@ -7349,9 +7034,9 @@
           ],
           "reasoning": "model 1.5 3pt vs linia 2.5 (kalshi), ewm 1.2, min 33.2, opp_fg3a_allowed 33.9, EV +31.8%",
           "date": "2026-12-28",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 4.0,
+          "result": "LOSS",
+          "profit": -1.0
         },
         {
           "game": "Golden State Warriors @ Phoenix Suns",
@@ -7373,9 +7058,9 @@
           ],
           "reasoning": "model 2.4 3pt vs linia 5.5 (kalshi), ewm 2.6, min 35.7, opp_fg3a_allowed 37.9, EV +45.4%",
           "date": "2026-12-28",
-          "actual": null,
-          "result": null,
-          "profit": null
+          "actual": 5.0,
+          "result": "WIN",
+          "profit": 0.538
         },
         {
           "game": "Denver Nuggets @ Golden State Warriors",
@@ -9731,10 +9416,10 @@
         }
       ],
       "kpi": {
-        "picks": 126,
-        "wins": 72,
-        "pnl": 21.8,
-        "roi": 0.173
+        "picks": 128,
+        "wins": 73,
+        "pnl": 21.33,
+        "roi": 0.1667
       }
     }
   },
@@ -18730,105 +18415,28 @@
     ]
   },
   "daily": {
-    "date": "2026-12-28",
-    "picks": [
+    "date": "2026-12-29",
+    "picks": [],
+    "n_candidates": 0,
+    "rule": "jeden typ na mecz: spośród linii z EV ≥ 0% i kursem 1.4–3.0 największa pewność modelu",
+    "history": [
       {
-        "game": "Golden State Warriors @ Phoenix Suns",
-        "player": "Yaxel Lendeborg",
-        "player_id": 1642865,
-        "stat": "AST",
-        "bet": "over",
-        "line": 1.5,
-        "odds": 1.471,
-        "bookmaker": "kalshi",
-        "mu": 6.2,
-        "confidence": 0.973,
-        "ev": 0.4319,
-        "reasoning": "model 6.2 as. vs linia 1.5 (kalshi), pewność 97%, EV +43.2%"
-      },
-      {
-        "game": "Chicago Bulls @ Atlanta Hawks",
-        "player": "Jalen Wilson",
-        "player_id": 1630592,
+        "game": "Philadelphia 76ers @ Sacramento Kings",
+        "player": "Precious Achiuwa",
+        "player_id": 1630173,
         "stat": "PTS",
         "bet": "under",
-        "line": 13.5,
-        "odds": 1.8,
-        "bookmaker": "williamhill",
-        "mu": 6.1,
-        "confidence": 0.945,
-        "ev": 0.7006,
-        "reasoning": "model 6.1 pkt vs linia 13.5 (williamhill), pewność 94%, EV +70.1%"
-      },
-      {
-        "game": "Minnesota Timberwolves @ Denver Nuggets",
-        "player": "Nikola Jokić",
-        "player_id": 203999,
-        "stat": "FG3M",
-        "bet": "under",
-        "line": 2.5,
-        "odds": 1.613,
-        "bookmaker": "kalshi",
-        "mu": 1.5,
-        "confidence": 0.817,
-        "ev": 0.3183,
-        "reasoning": "model 1.5 3pt vs linia 2.5 (kalshi), pewność 82%, EV +31.8%"
-      },
-      {
-        "game": "Miami Heat @ Dallas Mavericks",
-        "player": "Zaccharie Risacher",
-        "player_id": 1642258,
-        "stat": "PTS",
-        "bet": "under",
-        "line": 12.5,
-        "odds": 1.75,
-        "bookmaker": "unibet",
-        "mu": 8.5,
-        "confidence": 0.784,
-        "ev": 0.3725,
-        "reasoning": "model 8.5 pkt vs linia 12.5 (unibet), pewność 78%, EV +37.3%"
-      },
-      {
-        "game": "Los Angeles Clippers @ Indiana Pacers",
-        "player": "Andrew Nembhard",
-        "player_id": 1629614,
-        "stat": "PTS",
-        "bet": "under",
-        "line": 14.5,
+        "line": 11.5,
         "odds": 1.85,
         "bookmaker": "williamhill",
-        "mu": 10.4,
-        "confidence": 0.769,
-        "ev": 0.4223,
-        "reasoning": "model 10.4 pkt vs linia 14.5 (williamhill), pewność 77%, EV +42.2%"
-      },
-      {
-        "game": "Orlando Magic @ Charlotte Hornets",
-        "player": "Nikola Vučević",
-        "player_id": 202696,
-        "stat": "PTS",
-        "bet": "under",
-        "line": 9.5,
-        "odds": 1.76,
-        "bookmaker": "unibet",
-        "mu": 6.4,
-        "confidence": 0.748,
-        "ev": 0.3161,
-        "reasoning": "model 6.4 pkt vs linia 9.5 (unibet), pewność 75%, EV +31.6%"
-      },
-      {
-        "game": "Milwaukee Bucks @ Oklahoma City Thunder",
-        "player": "Ousmane Dieng",
-        "player_id": 1631172,
-        "stat": "PTS",
-        "bet": "under",
-        "line": 7.5,
-        "odds": 1.85,
-        "bookmaker": "unibet",
-        "mu": 5.4,
-        "confidence": 0.683,
-        "ev": 0.2641,
-        "reasoning": "model 5.4 pkt vs linia 7.5 (unibet), pewność 68%, EV +26.4%"
+        "mu": 10.3,
+        "confidence": 0.583,
+        "ev": 0.0793,
+        "reasoning": "model 10.3 pkt vs linia 11.5 (williamhill), pewność 58%, EV +7.9%",
+        "date": "2026-12-28",
+        "actual": null,
+        "result": null,
+        "profit": null
       },
       {
         "game": "San Antonio Spurs @ Memphis Grizzlies",
@@ -18842,28 +18450,138 @@
         "mu": 9.2,
         "confidence": 0.667,
         "ev": 0.1669,
-        "reasoning": "model 9.2 pkt vs linia 11.5 (unibet), pewność 67%, EV +16.7%"
+        "reasoning": "model 9.2 pkt vs linia 11.5 (unibet), pewność 67%, EV +16.7%",
+        "date": "2026-12-28",
+        "actual": null,
+        "result": null,
+        "profit": null
       },
       {
-        "game": "Philadelphia 76ers @ Sacramento Kings",
-        "player": "Precious Achiuwa",
-        "player_id": 1630173,
+        "game": "Milwaukee Bucks @ Oklahoma City Thunder",
+        "player": "Ousmane Dieng",
+        "player_id": 1631172,
         "stat": "PTS",
         "bet": "under",
-        "line": 11.5,
+        "line": 7.5,
+        "odds": 1.85,
+        "bookmaker": "unibet",
+        "mu": 5.4,
+        "confidence": 0.683,
+        "ev": 0.2641,
+        "reasoning": "model 5.4 pkt vs linia 7.5 (unibet), pewność 68%, EV +26.4%",
+        "date": "2026-12-28",
+        "actual": null,
+        "result": null,
+        "profit": null
+      },
+      {
+        "game": "Orlando Magic @ Charlotte Hornets",
+        "player": "Nikola Vučević",
+        "player_id": 202696,
+        "stat": "PTS",
+        "bet": "under",
+        "line": 9.5,
+        "odds": 1.76,
+        "bookmaker": "unibet",
+        "mu": 6.4,
+        "confidence": 0.748,
+        "ev": 0.3161,
+        "reasoning": "model 6.4 pkt vs linia 9.5 (unibet), pewność 75%, EV +31.6%",
+        "date": "2026-12-28",
+        "actual": null,
+        "result": null,
+        "profit": null
+      },
+      {
+        "game": "Los Angeles Clippers @ Indiana Pacers",
+        "player": "Andrew Nembhard",
+        "player_id": 1629614,
+        "stat": "PTS",
+        "bet": "under",
+        "line": 14.5,
         "odds": 1.85,
         "bookmaker": "williamhill",
-        "mu": 10.3,
-        "confidence": 0.583,
-        "ev": 0.0793,
-        "reasoning": "model 10.3 pkt vs linia 11.5 (williamhill), pewność 58%, EV +7.9%"
-      }
-    ],
-    "n_candidates": 408,
-    "n_games": 10,
-    "rule": "jeden typ na mecz: spośród linii z EV ≥ 0% i kursem 1.4–3.0 największa pewność modelu",
-    "paper_trading": true,
-    "history": [
+        "mu": 10.4,
+        "confidence": 0.769,
+        "ev": 0.4223,
+        "reasoning": "model 10.4 pkt vs linia 14.5 (williamhill), pewność 77%, EV +42.2%",
+        "date": "2026-12-28",
+        "actual": null,
+        "result": null,
+        "profit": null
+      },
+      {
+        "game": "Miami Heat @ Dallas Mavericks",
+        "player": "Zaccharie Risacher",
+        "player_id": 1642258,
+        "stat": "PTS",
+        "bet": "under",
+        "line": 12.5,
+        "odds": 1.75,
+        "bookmaker": "unibet",
+        "mu": 8.5,
+        "confidence": 0.784,
+        "ev": 0.3725,
+        "reasoning": "model 8.5 pkt vs linia 12.5 (unibet), pewność 78%, EV +37.3%",
+        "date": "2026-12-28",
+        "actual": null,
+        "result": null,
+        "profit": null
+      },
+      {
+        "game": "Minnesota Timberwolves @ Denver Nuggets",
+        "player": "Nikola Jokić",
+        "player_id": 203999,
+        "stat": "FG3M",
+        "bet": "under",
+        "line": 2.5,
+        "odds": 1.613,
+        "bookmaker": "kalshi",
+        "mu": 1.5,
+        "confidence": 0.817,
+        "ev": 0.3183,
+        "reasoning": "model 1.5 3pt vs linia 2.5 (kalshi), pewność 82%, EV +31.8%",
+        "date": "2026-12-28",
+        "actual": 4.0,
+        "result": "LOSS",
+        "profit": -1.0
+      },
+      {
+        "game": "Chicago Bulls @ Atlanta Hawks",
+        "player": "Jalen Wilson",
+        "player_id": 1630592,
+        "stat": "PTS",
+        "bet": "under",
+        "line": 13.5,
+        "odds": 1.8,
+        "bookmaker": "williamhill",
+        "mu": 6.1,
+        "confidence": 0.945,
+        "ev": 0.7006,
+        "reasoning": "model 6.1 pkt vs linia 13.5 (williamhill), pewność 94%, EV +70.1%",
+        "date": "2026-12-28",
+        "actual": null,
+        "result": null,
+        "profit": null
+      },
+      {
+        "game": "Golden State Warriors @ Phoenix Suns",
+        "player": "Yaxel Lendeborg",
+        "player_id": 1642865,
+        "stat": "AST",
+        "bet": "over",
+        "line": 1.5,
+        "odds": 1.471,
+        "bookmaker": "kalshi",
+        "mu": 6.2,
+        "confidence": 0.973,
+        "ev": 0.4319,
+        "reasoning": "model 6.2 as. vs linia 1.5 (kalshi), pewność 97%, EV +43.2%",
+        "date": "2026-12-28",
+        "actual": 4.0,
+        "result": "WIN",
+        "profit": 0.471
+      },
       {
         "game": "Denver Nuggets @ Golden State Warriors",
         "player": "Nikola Jokić",
@@ -20501,168 +20219,6 @@
         "actual": 5.0,
         "result": "LOSS",
         "profit": -1.0
-      },
-      {
-        "game": "Milwaukee Bucks @ Dallas Mavericks",
-        "player": "Naji Marshall",
-        "player_id": 1630230,
-        "stat": "PTS",
-        "bet": "under",
-        "line": 12.5,
-        "odds": 1.81,
-        "bookmaker": "unibet",
-        "mu": 8.2,
-        "confidence": 0.8,
-        "ev": 0.448,
-        "reasoning": "model 8.2 pkt vs linia 12.5 (unibet), pewność 80%, EV +44.8%",
-        "date": "2026-12-14",
-        "actual": 3.0,
-        "result": "WIN",
-        "profit": 0.81
-      },
-      {
-        "game": "Toronto Raptors @ Charlotte Hornets",
-        "player": "Jakob Poeltl",
-        "player_id": 1627751,
-        "stat": "REB",
-        "bet": "under",
-        "line": 9.5,
-        "odds": 1.471,
-        "bookmaker": "kalshi",
-        "mu": 6.7,
-        "confidence": 0.832,
-        "ev": 0.2242,
-        "reasoning": "model 6.7 zb. vs linia 9.5 (kalshi), pewność 83%, EV +22.4%",
-        "date": "2026-12-14",
-        "actual": 1.0,
-        "result": "WIN",
-        "profit": 0.471
-      },
-      {
-        "game": "Denver Nuggets @ Utah Jazz",
-        "player": "Aaron Gordon",
-        "player_id": 203932,
-        "stat": "FG3M",
-        "bet": "under",
-        "line": 1.5,
-        "odds": 1.449,
-        "bookmaker": "kalshi",
-        "mu": 1.1,
-        "confidence": 0.704,
-        "ev": 0.02,
-        "reasoning": "model 1.1 3pt vs linia 1.5 (kalshi), pewność 70%, EV +2.0%",
-        "date": "2026-12-12",
-        "actual": 1.0,
-        "result": "WIN",
-        "profit": 0.449
-      },
-      {
-        "game": "Atlanta Hawks @ Portland Trail Blazers",
-        "player": "Scoot Henderson",
-        "player_id": 1630703,
-        "stat": "AST",
-        "bet": "under",
-        "line": 3.5,
-        "odds": 1.493,
-        "bookmaker": "kalshi",
-        "mu": 2.6,
-        "confidence": 0.726,
-        "ev": 0.0836,
-        "reasoning": "model 2.6 as. vs linia 3.5 (kalshi), pewność 73%, EV +8.4%",
-        "date": "2026-12-12",
-        "actual": 2.0,
-        "result": "WIN",
-        "profit": 0.493
-      },
-      {
-        "game": "New York Knicks @ Miami Heat",
-        "player": "Landry Shamet",
-        "player_id": 1629013,
-        "stat": "REB",
-        "bet": "over",
-        "line": 1.5,
-        "odds": 1.449,
-        "bookmaker": "kalshi",
-        "mu": 2.9,
-        "confidence": 0.736,
-        "ev": 0.0665,
-        "reasoning": "model 2.9 zb. vs linia 1.5 (kalshi), pewność 74%, EV +6.6%",
-        "date": "2026-12-12",
-        "actual": 2.0,
-        "result": "WIN",
-        "profit": 0.449
-      },
-      {
-        "game": "Minnesota Timberwolves @ Phoenix Suns",
-        "player": "Terrence Shannon Jr",
-        "player_id": 1630545,
-        "stat": "AST",
-        "bet": "under",
-        "line": 3.5,
-        "odds": 1.587,
-        "bookmaker": "kalshi",
-        "mu": 2.3,
-        "confidence": 0.783,
-        "ev": 0.2429,
-        "reasoning": "model 2.3 as. vs linia 3.5 (kalshi), pewność 78%, EV +24.3%",
-        "date": "2026-12-12",
-        "actual": null,
-        "result": null,
-        "profit": null
-      },
-      {
-        "game": "Golden State Warriors @ Cleveland Cavaliers",
-        "player": "Stephen Curry",
-        "player_id": 201939,
-        "stat": "AST",
-        "bet": "under",
-        "line": 5.5,
-        "odds": 1.449,
-        "bookmaker": "kalshi",
-        "mu": 3.8,
-        "confidence": 0.799,
-        "ev": 0.1583,
-        "reasoning": "model 3.8 as. vs linia 5.5 (kalshi), pewność 80%, EV +15.8%",
-        "date": "2026-12-12",
-        "actual": 2.0,
-        "result": "WIN",
-        "profit": 0.449
-      },
-      {
-        "game": "Milwaukee Bucks @ Memphis Grizzlies",
-        "player": "Ryan Rollins",
-        "player_id": 1631157,
-        "stat": "AST",
-        "bet": "under",
-        "line": 5.5,
-        "odds": 1.471,
-        "bookmaker": "kalshi",
-        "mu": 3.8,
-        "confidence": 0.801,
-        "ev": 0.1777,
-        "reasoning": "model 3.8 as. vs linia 5.5 (kalshi), pewność 80%, EV +17.8%",
-        "date": "2026-12-12",
-        "actual": 2.0,
-        "result": "WIN",
-        "profit": 0.471
-      },
-      {
-        "game": "Orlando Magic @ Philadelphia 76ers",
-        "player": "Dominick Barlow",
-        "player_id": 1631230,
-        "stat": "REB",
-        "bet": "under",
-        "line": 5.5,
-        "odds": 1.724,
-        "bookmaker": "kalshi",
-        "mu": 3.7,
-        "confidence": 0.801,
-        "ev": 0.3809,
-        "reasoning": "model 3.7 zb. vs linia 5.5 (kalshi), pewność 80%, EV +38.1%",
-        "date": "2026-12-12",
-        "actual": 2.0,
-        "result": "WIN",
-        "profit": 0.724
       }
     ],
     "backtest": {
@@ -20704,21 +20260,14 @@
       }
     },
     "kpi": {
-      "picks": 220,
-      "wins": 128,
-      "pnl": -6.18,
-      "roi": -0.0281
+      "picks": 222,
+      "wins": 129,
+      "pnl": -6.71,
+      "roi": -0.0302
     }
   },
   "player_ids": {
-    "Jalen Wilson": 1630592,
-    "Andrew Nembhard": 1629614,
-    "Zaccharie Risacher": 1642258,
-    "Nikola Vučević": 202696,
-    "Ousmane Dieng": 1631172,
     "Donte DiVincenzo": 1628978,
-    "Dylan Harper": 1642844,
-    "Precious Achiuwa": 1630173,
     "Jamal Murray": 1627750,
     "Santi Aldama": 1630583,
     "Ivica Zubac": 1627826,
@@ -20728,6 +20277,7 @@
     "Brandon Williams": 1630314,
     "Aaron Wiggins": 1630598,
     "AJ Green": 1631260,
+    "Andrew Nembhard": 1629614,
     "Austin Reaves": 1630559,
     "Daniel Gafford": 1629655,
     "Derrick Jones Jr.": 1627884,
@@ -20740,6 +20290,7 @@
     "OG Anunoby": 1628384,
     "Scoot Henderson": 1630703,
     "Coby White": 1629632,
+    "Ousmane Dieng": 1631172,
     "Goga Bitadze": 1629048,
     "Jaden McDaniels": 1630183,
     "Bones Hyland": 1630538,
@@ -20774,18 +20325,20 @@
     "Christian Braun": 1631128,
     "Oso Ighodaro": 1642345,
     "Miles McBride": 1630540,
+    "Precious Achiuwa": 1630173,
     "Klay Thompson": 202691,
     "VJ Edgecombe": 1642845,
     "Grayson Allen": 1628960,
     "Derrick White": 1628401,
-    "Brandin Podziemski": 1641764,
     "Julian Strawther": 1631124,
+    "Brandin Podziemski": 1641764,
     "Rudy Gobert": 203497,
     "Ja'Kobe Walter": 1642266,
     "Adem Bona": 1641737,
     "Nic Claxton": 1629651,
     "Jusuf Nurkić": 203994,
     "Evan Mobley": 1630596,
+    "Nikola Vučević": 202696,
     "Donovan Clingan": 1642270,
     "Gui Santos": 1630611,
     "Bilal Coulibaly": 1641731,
@@ -20874,6 +20427,7 @@
     "Sam Hauser": 1630573,
     "Joel Embiid": 203954,
     "Davion Mitchell": 1630558,
+    "Zaccharie Risacher": 1642258,
     "Cameron Johnson": 1629661,
     "Paul George": 202331,
     "Buddy Hield": 1627741,
@@ -20884,6 +20438,7 @@
     "Max Strus": 1629622,
     "Jrue Holiday": 201950,
     "Julian Champagnie": 1630577,
+    "Jalen Wilson": 1630592,
     "Jalen Brunson": 1628973,
     "Jaylen Brown": 1627759,
     "Dejounte Murray": 1627749,
@@ -20896,7 +20451,6 @@
     "Tari Eason": 1631106,
     "Jake LaRavia": 1631222,
     "Zach Edey": 1641744,
-    "Landry Shamet": 1629013,
     "Isaac Okoro": 1630171,
     "Onyeka Okongwu": 1630168,
     "Tristan da Silva": 1641783,
@@ -20909,6 +20463,7 @@
     "Brook Lopez": 201572,
     "Tyrese Haliburton": 1630169,
     "Andrew Wiggins": 203952,
+    "Dylan Harper": 1642844,
     "Cedric Coward": 1642907,
     "Jaylen Wells": 1642377,
     "Pete Nance": 1631250,
